@@ -6,18 +6,26 @@ pavilions. The walkable greybox follows False Creek from the Purple Zone and
 Expo Centre through East Gate and Highway 86, past BC Place and Cambie Bridge
 to the Roundhouse.
 
-![The Expo Centre dome and stepped terraces from the water’s edge](Screenshots/EasternWaterfront.png)
+![Eastern False Creek with the Expo Centre, East Gate, Highway 86 and BC Place around the basin](Screenshots/EasternBasinOverview.jpg)
 
-*The walk starts on the southeastern quay. Keep the dome on your left and follow the paving north to East Gate.*
+*The Expo Centre dome sits in the foreground. Follow the curved shoreline past East Gate to Highway 86, with BC Place across the basin.*
+
+![The Expo Centre dome and stepped terraces seen from the plaza](Screenshots/ExpoCentrePlaza.jpg)
+
+*At plaza level, the stairs wrap around the base of the dome. The white blocks along the route mark provisional pavilion footprints.*
 
 ## Highway 86
 
-![Looking past a sail and fountain across the pool toward an aircraft and vehicles on the rising roadway](Screenshots/Highway86Test.png)
+![Cars and a submarine tower on the rolling Highway 86 deck beside the elevated monorail](Screenshots/Highway86Roadway.jpg)
 
 In SITE’s Highway 86 installation, the road dips into the water and rises
 again with cars, boats and aircraft arranged along it. Look across the pool
 for the aircraft, then follow the roadway to find the submarine tower and
 the small tricycle beside it.
+
+![Looking along Highway 86 past Land Plaza and the monorail toward East Gate and the Expo Centre](Screenshots/Highway86Waterfront.jpg)
+
+*Looking back toward the dome, the monorail crosses Highway 86 beside the circular Land Plaza.*
 
 From East Gate Monorail Station, follow the waterfront west to pass beneath
 Highway 86. To start at the exhibit itself, open `Assets/Scenes/Highway86Test.unity`
@@ -25,6 +33,14 @@ and press **Play**. Both scenes share the same model.
 
 The roadway profile and vehicle spacing are estimates. The [placement notes](Research/SOURCES.md#highway-86-vehicle-placement-evidence)
 show which 1986 photographs informed each grouping.
+
+## Across False Creek
+
+![Full extent of the waterfront model from the Roundhouse on the left to the Expo Centre on the right](Screenshots/FalseCreekOverview.jpg)
+
+*Cambie Bridge crosses the water on the left. The white roof of BC Place marks the stadium approach near the middle. The edges of the model show where reconstruction currently stops.*
+
+All inline views come from the same `EasternWaterfront.unity` scene.
 
 ## Run the project
 
@@ -38,16 +54,16 @@ show which 1986 photographs informed each grouping.
 
 ### Ride the monorail
 
-![An articulated blue and white monorail rounding a curve on the test oval](Screenshots/MonorailCurve.png)
+![Visitor view beneath the curved monorail guideway approaching East Gate Station](Screenshots/EastGateGuideway.jpg)
 
-*The moving train runs in MonorailTest. The waterfront scene shows the historical route with static guideways.*
+*The East Gate guideway is static in the waterfront scene. The moving train runs on a separate test oval.*
 
 Open `Assets/Scenes/MonorailTest.unity` and press **Play**. Walk through an
 open door and move clear of the doorway. The train waits eight seconds at
 each of two stations and extends the stop if you block a door. Walk between
 coaches as the train rounds the oval or step off at the next platform.
 
-[See the train at the platform](Screenshots/MonorailTest.png)
+Test oval screenshots · [At the platform](Screenshots/MonorailTest.png) · [Rounding the curve](Screenshots/MonorailCurve.png)
 
 ## Contribute and reuse
 
@@ -110,6 +126,8 @@ See the [basin comparison](Screenshots/EasternBasinComparison.png) and [placemen
 Follow the monorail west from Highway 86. Walk beneath the open plaza frame. Where the paving turns right around F31 toward BC Place, continue toward the stair on the left of the single beam entering the building. The stair leads to the platform. See the [station views](Screenshots/StadiumGateComparison.png) and [evidence notes](Research/SOURCES.md#stadium-gate-station).
 
 ## From Cambie Bridge to the Roundhouse
+
+![The elevated approach to the Roundhouse, its fan of sheds and the turntable beside the marina](Screenshots/RoundhouseApproach.jpg)
 
 Continue west past the Pink Zone and [Cambie Station](Screenshots/CambieStation.png).
 Look for the marina piers and the fan of sheds around the Roundhouse turntable.

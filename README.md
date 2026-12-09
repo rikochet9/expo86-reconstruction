@@ -6,13 +6,25 @@ pavilions. The walkable greybox follows False Creek from the Purple Zone and
 Expo Centre through East Gate and Highway 86, past BC Place and Cambie Bridge
 to the Roundhouse.
 
-![An articulated blue and white monorail rounding a curve on the test oval](Screenshots/MonorailCurve.png)
+![The Expo Centre dome and stepped terraces from the water’s edge](Screenshots/EasternWaterfront.png)
 
-*The moving train runs in MonorailTest. The waterfront scene shows the historical route with static guideways.*
+*The walk starts on the southeastern quay. Keep the dome on your left and follow the paving north to East Gate.*
 
-![Overhead and ground-level views of the bridges, viaducts and SkyTrain approaches around False Creek](Screenshots/TransportCrossings.png)
+## Highway 86
 
-*False Creek crossings. The routes follow aerial evidence. Heights and approach geometry are provisional.*
+![Looking past a sail and fountain across the pool toward an aircraft and vehicles on the rising roadway](Screenshots/Highway86Test.png)
+
+In SITE’s Highway 86 installation, the road dips into the water and rises
+again with cars, boats and aircraft arranged along it. Look across the pool
+for the aircraft, then follow the roadway to find the submarine tower and
+the small tricycle beside it.
+
+From East Gate Monorail Station, follow the waterfront west to pass beneath
+Highway 86. To start at the exhibit itself, open `Assets/Scenes/Highway86Test.unity`
+and press **Play**. Both scenes share the same model.
+
+The roadway profile and vehicle spacing are estimates. The [placement notes](Research/SOURCES.md#highway-86-vehicle-placement-evidence)
+show which 1986 photographs informed each grouping.
 
 ## Run the project
 
@@ -26,17 +38,16 @@ to the Roundhouse.
 
 ### Ride the monorail
 
+![An articulated blue and white monorail rounding a curve on the test oval](Screenshots/MonorailCurve.png)
+
+*The moving train runs in MonorailTest. The waterfront scene shows the historical route with static guideways.*
+
 Open `Assets/Scenes/MonorailTest.unity` and press **Play**. Walk through an
 open door and move clear of the doorway. The train waits eight seconds at
 each of two stations and extends the stop if you block a door. Walk between
 coaches as the train rounds the oval or step off at the next platform.
 
 [See the train at the platform](Screenshots/MonorailTest.png)
-
-### Other scenes
-
-- `Highway86Test.unity` isolates the [Highway 86 exhibit](Screenshots/Highway86Test.png) used in the waterfront scene. Vehicle shapes and positions are estimates.
-- `Calibration.unity` provides a 10 m reference for checking scale and movement.
 
 ## Contribute and reuse
 
@@ -84,7 +95,7 @@ Use Expo 86 > Import calibration fixture to update the three named primitives fr
 ## Walkable eastern waterfront
 Open `Expo 86 - Unity/Assets/Scenes/EasternWaterfront.unity` and press Play to start on the southeastern quay facing the Expo Centre apron. The explorer uses the calibration scene controls. Pale edges follow the four July 1986 traces. Rust-coloured edges span two unresolved gaps so the walking surface stays continuous. The 5 m paving grid, 1.5 m water drop, wall widths and inland and water extents are greybox display choices. Falling more than 5 m below the starting height returns you to your last safe footing, or to the start if none has been recorded. The original linework is an inactive editor overlay in the hierarchy. The historical site origin and vertical datum remain open.
 
-[Expo Centre from the quay](Screenshots/EasternWaterfront.png) · [Podium revisions](Screenshots/PodiumBeforeAfter.png)
+[Podium revisions](Screenshots/PodiumBeforeAfter.png)
 
 Follow the pale paving north with the dome on your left. Turn right into the plaza to walk beneath the three East Gate rings and through the curved canopy. Look back west from the far side to see the dome behind the entrance. Continuing north instead leads to the inferred junction 143 m from the apron. The earlier blue [route guide](Research/East-Gate-route.svg) remains disabled in the hierarchy. The [East Gate comparison](Screenshots/EastGateAlignment.png) shows the previous scene on the left and the greybox on the right. The gate dimensions, nearby roof blocks and dome exterior remain provisional. See the [source register](Research/SOURCES.md#east-gate-precinct) for the evidence and limits.
 
@@ -105,7 +116,7 @@ Look for the marina piers and the fan of sheds around the Roundhouse turntable.
 The station near the Roundhouse uses the map reference F9. Its name and platform
 layout are still uncertain.
 
-![Marina piers, the monorail guideway and the Roundhouse turntable in the Green Zone](Screenshots/Roundhouse.png)
+[Roundhouse and marina views](Screenshots/Roundhouse.png) · [False Creek crossings](Screenshots/TransportCrossings.png)
 
 The reconstruction notes trace the route from [Cambie Bridge](Research/SOURCES.md#pink-zone-and-cambie-bridge)
 to [the Roundhouse](Research/SOURCES.md#cambie-to-the-roundhouse) and explain how

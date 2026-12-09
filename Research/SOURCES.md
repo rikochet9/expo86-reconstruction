@@ -1,5 +1,28 @@
 # Expo 86 research source register
 
+## Redistribution review · 8 December 2026
+
+The initial 178 tracked files include two shoreline CSVs, one registration
+diagram, written observations and Unity reconstructions. No archival photo,
+scan or embedded raster image was found. Links identify the source owners'
+materials. The [content license](../LICENSE-CONTENT.md) covers our original
+contributions only.
+
+- **Eastern-shoreline.csv, Western-apron-retrace.csv and Eastern-site-registration.svg** use
+  observations from GeoBC roll BC86039, frames 148–149. The registration also
+  uses City of Vancouver 2022 orthophoto control. [GeoBC's FAQ](https://openmaps.gov.bc.ca/thumbs/kmlviewer_help/wimsi_faq.html)
+  requires permission to publish or commercially use preview images. It does
+  not settle reuse of manual traces. Before public release, confirm terms for
+  the traces, City control and downstream shoreline geometry, including
+  EasternShorelineReview.prefab and the waterfront scene.
+- **Expo Centre and Highway 86** are modeled from published views. The project
+  licenses its own modeling work. Check any rights in the underlying exhibit
+  designs, especially the Highway 86 installation, before public distribution
+  of models or screenshots. Keep reference photographs and plans external.
+- **Software** uses Unity packages through the package manifest. The two
+  shaders reference UnityCG.cginc from the editor. Unity supplies those
+  dependencies under its own terms.
+
 ## Priority sources
 
 ### 1. City of Vancouver Archives — Bruno Freschi records

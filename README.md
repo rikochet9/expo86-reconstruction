@@ -1,9 +1,40 @@
 # Expo 86 — Digital Reconstruction
 
-A full-site, navigable historical reconstruction of the 1986 Vancouver world's fair.
+Explore Vancouver’s 1986 world’s fair on foot. The goal is to reconstruct the
+complete fairgrounds as visitors experienced them, including the routes between
+pavilions. The current prototype covers the eastern waterfront and a separate
+Highway 86 exhibit study.
+
+![Expo Centre dome and stepped waterfront apron seen from the quay](Screenshots/EasternWaterfront.png)
+
+*Eastern waterfront. The rust-coloured edge bridges a gap in the shoreline evidence.*
+
+![Highway 86 vehicles and aircraft across the pool, with a sail in the foreground](Screenshots/Highway86Test.png)
+
+*Highway 86. Vehicle shapes and positions are provisional. Both images are
+Unity Editor previews from the saved scene cameras.*
+
+## Run the project
+
+1. Clone the repository with `git clone https://github.com/rikochet9/expo86-reconstruction.git`.
+2. Install Unity **6000.4.6f1** in Unity Hub. Add the cloned project's **Unity**
+   folder and open it. Allow the first import and package resolution to finish.
+3. Open `Assets/Scenes/EasternWaterfront.unity` and press **Play**.
+   Click the Game view to look around. Move with **WASD** or the arrow keys,
+   hold **Shift** to run and press **Esc** to release the mouse.
+
+Open `Assets/Scenes/Highway86Test.unity` to inspect the exhibit study.
+Use `Assets/Scenes/Calibration.unity` to check scale and movement.
+
+## Contribute and reuse
+
+Start with the [contribution guide](CONTRIBUTING.md), [roadmap](Planning/ROADMAP.md)
+and [source register](Research/SOURCES.md). Original code uses the [MIT License](LICENSE).
+Original models, textures and research use [CC BY 4.0](LICENSE-CONTENT.md).
+Both allow commercial reuse. Third-party sources have separate terms.
 
 ## Initial direction
-- Engine: Unity (recommended; keep data and research engine-independent where practical)
+- Engine: Unity (keep data and research engine-independent where practical)
 - Scope: the complete 1986 fairgrounds, not only surviving buildings
 - Experience: first-person exploration, with later optional free-camera and exhibit interactions
 - Historical target: the fair as it appeared during its 1986 operation
@@ -26,7 +57,7 @@ Do not assume early master-plan drawings represent the final built fair. The Van
 - `Research/` — sources, map notes, evidence, rights and confidence tracking
 - `Planning/` — milestones, scope and decisions
 - `Unity/Assets/Scripts/` — initial runtime scripts
-- `Unity/Assets/Scenes/` — scenes to be created in Unity
+- `Unity/Assets/Scenes/` — waterfront, Highway 86 and calibration scenes
 - `Unity/Assets/Data/` — structured site data
 
 ## How to start in Codex

@@ -203,13 +203,194 @@ The visitor map shows broad shoulders at both ends of the western curved apron. 
 
 ### Display panel elevation and stair projection
 
-In the central part of Melle GM_17031 the panels span about 105–110 vertical image pixels. The visible band below them is about 55–60 pixels down to the deck at the facade, while the lower stair landing is about 30–35 pixels above it. These oblique proportions motivate the model heights of 4.50 m to the panel bottoms and 2.60 m to the landing undersides with the existing 8.30 m tall panel placeholders. The four flights and their guards occupy the four gaps between the five display frontages. Panel faces project 0.20 m from their backing wall and the outermost stair parts project 0.60 m from the line joining adjacent frontage corners. These depths are provisional. Stair components remain visual greybox geometry. [Melle, July 31, 1986](https://flickr.com/photos/canadagood/3069595766)
+In the central part of Melle GM_17031 the panels span about 105–110 vertical image pixels. The visible band below them is about 55–60 pixels down to the deck at the facade, while the lower stair landing is about 30–35 pixels above it. These oblique proportions motivate the model heights of 4.50 m to the panel bottoms and 2.60 m to the landing undersides with the existing 8.30 m tall panel placeholders. From left to right, the model follows the apparent 3–1–3–1 pattern of pale front flights above the lowest landings. The rightmost gap is shadowed. Panel faces project 0.20 m from their backing wall. The stairs were moved 0.16 m outward to clear the podium. The two approach flights per bay, recessed returns, lower gallery at 4.40 m, upper terrace at 12.65 m and continuous circulation around the dome are reconstruction choices. Neither this view nor City Archives 2011-010.1947.13 establishes the complete routes or public access. The saved scene uses sloped walking colliders under the steps. [Melle, July 31, 1986](https://flickr.com/photos/canadagood/3069595766)
 
 ## Highway 86 vehicle placement evidence
 
+- SITE's 1986 views show closely spaced metal uprights along the pickup approach, rails descending into the water and open edges on the opposite bank and at the ends. The model estimates paired runs at 10–29, 34–64, 69–107 and 113–135 m from shore using the Jeep, submarine, trailer and pickup as landmarks. The reconstructed profile places low crossings at 31 and 66 m near the open car and compact, with crests at 51 and 77 m near the submarine and trailer. Distances and elevations are estimates from the photographs. The 1.02 m handrail height and submerged floor are reconstruction choices. Photos are visual references only. [SITE project views](https://sitenewyork.com/portfolio-1/project-one-7tnzy-llznb-83lxp-6xw4p-726sh-k86c6-hpckn-gd6a2-s6azh), [camper bank](https://commons.wikimedia.org/wiki/File:Hwy86-4.jpeg), [shore approach](https://www.flickr.com/photos/76277389@N00/5176170044/)
+
 - The July 1986 Architectural Record photographs on printed page 129 show the vehicles between the fountain and the rounded trailer. The upper-right view locates the roof-carried boat, twin-hull sailboat, cabin boat, outer car and smaller cycles relative to each other. The accompanying text on page 128 identifies a four-door Mercedes behind a Jeep. The prefab uses simplified silhouettes and estimated along-road distances. [Article and photographs](https://www.usmodernist.org/AR/AR-1986-07.pdf#page=132)
 - S. Lasiuk's August 24, 1986 photograph shows the canopy-topped tracked vehicle below the rear-spare utility vehicle. Its make and exact station are unresolved. [Visitor photograph](https://www.flickr.com/photos/76277389@N00/5176170044/)
-- The harbour-facing view shows the submarine tower on the far side of the rounded sedan. The July 1986 article identifies a small tricycle beside the submarine. Their modeled station of 52 m from shore is estimated. [Harbour-facing view](https://commons.wikimedia.org/wiki/File:Hwy86-2.jpeg) and [tower detail](https://commons.wikimedia.org/wiki/File:Hwy86-7.jpeg). The wheelchair and space exhibits still lack verified deck locations. The drawing collection catalogue describes 193 sheets from 1984–85. Individual sheets require comparison with installation photographs. [Architect's archive](https://searcharchives.ucalgary.ca/boak-alexander-fonds)
+- The 1986 waterfront overview and two fire engine views collected by Jesse Bowers in January 2023 show the roller descending from the shoreline car, a narrow boat and cycles, and an open-wheel racer beside the ladder-equipped GMC. The reconstruction estimates the roller at 15 m and the racer and fire engine at 20 m. The open car and Jeep in Lasiuk's view anchor the next group at roughly 36–46 m. The relative order is inferred across views. The narrow hull uses the canoe prefab and the small cycles are approximate silhouettes. Two views looking toward the rounded trailer show a finned sedan and an adjacent coupe with exposed intakes. Original photographers are unconfirmed. Images used for visual comparison only. [Photo collection](https://justacarguy.blogspot.com/2023/01/at-1986-world-exposition-in-vancouver.html)
+- The July 1986 Architectural Record photograph on page 129 shows the inclined deck and raised structure. The side view supplies the outline and opening pattern. The opposite side is mirrored. The 27-degree incline relative to the local road, 3.08 m beam and 2.65 m tower height are visual estimates from the side, elevated and aerial views. The lower bow intersects the roadway. The hull follows the lane axis. The harbour-facing view shows the submarine on the far side of the rounded sedan. The July 1986 article identifies a small tricycle beside the submarine. Their modeled station of 52 m from shore is estimated. [Harbour-facing view](https://commons.wikimedia.org/wiki/File:Hwy86-2.jpeg) and [tower detail](https://commons.wikimedia.org/wiki/File:Hwy86-7.jpeg). The upper-right photograph on page 129 places the folding wheelchair beside the helicopter, toward the land sailer. The space exhibits remain unresolved. The drawing collection catalogue describes 193 sheets from 1984–85. Individual sheets require comparison with installation photographs. [Architect's archive](https://searcharchives.ucalgary.ca/boak-alexander-fonds)
+- The additional lane placements use the existing 1986 views as visual references. Lasiuk shows the scooter and quad below the Jeep. The paired motorcycles, scooter and bicycle at the submarine rise use the upper-left plate on page 129, with the lane inferred from the tower and the distant car. The harbour photograph shows the compact and motorbike near the tanker. The upper-right plate shows the cycles between trailer and outer car and the low car beside the helicopter tail. Body styles, sizes and distances are estimates.
+- SITE's fountain photographs show the motorcycle carried in the pickup, cycles along the rail and smaller bicycles below the camper. The viaduct and end views show small cycles near the van, beneath the wing and beyond the dinghy. These photographs were used for comparison only. [SITE project photographs](https://sitenewyork.com/portfolio-1/project-one-7tnzy-llznb-83lxp-6xw4p-726sh-k86c6-hpckn-gd6a2-s6azh), [pool detail](https://westcoastmodern.org/wp-content/uploads/2026/09/SITE_Highway-86-Expo-86-Pool-Area-Bikes-300-1024x673.jpg), [viaduct](https://commons.wikimedia.org/wiki/File:Hwy86-5.jpeg), [tip](https://commons.wikimedia.org/wiki/File:Hwy86-8.jpeg).
 
 - In the upper-right photograph of [SITE’s endpoint collage](https://images.squarespace-cdn.com/content/v1/60e4723671ff06642ecfe8c9/52f6924a-8d60-44a0-8437-a1f852422b2a/highway%2B86%2Bcollage%2Bw%2Bbackground%2Bii.jpg), read left to right: loaded wagon and masted hull, recovery vehicle with two motorbikes beyond it, then a third motorbike just inside the rear-spare Jeep, the ATV and the four-door car. The masted hull uses a simplified dinghy. The lower-left photograph shows two separate pairs of shoes on the tip slope.
 - In [SITE’s central overview](https://images.squarespace-cdn.com/content/v1/60e4723671ff06642ecfe8c9/1629405431185-LT53W3O2R21F1SM132RD/Highway%2B86%2Bprocessional.300.jpg), the tall truck cab beside the rounded trailer and the cylindrical-load truck farther away appear simultaneously. The centre car runs beside the boat carrier. The triangular sail near the pool has a wheeled frame. Model positions are relative estimates.
+
+### Inferred junction north of East Gate
+
+[Route plan](East-Gate-route.svg) · [Unity comparison](../Screenshots/EastGateJunction.png)
+
+GeoBC frames [BC86039-148](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_148_thumb.jpg) and [BC86039-149](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_149_thumb.jpg), 6 July 1986, show paving continuing between the waterside roofs and the curved East Gate structures. The overhead loop and its shadow obscure part of the approach. The [Purple Zone map, printed page 21, PDF page 3](https://www.worldsfairphotos.com/expo86/sample-pages.pdf#page=3), reproduced by World's Fair Photos, identifies the gate and Centre and shows the gap between buildings to the east. Its scale and survey date are unverified. The junction is a modelling interpretation of the open area and adjoining gap. The position, branch directions and centreline through the loop have lower confidence than the broad orientation of the corridor. The branch ends mark the extent of this study. The connection onward to BC Place remains open.
+
+The 1.5 m guide follows the existing first 105.3 m and adds 37.8 m to a junction 143.0 m from the apron, with lengths rounded independently. The first row ties into the earlier line. Values use the frame 148 native pixel convention and A–C registration above. The local origin is 492500 E, 5457800 N in EPSG:26910. The nearest independent check at E differs by 5.8 m. Frame 149 is a visual cross-check from the same flight.
+
+| Feature | Frame 148 column, row | Unity X, Z (m) |
+|---|---|---|
+| EC-R01 previous limit | 446, 928 | -10.3, 152.4 |
+| EC-R01 approach | 450, 920 | -6.4, 160.0 |
+| EC-R01 approach | 455, 912 | -1.6, 167.5 |
+| EC-R01 under loop | 456, 905 | -0.5, 174.1 |
+| EC-R01 approach | 454, 898 | -2.3, 180.8 |
+| EC-J01 junction | 455, 891 | -1.3, 187.4 |
+| EC-J01 north stub | 455, 880 | -1.1, 197.9 |
+| EC-J01 east stub | 468, 891 | 11.0, 187.3 |
+
+The flat mesh extends to local Z 204 m. Its straight western continuation beyond EC-Q01 and its northern cutoff are placeholder boundaries. The guide colour and width are for review. GeoBC preview publication requires permission. Rights for the derived observations and the reproduced map remain unconfirmed. The plan and scene contain original geometry only.
+
+### East Gate precinct
+
+**Documented.** The [Purple Zone map and two entrance photographs](https://www.worldsfairphotos.com/expo86/sample-pages.pdf#page=4), printed pp. 21–22, reproduced by World's Fair Photos, identify East Gate east of the dome. The photographs show three open truss rings, a crossing in front of them and the dome to the left when looking west. The caption identifies ticket booths and turnstiles. The suspended 86 display, cables and turnstiles have not been modelled. Individual photographic dates and credits remain unresolved. [GeoBC BC86039-148](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_148_thumb.jpg) and [149](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_149_thumb.jpg), 6 July 1986, show the curved roof, adjoining open ground and blocks north of the gate. Frame 149 confirms the arrangement from the same flight.
+
+**Inferred.** Use native frame 148 pixels (column u, row v), the A–C registration above and local EPSG:26910 origin 492500 E, 5457800 N. The 5.8 m discrepancy at E excludes roof displacement and tracing uncertainty. The canopy follows an approximate bowed strip between rows 924 and 1004. Its west edge is near column 482 at row 964 and 490 at both ends, with an estimated width of 12 pixels. Four unnamed roof envelopes use column / row ranges 423–442 / 875–888, 424–440 / 912–936, 477–509 / 875–897 and 473–510 / 900–909. The two northern blocks stop at the study limit. These are roof proxies, with no verified pavilion assignments.
+
+The paving connects these row / west column / east column samples in order. They describe a continuous walking area within the apparent gaps. Shadows, the overhead loop, trees and indistinct paving edges prevent reliable curb measurements.
+
+```text
+875 445 465     889 444 475     898 445 469     910 446 469
+918 444 481     928 442 505     942 437 539     964 433 542
+985 435 540     998 439 509    1008 443 497    1017 447 479
+1034 455 470
+```
+
+**Entrance alignment revision.** In frame 148 the approximate centres of the circular traces are (540, 964), (505, 964) and (469, 964) from east to west. Frame 149 and the three symbols on the Purple Zone map support their order. The circles may include shadows or paving marks. Their centres are proxies for the truss planes, with a shared row chosen for the entrance sightline. The photo on printed p. 22 shows the nearest truss in front of the crossing. In the model the order walking west is east ring, guideway, middle ring, curved canopy, inner ring. The earlier columns 518, 490 and 463 placed two trusses through structures and are superseded.
+
+The [City of Vancouver 2022 orthophoto](https://tiles.arcgis.com/tiles/qrcTTRTwUoS8N47o/arcgis/rest/services/Orthophotos_2022/MapServer) shows the twin tracks curving toward Main Street. [Vancouver Now and Then's 1986 and 2021 comparison](https://vancouvernowandthen.com/posts/expo-86-east-gate-31ef61ea-404e-488a-ae6c-67186dceee7f) identifies the SkyTrain tracks in the entrance view. At zoom 19, join tile columns 82862–82863 and rows 179441–179443 with the northwest corner first. Hand-picked centreline pixels and projected local metres follow the City conversion above.
+
+| Mosaic column, row | Local X, Z (m) |
+|---|---|
+| 335, 110 | 60.15, 157.67 |
+| 340, 160 | 61.11, 147.95 |
+| 345, 210 | 62.08, 138.22 |
+| 350, 260 | 63.04, 128.49 |
+| 355, 310 | 64.00, 118.76 |
+| 362, 360 | 65.35, 109.03 |
+| 374, 410 | 67.68, 99.30 |
+| 392, 460 | 71.18, 89.57 |
+| 416, 510 | 75.85, 79.83 |
+
+**Inference and limits.** The greybox follows this modern trace between local Z 159.22 and 75.22 m, extending the end tangents about 1.6 m north and 4.6 m south. The 7.4 m deck width estimates roughly 38 pixels at 0.195 m/pixel. Elevated features may be displaced in aerial imagery. The modern alignment is a proxy for 1986 and the historical frame registration has metre-scale uncertainty. No engineering elevations or pier stations are established. The [comparison](../Screenshots/EastGateAlignment.png) uses a review camera east of the walkable patch. The ground ends just beyond the eastern ring.
+
+**Placeholder dimensions.** Outer radii of 14, 12 and 10.5 m and centre height 6.8 m approximate the photographed silhouette. Perspective alone cannot establish their relative sizes. Deck centre height 6.1 m, pier positions, canopy clearance of 5 m, six booth masses and 5.74 m block heights are modelling choices. The 25 mm paving offset separates the visible surface from the existing ground at Y = 0. The ground remains the walking collider. The blue guide is retained inactive. Source reproduction and derived-data permissions remain unconfirmed. No reference photographs or scans are included.
+
+### East Gate monorail
+
+**Documented.** [GeoBC BC86039-148](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_148_thumb.jpg) and [149](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_149_thumb.jpg) from 6 July 1986 show a narrow elevated loop north of the entrance, its displaced shadow and a long waterside roof on the western leg. The [Purple Zone account](https://bobbea.com/expo-86/purple.html) distinguishes the monorail station from SkyTrain and the gondolas. [World's Fair Photos, Set 8, Part 1, frame 017](https://www.worldsfairphotos.com/expo86/set-8-contact-sheet-part-1.htm) shows the track curving into a light, round-sided station with a darker open end. Only the small contact print was inspected. The [catalogue](https://www.worldsfairphotos.com/expo86/cd-3.htm) identifies East Gate. No licence for reproducing the contact sheet or the aerials is assumed.
+
+[Colin Rose, Expo 86 – monorail](https://commons.wikimedia.org/wiki/File:Expo_86_-_monorail.jpg), 1986, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), shows a dark flanged beam and blue upright supports above pedestrians. This is system-wide reference for form and relative scale. Its location is unconfirmed. The photograph also shows the rounded nose, sloping windscreen, silver body, graduated blue bands and ribbed joints used as visual references for the original meshes in MonorailTest. The photograph is not packaged with the project.
+
+**Test train.** [Harbourlink’s Von Roll installation table](https://harbourlink.info/library/vonRollMonorail.html) lists nine cars per Expo train. [Canadian Rail, 1985](https://exporail.org/canrail/canadian_rail_1962_1989/canadian-rail-384-1985.pdf#page=26) reports the pre-opening contract and a coach design specific to Expo. The test prefab uses estimated 3.8 m bodies on 4.6 m centres, two 1.25 m nose extensions and 1.6 m door openings. The 40 m platforms, 12 m curves, door operation, clear walk-through interior, undercarriage and operating speeds are prototype choices. The original seating and passenger access between cars remain unverified. This train is confined to the separate test scene.
+
+**Inferred route.** Frame 148 native column,row pairs below use the A–C conversion and local origin above. The thin light trace is distinguishable from the darker shadow around the southern bend. The section through the roof interpolates between visible approaches. The other frame confirms the overall shape. The curve is smoothed between picks. The 5.8 m discrepancy at E does not include elevated-object displacement, occlusion or tracing error.
+
+```text
+432,834  432,848  432,864  432,879  432,890  434,898
+439,905  446,909  454,910  462,908  469,903  473,896
+474,888  472,877  468,864  464,850  460,834
+```
+
+**Station and limits.** The roof envelope follows approximate corners (422,852), (442,843), (442,886) and (422,895). It supersedes the clipped northwest block and roof at columns 423–442, rows 875–888, retained inactive. The ground extension spans X −37.6 to 35 m and Z 204 to 244 m. Its edges and the two open track ends are study limits. The ground does not establish an additional shoreline segment.
+
+**Placeholders.** The model allows 4.13 m below a 0.85 m deep, 0.88 m wide beam, based on the broad scale of pedestrians under the beam in Rose's view. Twelve pier positions sample the inferred curve. Platform tops at 5.17 m, the 10.23 m roof crest, framing, colours and internal arrangement are visual estimates. Platform access, the train and the onward route remain unresolved. The [Unity comparison](../Screenshots/EastGateMonorail.png) shows matching ground and overhead viewpoints before and after.
+
+### Eastern basin and BC Place approach
+
+**Evidence.** GeoBC flight BC86039, 6 July 1986, [frame 148](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_148_thumb.jpg), [149](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_149_thumb.jpg) and [150](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_150_thumb.jpg). The first pair shows the quay, the paired guideways turning west and Highway 86 projecting into the creek. The latter pair shows the stadium's original white roof. The [Purple Zone map, printed p. 21](https://www.worldsfairphotos.com/expo86/sample-pages.pdf#page=3) identifies Yukon Territories, the People's Republic of China and Northwest Territories. The [Red Zone account](https://bobbea.com/expo-86/red.html) places Highway 86 between False Creek and the Georgia Viaduct. The [Purple Zone account](https://bobbea.com/expo-86/purple.html) distinguishes the Skyride from the monorail. Tower stations and cable heights remain unresolved. The map and web accounts provide identification only. Image redistribution and reuse rights for derived geometry remain unconfirmed. No source scans are packaged.
+
+**Registration.** [Ordered trace samples](Eastern-basin.csv) use native 1250-pixel previews with upper-left origin. The number after each feature is the first sample index in that row. Local X,Z entries are metres relative to 492500 E, 5457800 N in EPSG:26910. Apply the earlier A–C registration to frame 148. For frame 149 use a provisional translation of −453 columns, +19 rows before the same conversion. Checks include the road tip near (770,780) versus (318,800), the western beam junction near (600,698) versus (147,716) and the pointed roof corner near (460,717) versus (5,736). Residuals of a few pixels in the overlap exclude relief and changes of scale or rotation farther west. The 5.8 m discrepancy at E is local. Stadium position and the approach beyond the overlap have no independent ground control.
+
+**Highway 86.** The saved waterfront scene references the existing Highway86 prefab at unit scale with its water end at frame 148 (318,800), local (−129.16, 0, 275.43) m, and its long axis along +Z. The historic ribbon trends slightly west in image coordinates. The asset retains all 217 m of its authored length. Its inland end is unconstrained by a second surveyed tie. The opening in the ground matches the 21.4 m coping envelope at prefab station 139 m. A collision-only floor under the water at Y −0.38 m prevents falls through the opening. The shared exhibit and test scene are unchanged.
+
+**Monorail and walking routes.** The two north ends at row 834 now continue to column 160. Their separation and interpolation are inferred from the light lines around the curve and above the roofs. The next divergence is unresolved. Forty-five additional supports, their placement and the elevation profile are placeholders. Both beams rise smoothly over 80 m on either side of the crossing from 4.13 m to 8.03 m underside height, with a level section within 8 m of the exhibit axis. This allows clearance for the 6.51 m mast in the verified prefab and the 7.33 m mast observed in another revision. No survey confirms this rise. The northern 8.2 m and southern 8 m path widths are display choices. The walk toward BC Place is a connectivity test through unmodelled areas. It does not establish access across the viaduct or a specific stadium entrance.
+
+**Building and ground limits.** Frame 148 roof envelopes below are column and row ranges. The names are map-based identifications. Rectangular wall profiles, wing splits and heights are placeholders.
+
+| Block | Columns | Rows | Wall height |
+|---|---|---|---|
+| Yukon Territories | 501–533 and 500–517 | 1089–1113 and 1114–1141 | 7 m |
+| People's Republic of China | 491–528 and 473–516 | 1173–1194 and 1195–1239 | 9 m |
+| Northwest Territories | 370–417 | 1191–1236 | 8 m |
+| Unidentified waterside A and B | 168–224 and 239–294 | 735–774 and 734–773 | 8 m |
+| Unidentified inland C and D | 153–201 and 212–287 | 609–647 and 607–647 | 8 m |
+
+The unidentified curved roof uses a 7.5 m envelope. BC Place uses a 22-point aerial roof trace, a provisional 28 m rim and 52 m crown. The bowl is a massing proxy. No modern roof or mast geometry was used. The south quay flat at Z −72 m, the straight continuation west of frame 149 (490,854), and inland cutoffs are study boundaries. The rectangular water plane was enlarged to cover this patch at the existing −1.5 m surface level. Surrounding open land does not indicate a documented plaza or a fair boundary. [Matched Unity views](../Screenshots/EasternBasinComparison.png) use a longer review-camera far plane for the overview only.
+
+### Red Zone and stadium approach
+
+**Documented evidence.** The official site map reproduced in [figure 2, printed page 58, PDF page 60](https://cdnc.heyzine.com/files/uploaded/v2/60dea87b0b6a8cd4e39a244750f6c76fb3416710.pdf#page=60) credits ExpoMuseum. It shows a circular plaza west of Highway 86, adjacent pavilion groups, both viaducts, the corridor around food concession F31 and Skyride station symbols. The reproduction does not establish surveyed dimensions or the final position of every object. [GeoBC BC86039-148](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_148_thumb.jpg) and [149](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_149_thumb.jpg), 6 July 1986, provide the roof, road and paving evidence. The [Land Plaza archive](https://bobbea.com/expo-86/landplaza.html) describes a traffic jam and shows an elephant, road signs, trees and the elevated monorail. Photograph dates and individual credits are unconfirmed. Rights to reproduce the third-party materials or publish derived traces remain unresolved. No source images are included.
+
+**Inferred scene geometry.** [Red Zone samples](Red-zone.csv) use the same local grid and approximate frame 149 translation as the eastern basin. Read rows in first-sample order within a feature. The coordinates include fitted and interpolated points. The local 5.8 m discrepancy at E does not bound the error at the stadium. These samples supersede the earlier west walk. [Unity comparison](../Screenshots/RedZoneComparison.png) shows the previous scene on the left.
+
+- Land Plaza is centred near frame 148 (260,683). Its approximate 20 m radius covers the clearing between the planting rows. Ten simplified traffic masses and five signposts suggest the documented exhibit. Their count, spacing, colours and circular roadway are placeholders. The elephant and individual historic vehicles have not been reconstructed. The north spur follows row 655 west to column 143 and turns toward Georgia.
+- Additional roof envelopes use frame 148 columns / rows. West kiosks occupy 176–201 / 675–699 and 202–224 / 676–699. The eastern groups occupy 335–373 / 608–648, 338–366 / 663–692 and 388–421 / 616–647. Smaller edge blocks occupy 464–489 / 723–738, 467–490 / 743–760 and 469–490 / 764–779. Heights range from 4 to 8 m. Pavilion numbers are too indistinct to assign tenants confidently. F31 uses frame 149 blocks 350–399 / 749–790 and 400–450 / 737–798, both 7 m high.
+- The main walk crosses Highway 86 at frame 148 (318,719), about 7.6 m north of the earlier trial. The change accommodates the crest in the current shared exhibit mesh. The west walk follows the apparent open corridor around F31 to frame 149 (343,724). It stops short of a verified stadium entrance. The previous route is inactive. The westward monorail pair ends near frame 149 column 414. Its separation and supports are estimates, particularly where shadows obscure the two tracks.
+- Georgia is the southern deck and Dunsmuir the northern one. The partial decks follow the apparent centre lines. Widths of 14 and 13 m and top elevations of 12 and 13 m respectively are provisional. Both use 1.5 m deck depth. Pier positions, barriers, deck ends and clearances are model choices. Ramps and the urban connections beyond the patch are unresolved.
+- The map symbols and elongated shapes near frame 148 (450,650) and (456,1220) suggest the Red and Purple Skyride terminal sites. The straight corridor crosses the intervening water. The open 15 by 32 m shelters with 5.2 m clear height are placeholders. The inactive EditorOnly plan axis is for alignment review. The aerials do not resolve an authoritative tower schedule or cable profile.
+
+### Stadium Gate Station
+
+**Documented.** The [official site map, figure 2, printed page 58](https://cdnc.heyzine.com/files/uploaded/v2/60dea87b0b6a8cd4e39a244750f6c76fb3416710.pdf#page=60) places the monorail station symbol by F27 on the western side of the covered plaza, south of BC Place. Compare the roof pattern, curves and building envelopes in GeoBC [BC86039-149](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_149_thumb.jpg) and [BC86039-150](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_150_thumb.jpg), 6 July 1986. The canopy conceals the precise beam positions.
+
+The [BC Pavilion photograph by Jerrye and Roy Klotz MD](https://commons.wikimedia.org/wiki/File:BRITISH_COLUMBIA_PAVILION_AT_EXPO_86,_VANCOUVER,_B.C..jpg) shows the crowded fair, overhead space frame and elevated approach into the building. Commons lists CC BY-SA 3.0 and a 2008 file date. The original exposure date is unverified. [RRX, Stadium Gate Station](https://rrx.ca/stadium-gate-station/) identifies the opening and shows the second-floor channel, slatted ceiling, dividers and platform edges after the fair. It describes exit stairs and removal of the single running beam. Those later photos document surviving structure, with the equipment and later finishes excluded from the reconstruction. RRX also reports the station building was subsequently demolished. Reuse rights for RRX photographs, map reproduction and aerial-derived content remain unresolved. No source photographs or scans are bundled.
+
+**Inferred.** Frame 149 native column,row pairs below use the eastern basin's approximate translation to frame 148. Frame 150 is a visual check only. The inferred station centre (305,815) projects to about X −569.2 m, Z 248.9 m in the local grid. The two existing beam ends at column 414 connect to these smoothed alignments. A single beam enters the station. The southern curve is a separate interpretation of the open-air trace. Its separation beneath the canopy and the positions of the 22 new supports are uncertain. Neither open end is a historical terminus.
+
+```text
+Station    414,815 396,815 378,815 360,815 347,815 331,815 323,815
+           305,815 287,815 270,817 256,823 247,835 243,849 245,862
+South      414,819 397,819 381,820 367,825 358,835 353,850
+           351,865 347,878 339,891 327,901 314,911
+```
+
+**Greybox choices.** The 42 m by 24 m station envelope, 5.2 m platform level, 13.8 m roof height, two platform widths, dividers and F27 wing are provisional. The 30 visible steps cover a continuous 12 m walking slope to the southern platform. The east stair is an access hypothesis. The 64 m by 54 m open canopy frame reaches 17 m above plaza level and omits glazing. The new ground extends the earlier straight land cutoff locally. Its outer boundary is temporary and must not be used for shoreline registration. [Comparison from four matching cameras](../Screenshots/StadiumGateComparison.png).
+
+### Pink Zone and Cambie Bridge
+
+**Documented.** The [official site map, printed page 58](https://cdnc.heyzine.com/files/uploaded/v2/60dea87b0b6a8cd4e39a244750f6c76fb3416710.pdf#page=60) marks the station at Cambie. The [photographs and captions on printed page 66](https://www.worldsfairphotos.com/expo86/sample-pages.pdf#page=8) show Centre Port and the paired beams approaching the station under the bridge. Compare 6 July 1986 GeoBC frames [149](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_149_thumb.jpg) and [150](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_150_thumb.jpg). Reproduction and derivative-use rights remain unconfirmed. No scans or photographs are included.
+
+**Inferred layout.** Seven overlapping image patches gave shifts of 427–428 columns and 26–27 rows from 149 to 150. Subtract (428, 26.5) from frame 150 pixels before applying the existing frame 149 transform. This checks local alignment only. The following smoothed picks continue the earlier beams, replacing both end caps and the temporary plaza edge.
+
+~~~text
+Station   673,888.5 689,917 704,948 696,979 680,994 644,1022 610,1042 593,1043 455,1043 417,1043
+South     742,937.5 727,949 712,962 699,982 683,997.5 647,1025.5 611,1046 593,1047 455,1047 417,1047
+~~~
+
+**Provisional geometry.** The bridge obscures the station plan. Two 38 × 6.3 m side platforms at 5.2 m, east stairs, 39 beam piers, a 28 m wide bridge segment with a 12.8 m deck surface and partial ramps are modelling choices. The six roof envelopes, pedestrian strips, dock outline and quay simplify the aerial. The western cut, straight inland limits and bridge ends are study boundaries. The tracks continue beyond this section. [Unity views](../Screenshots/CambieStation.png).
+
+### Cambie to the Roundhouse
+
+**Documented.** The [official map, printed page 58](https://cdnc.heyzine.com/files/uploaded/v2/60dea87b0b6a8cd4e39a244750f6c76fb3416710.pdf#page=60) shows the two bends, marina, Roundhouse fan, turntable and station symbol beside F9. Compare the July 1986 GeoBC aerials [150](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_150_thumb.jpg), [151](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_151_thumb.jpg) and [152](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_152_thumb.jpg). [Al Sholund’s historical account, City of Port Moody](https://www.portmoody.ca/arts-culture-and-heritage/heritage-and-history/al-sholund-s-historical-insights/) records Engine 374 on the turntable during the fair and the surrounding brick paving. Rights to reproduce the map, photographs and aerial-derived material remain unresolved. No source imagery is bundled.
+
+**Inferred.** Six overlapping patches put frame 151 about 454–455 pixels east and 35–36 pixels up from the same image features in frame 150. Convert frame 151 column,row to frame 150 by subtracting 454.5 from the column and adding 35.5 to the row. Frame 152 checks the western split. Selected frame 151 image picks follow. These are approximate traces, not surveyed positions.
+
+~~~text
+Shared corridor   871.5,1009.5 710,1014 645,1039 601,1027 545,990 502,1016 446,1072
+Roundhouse side   430,1085 400,1106 341,1110 281,1111
+Station side      434,1088 408,1116 376,1135 341,1136 282,1134
+Turntable centre  422,1042
+~~~
+
+**Provisional.** F9 is a map reference, not a confirmed station name. The southern beam passes through the model station. Platform arrangement, stairs, support placement, roof heights, pier widths, marina links, locomotive details and the 12 radial bays are estimates. Unidentified roof masses stand in for building groups. The straight southern and western cuts are study limits. Both tracks continue beyond the cut. [Unity views](../Screenshots/Roundhouse.png).
+
+### False Creek transport approaches
+
+**Evidence.** The 6 July 1986 GeoBC flight shows the viaducts and SkyTrain bends in [148](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_148_thumb.jpg) and [149](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_149_thumb.jpg), Cambie’s north ramps in [150](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_150_thumb.jpg), and the crossing and south approach in the oppositely oriented [190](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_190_thumb.jpg) and [191](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_191_thumb.jpg). The [SEABC bridge description, PDF page 7](https://www.seabc.ca/wordpress/files/notable_structures/Vancouver_Notable_Structures_IABSE_SEABC_2017.pdf#page=7) records twin concrete boxes, six lanes, 1,100 m structural length, 33–84 m spans, 14 m marine clearance and 4.3 m and 1.8 m pedestrian facilities. These reference dimensions do not fix the project’s water datum or the original position of each pier.
+
+The [January 1986 transit publication](https://buzzer.translink.ca/wp-content/uploads/2010/12/1986_01-Quarterly.pdf#page=6) identifies Stadium and Main. The [City station report](https://vancouver.ca/files/cov/committees/de416346-1399-main-street.pdf#page=8) concerns a later retrofit. The east station house was excluded. The [City 2022 orthophoto](https://tiles.arcgis.com/tiles/qrcTTRTwUoS8N47o/arcgis/rest/services/Orthophotos_2022/MapServer) supplies a modern alignment proxy under overlapping decks. Source reuse and derivative permissions remain unconfirmed. No source images were bundled.
+
+**Inferred traces.** Continue the earlier Red Zone decks in native columns and rows. Representative picks follow in order. For SkyTrain’s west approach use City zoom 17, with (0,0) at the northwest of column 20713 row 44858. Negative pixels are in neighbouring tiles. Local X = 60.15 + 0.7784 (u − 723.75), Z = 157.67 − 0.7784 (v − 603.5). The adjusted curve passes below both viaducts and clears the Highway 86 exhibit. One provisional Georgia pier and cap moved 9 m west along the deck.
+
+~~~text
+Georgia west 149    115,355 180,411 242,465 263,482
+Georgia east 148    475,593 627,595 738,597 824,610 915,646
+Dunsmuir west 149   329,259 397,320 482,396 556,458
+Dunsmuir east 148   475,556 558,566 711,571 834,589 922,629
+Cambie north 150    455,1045 456,899 451,820 418,753 391,725
+Cambie ramp ends    234,813 and 682,834 in frame 150
+SkyTrain City       -3,-195 186,-15 353,95 503,124 606,165 650,213 695,315 718,550
+SkyTrain east 148   546,1018 620,1044 690,1060 768,1081 897,1136 942,1151
+~~~
+
+**Greybox limits.** Model centreline lengths are approximately 1,109 m for Cambie including the approaches, 1,087 m for Dunsmuir, 1,257 m for Georgia and 1,424 m for SkyTrain. The south approach uses station-relative offsets guided by frame 190. Grades, pier intervals, ramp junctions, painted lines, the plain ground beyond the fair, station envelopes and track spacing are provisional. Approach cuts are study limits. No tunnel interior, operating trains or complete interchange network is implied. [Edit and Play Mode views](../Screenshots/TransportCrossings.png).

@@ -2,29 +2,41 @@
 
 Explore Vancouver’s 1986 world’s fair on foot. The goal is to reconstruct the
 complete fairgrounds as visitors experienced them, including the routes between
-pavilions. The current prototype covers the eastern waterfront and a separate
-Highway 86 exhibit study.
+pavilions. The walkable greybox follows False Creek from the Purple Zone and
+Expo Centre through East Gate and Highway 86, past BC Place and Cambie Bridge
+to the Roundhouse.
 
-![Expo Centre dome and stepped waterfront apron seen from the quay](Screenshots/EasternWaterfront.png)
+![An articulated blue and white monorail rounding a curve on the test oval](Screenshots/MonorailCurve.png)
 
-*Eastern waterfront. The rust-coloured edge bridges a gap in the shoreline evidence.*
+*The moving train runs in MonorailTest. The waterfront scene shows the historical route with static guideways.*
 
-![Highway 86 vehicles and aircraft across the pool, with a sail in the foreground](Screenshots/Highway86Test.png)
+![Overhead and ground-level views of the bridges, viaducts and SkyTrain approaches around False Creek](Screenshots/TransportCrossings.png)
 
-*Highway 86. Vehicle shapes and positions are provisional. Both images are
-Unity Editor previews from the saved scene cameras.*
+*False Creek crossings. The routes follow aerial evidence. Heights and approach geometry are provisional.*
 
 ## Run the project
 
 1. Clone the repository with `git clone https://github.com/rikochet9/expo86-reconstruction.git`.
-2. Install Unity **6000.4.6f1** in Unity Hub. Add the cloned project's **Unity**
+2. Install Unity **6000.4.6f1** in Unity Hub. Add the cloned project's **Expo 86 - Unity**
    folder and open it. Allow the first import and package resolution to finish.
 3. Open `Assets/Scenes/EasternWaterfront.unity` and press **Play**.
    Click the Game view to look around. Move with **WASD** or the arrow keys,
-   hold **Shift** to run and press **Esc** to release the mouse.
+   hold **Shift** to run, hold **Space** for jetpack thrust and press **Esc**
+   to release the mouse.
 
-Open `Assets/Scenes/Highway86Test.unity` to inspect the exhibit study.
-Use `Assets/Scenes/Calibration.unity` to check scale and movement.
+### Ride the monorail
+
+Open `Assets/Scenes/MonorailTest.unity` and press **Play**. Walk through an
+open door and move clear of the doorway. The train waits eight seconds at
+each of two stations and extends the stop if you block a door. Walk between
+coaches as the train rounds the oval or step off at the next platform.
+
+[See the train at the platform](Screenshots/MonorailTest.png)
+
+### Other scenes
+
+- `Highway86Test.unity` isolates the [Highway 86 exhibit](Screenshots/Highway86Test.png) used in the waterfront scene. Vehicle shapes and positions are estimates.
+- `Calibration.unity` provides a 10 m reference for checking scale and movement.
 
 ## Contribute and reuse
 
@@ -57,19 +69,45 @@ Do not assume early master-plan drawings represent the final built fair. The Van
 ## Repository structure
 - `Research/` — sources, map notes, evidence, rights and confidence tracking
 - `Planning/` — milestones, scope and decisions
-- `Unity/Assets/Scripts/` — initial runtime scripts
-- `Unity/Assets/Scenes/` — waterfront, Highway 86 and calibration scenes
-- `Unity/Assets/Data/` — structured site data
+- `Expo 86 - Unity/Assets/Scripts/` — explorer controls, fall recovery and monorail movement
+- `Expo 86 - Unity/Assets/Scenes/` — waterfront, monorail, Highway 86 and calibration scenes
+- `Expo 86 - Unity/Assets/Data/` — structured site data
 
 ## How to start in Codex
 Open this folder as a project and give Codex the prompt in `CODEX_START_HERE.md`.
 
 ## Running the calibration milestone
-Open the Unity folder in Unity 6000.4.6f1, open Assets/Scenes/Calibration.unity and press Play. Walk using WASD or arrow keys. Hold either Shift key while moving to run. Click in the Game view for mouse look and press Escape to release it. The 10 m strip runs along +Z. The block is 10 m east and 10 m north of the local origin. All geometry is synthetic.
+Open the **Expo 86 - Unity** folder in Unity 6000.4.6f1, open Assets/Scenes/Calibration.unity and press Play. Walk using WASD or arrow keys. Hold either Shift key while moving to run. Click in the Game view for mouse look and press Escape to release it. The 10 m strip runs along +Z. The block is 10 m east and 10 m north of the local origin. All geometry is synthetic.
 
 Use Expo 86 > Import calibration fixture to update the three named primitives from Assets/Data/Calibration.json. Their transforms are importer-owned. The player and light are authored in the saved scene.
 
 ## Walkable eastern waterfront
-Open Unity/Assets/Scenes/EasternWaterfront.unity and press Play to start on the southeastern quay facing the Expo Centre apron. The explorer uses the calibration scene controls. Pale edges follow the four July 1986 traces. Rust-coloured edges span two unresolved gaps so the walking surface stays continuous. The 5 m paving grid, 1.5 m water drop, wall widths and inland and water extents are greybox display choices. Leaving the patch and falling 5 m below the starting height returns the explorer to spawn. The original linework is an inactive editor overlay in the hierarchy. The historical site origin and vertical datum remain open.
+Open `Expo 86 - Unity/Assets/Scenes/EasternWaterfront.unity` and press Play to start on the southeastern quay facing the Expo Centre apron. The explorer uses the calibration scene controls. Pale edges follow the four July 1986 traces. Rust-coloured edges span two unresolved gaps so the walking surface stays continuous. The 5 m paving grid, 1.5 m water drop, wall widths and inland and water extents are greybox display choices. Falling more than 5 m below the starting height returns you to your last safe footing, or to the start if none has been recorded. The original linework is an inactive editor overlay in the hierarchy. The historical site origin and vertical datum remain open.
 
-The blue strip beside the Expo Centre follows the first 105 m of inferred pedestrian alignment heading north toward BC Place. The faceted dome and stepped base are a provisional exterior study. Continue past the apron along the blue strip to see the landmark from the route.
+[Expo Centre from the quay](Screenshots/EasternWaterfront.png) · [Podium revisions](Screenshots/PodiumBeforeAfter.png)
+
+Follow the pale paving north with the dome on your left. Turn right into the plaza to walk beneath the three East Gate rings and through the curved canopy. Look back west from the far side to see the dome behind the entrance. Continuing north instead leads to the inferred junction 143 m from the apron. The earlier blue [route guide](Research/East-Gate-route.svg) remains disabled in the hierarchy. The [East Gate comparison](Screenshots/EastGateAlignment.png) shows the previous scene on the left and the greybox on the right. The gate dimensions, nearby roof blocks and dome exterior remain provisional. See the [source register](Research/SOURCES.md#east-gate-precinct) for the evidence and limits.
+
+Continue north beneath the turnaround to reach [East Gate Monorail Station](Screenshots/EastGateMonorail.png) on the waterside. Follow the pale paving around the bend and west beneath Highway 86. Turn right just after the crossing to walk around [Land Plaza](Screenshots/RedZone.png), then head north toward the viaducts. To reach the stadium approach, stay on the main walk beside the twin beams and follow the bend around F31 toward the white roof of BC Place. At the other end of the walk, head south from the Expo Centre along the narrow quay to the Purple Zone pavilion blocks.
+
+The [Red Zone notes](Research/SOURCES.md#red-zone-and-stadium-approach) cover route uncertainty and the two provisional Skyride terminals. The straight Skyride guide is inactive in the scene hierarchy. Tower placement, cable heights and the stadium entrance remain unresolved.
+
+See the [basin comparison](Screenshots/EasternBasinComparison.png) and [placement notes](Research/SOURCES.md#eastern-basin-and-bc-place-approach). The open areas around the stadium, the monorail crossing height and the route beyond the traced paving are provisional. The scene does not yet show the complete fair boundary.
+
+## Stadium Gate Station
+
+Follow the monorail west from Highway 86. Walk beneath the open plaza frame. Where the paving turns right around F31 toward BC Place, continue toward the stair on the left of the single beam entering the building. The stair leads to the platform. See the [station views](Screenshots/StadiumGateComparison.png) and [evidence notes](Research/SOURCES.md#stadium-gate-station).
+
+## From Cambie Bridge to the Roundhouse
+
+Continue west past the Pink Zone and [Cambie Station](Screenshots/CambieStation.png).
+Look for the marina piers and the fan of sheds around the Roundhouse turntable.
+The station near the Roundhouse uses the map reference F9. Its name and platform
+layout are still uncertain.
+
+![Marina piers, the monorail guideway and the Roundhouse turntable in the Green Zone](Screenshots/Roundhouse.png)
+
+The reconstruction notes trace the route from [Cambie Bridge](Research/SOURCES.md#pink-zone-and-cambie-bridge)
+to [the Roundhouse](Research/SOURCES.md#cambie-to-the-roundhouse) and explain how
+the [Georgia and Dunsmuir viaducts, Cambie Bridge and SkyTrain approaches](Research/SOURCES.md#false-creek-transport-approaches)
+were aligned across aerial photographs.

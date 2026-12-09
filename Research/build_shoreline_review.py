@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "Research/Eastern-shoreline.csv"
-TARGET = ROOT / "Unity/Assets/Data/EasternShorelineReview.prefab"
+TARGET = ROOT / "Expo 86 - Unity/Assets/Data/EasternShorelineReview.prefab"
 # Round-grid pivot for this review object only, in EPSG:26910 metres.
 EAST, NORTH = 492500, 5457800
 

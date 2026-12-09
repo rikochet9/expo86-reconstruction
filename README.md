@@ -30,8 +30,9 @@ Use `Assets/Scenes/Calibration.unity` to check scale and movement.
 
 Start with the [contribution guide](CONTRIBUTING.md), [roadmap](Planning/ROADMAP.md)
 and [source register](Research/SOURCES.md). Original code uses the [MIT License](LICENSE).
-Original models, textures and research use [CC BY 4.0](LICENSE-CONTENT.md).
-Both allow commercial reuse. Third-party sources have separate terms.
+Original assets and research use [CC BY-NC 4.0](LICENSE-CONTENT.md), which
+allows noncommercial sharing and adaptation with attribution.
+Third-party sources have separate terms.
 
 ## Initial direction
 - Engine: Unity (keep data and research engine-independent where practical)

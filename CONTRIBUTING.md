@@ -14,7 +14,7 @@ give units, coordinate reference system or local origin and any error estimate.
 
 Link to archival material unless its terms explicitly allow redistribution.
 For third-party files, document permission for sharing, adaptation and
-commercial reuse, including required credits. Keep restricted files outside Git.
+noncommercial reuse, including required credits. Keep restricted files outside Git.
 
 ## Submit a change
 
@@ -27,5 +27,5 @@ commercial reuse, including required credits. Keep restricted files outside Git.
    uncertainties. Mention any checks you couldn't run.
 
 By submitting original work you agree to license code under [MIT](LICENSE)
-and original assets and research under [CC BY 4.0](LICENSE-CONTENT.md).
+and original assets and research under [CC BY-NC 4.0](LICENSE-CONTENT.md).
 Include the credit you want used for your contributions.

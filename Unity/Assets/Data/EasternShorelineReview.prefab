@@ -1,0 +1,778 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &20287403869830679
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 327154335912216}
+  m_Layer: 0
+  m_Name: EasternShorelineReview
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &327154335912216
+Transform:
+  m_GameObject: {fileID: 20287403869830679}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 43642708867892444}
+  - {fileID: 9175856622333178}
+  - {fileID: 70571886727407764}
+  - {fileID: 36149333669784533}
+  m_Father: {fileID: 0}
+--- !u!1 &60190430492535963
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 43642708867892444}
+  m_Layer: 0
+  m_Name: EC-Q01
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &43642708867892444
+Transform:
+  m_GameObject: {fileID: 60190430492535963}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 34136408880112864}
+  - {fileID: 42461932297882910}
+  m_Father: {fileID: 327154335912216}
+--- !u!1 &37431256175883840
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 34136408880112864}
+  - component: {fileID: 55812743995458731}
+  - component: {fileID: 30916163458121734}
+  m_Layer: 0
+  m_Name: EC-Q01-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &34136408880112864
+Transform:
+  m_GameObject: {fileID: 37431256175883840}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0.999977175985, z: 0, w: 0.00675629410427}
+  m_LocalPosition: {x: -37.85, y: 0, z: 136.1}
+  m_LocalScale: {x: 1, y: 0.05, z: 37.0033782}
+  m_Children: []
+  m_Father: {fileID: 43642708867892444}
+--- !u!33 &55812743995458731
+MeshFilter:
+  m_GameObject: {fileID: 37431256175883840}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &30916163458121734
+MeshRenderer:
+  m_GameObject: {fileID: 37431256175883840}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &3395142293363391
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 42461932297882910}
+  - component: {fileID: 20563422432117693}
+  - component: {fileID: 5619847307343111}
+  m_Layer: 0
+  m_Name: EC-Q01-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &42461932297882910
+Transform:
+  m_GameObject: {fileID: 3395142293363391}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0.999975380373, z: 0, w: 0.00701702554787}
+  m_LocalPosition: {x: -38.3, y: 0, z: 103.35}
+  m_LocalScale: {x: 1, y: 0.05, z: 28.5028069}
+  m_Children: []
+  m_Father: {fileID: 43642708867892444}
+--- !u!33 &20563422432117693
+MeshFilter:
+  m_GameObject: {fileID: 3395142293363391}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &5619847307343111
+MeshRenderer:
+  m_GameObject: {fileID: 3395142293363391}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &7808847163547848
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9175856622333178}
+  m_Layer: 0
+  m_Name: EC-A01
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &9175856622333178
+Transform:
+  m_GameObject: {fileID: 7808847163547848}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 57615394649710236}
+  - {fileID: 57445396565392412}
+  - {fileID: 65976159561222566}
+  - {fileID: 18982692859998535}
+  - {fileID: 35449780800402676}
+  m_Father: {fileID: 327154335912216}
+--- !u!1 &51942024561066009
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 57615394649710236}
+  - component: {fileID: 59816858432489371}
+  - component: {fileID: 63084925801955725}
+  m_Layer: 0
+  m_Name: EC-A01-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &57615394649710236
+Transform:
+  m_GameObject: {fileID: 51942024561066009}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0.659372992861, z: 0, w: 0.751815972354}
+  m_LocalPosition: {x: -42.3, y: 0, z: 89.6}
+  m_LocalScale: {x: 1, y: 0.05, z: 7.66550716}
+  m_Children: []
+  m_Father: {fileID: 9175856622333178}
+--- !u!33 &59816858432489371
+MeshFilter:
+  m_GameObject: {fileID: 51942024561066009}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &63084925801955725
+MeshRenderer:
+  m_GameObject: {fileID: 51942024561066009}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &59077198584100086
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 57445396565392412}
+  - component: {fileID: 33004996544600904}
+  - component: {fileID: 1962410605616941}
+  m_Layer: 0
+  m_Name: EC-A01-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &57445396565392412
+Transform:
+  m_GameObject: {fileID: 59077198584100086}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0.702935312861, z: 0, w: 0.711253784477}
+  m_LocalPosition: {x: -50.35, y: 0, z: 90.15}
+  m_LocalScale: {x: 1, y: 0.05, z: 8.50058821}
+  m_Children: []
+  m_Father: {fileID: 9175856622333178}
+--- !u!33 &33004996544600904
+MeshFilter:
+  m_GameObject: {fileID: 59077198584100086}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &1962410605616941
+MeshRenderer:
+  m_GameObject: {fileID: 59077198584100086}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &44413202139211344
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 65976159561222566}
+  - component: {fileID: 66208684126051115}
+  - component: {fileID: 30419306085195523}
+  m_Layer: 0
+  m_Name: EC-A01-3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &65976159561222566
+Transform:
+  m_GameObject: {fileID: 44413202139211344}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0.743661543099, z: 0, w: 0.668556287321}
+  m_LocalPosition: {x: -58.35, y: 0, z: 89.8}
+  m_LocalScale: {x: 1, y: 0.05, z: 7.54254599}
+  m_Children: []
+  m_Father: {fileID: 9175856622333178}
+--- !u!33 &66208684126051115
+MeshFilter:
+  m_GameObject: {fileID: 44413202139211344}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &30419306085195523
+MeshRenderer:
+  m_GameObject: {fileID: 44413202139211344}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &14131149909661199
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 18982692859998535}
+  - component: {fileID: 43874389869725244}
+  - component: {fileID: 30838808175066819}
+  m_Layer: 0
+  m_Name: EC-A01-4
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &18982692859998535
+Transform:
+  m_GameObject: {fileID: 14131149909661199}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0.784368020756, z: 0, w: 0.620295742381}
+  m_LocalPosition: {x: -65.9, y: 0, z: 88.5}
+  m_LocalScale: {x: 1, y: 0.05, z: 7.81024968}
+  m_Children: []
+  m_Father: {fileID: 9175856622333178}
+--- !u!33 &43874389869725244
+MeshFilter:
+  m_GameObject: {fileID: 14131149909661199}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &30838808175066819
+MeshRenderer:
+  m_GameObject: {fileID: 14131149909661199}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &41584235554283986
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 35449780800402676}
+  - component: {fileID: 13555661448595365}
+  - component: {fileID: 35875046552142339}
+  m_Layer: 0
+  m_Name: EC-A01-5
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &35449780800402676
+Transform:
+  m_GameObject: {fileID: 41584235554283986}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0.836397188291, z: 0, w: 0.548123839491}
+  m_LocalPosition: {x: -73.95, y: 0, z: 85.75}
+  m_LocalScale: {x: 1, y: 0.05, z: 9.27038295}
+  m_Children: []
+  m_Father: {fileID: 9175856622333178}
+--- !u!33 &13555661448595365
+MeshFilter:
+  m_GameObject: {fileID: 41584235554283986}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &35875046552142339
+MeshRenderer:
+  m_GameObject: {fileID: 41584235554283986}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &2945655281471892
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 70571886727407764}
+  m_Layer: 0
+  m_Name: EC-A02
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &70571886727407764
+Transform:
+  m_GameObject: {fileID: 2945655281471892}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 58843753508355458}
+  - {fileID: 12781426586845995}
+  - {fileID: 57229956314400097}
+  - {fileID: 41631360872294281}
+  - {fileID: 69387838633703944}
+  - {fileID: 62786026585592447}
+  - {fileID: 46419330511833850}
+  - {fileID: 53194025850110110}
+  - {fileID: 52350629397513454}
+  m_Father: {fileID: 327154335912216}
+--- !u!1 &15779033746499900
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 58843753508355458}
+  - component: {fileID: 45073308895464324}
+  - component: {fileID: 47432790240898172}
+  m_Layer: 0
+  m_Name: EC-A02-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &58843753508355458
+Transform:
+  m_GameObject: {fileID: 15779033746499900}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.925563728635, z: 0, w: 0.378591843858}
+  m_LocalPosition: {x: -78.3, y: 0, z: 14.55}
+  m_LocalScale: {x: 1, y: 0.05, z: 7.9906195}
+  m_Children: []
+  m_Father: {fileID: 70571886727407764}
+--- !u!33 &45073308895464324
+MeshFilter:
+  m_GameObject: {fileID: 15779033746499900}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &47432790240898172
+MeshRenderer:
+  m_GameObject: {fileID: 15779033746499900}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &55618344792633911
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 12781426586845995}
+  - component: {fileID: 52101976584957776}
+  - component: {fileID: 2069625696433119}
+  m_Layer: 0
+  m_Name: EC-A02-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &12781426586845995
+Transform:
+  m_GameObject: {fileID: 55618344792633911}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.894975917277, z: 0, w: 0.446114455599}
+  m_LocalPosition: {x: -72.25, y: 0, z: 9.25}
+  m_LocalScale: {x: 1, y: 0.05, z: 8.14002457}
+  m_Children: []
+  m_Father: {fileID: 70571886727407764}
+--- !u!33 &52101976584957776
+MeshFilter:
+  m_GameObject: {fileID: 55618344792633911}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &2069625696433119
+MeshRenderer:
+  m_GameObject: {fileID: 55618344792633911}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &43432190040712721
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 57229956314400097}
+  - component: {fileID: 53162590400036578}
+  - component: {fileID: 31839970506060067}
+  m_Layer: 0
+  m_Name: EC-A02-3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &57229956314400097
+Transform:
+  m_GameObject: {fileID: 43432190040712721}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.877226794053, z: 0, w: 0.48007619374}
+  m_LocalPosition: {x: -65.25, y: 0, z: 4.4}
+  m_LocalScale: {x: 1, y: 0.05, z: 8.90449325}
+  m_Children: []
+  m_Father: {fileID: 70571886727407764}
+--- !u!33 &53162590400036578
+MeshFilter:
+  m_GameObject: {fileID: 43432190040712721}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &31839970506060067
+MeshRenderer:
+  m_GameObject: {fileID: 43432190040712721}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &28806655108530816
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 41631360872294281}
+  - component: {fileID: 51508633037870765}
+  - component: {fileID: 12794547649400859}
+  m_Layer: 0
+  m_Name: EC-A02-4
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &41631360872294281
+Transform:
+  m_GameObject: {fileID: 28806655108530816}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.803121222258, z: 0, w: 0.59581566139}
+  m_LocalPosition: {x: -58.2, y: 0, z: 1}
+  m_LocalScale: {x: 1, y: 0.05, z: 6.89637586}
+  m_Children: []
+  m_Father: {fileID: 70571886727407764}
+--- !u!33 &51508633037870765
+MeshFilter:
+  m_GameObject: {fileID: 28806655108530816}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &12794547649400859
+MeshRenderer:
+  m_GameObject: {fileID: 28806655108530816}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &7125865445811085
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 69387838633703944}
+  - component: {fileID: 54566462770888272}
+  - component: {fileID: 67274546096732495}
+  m_Layer: 0
+  m_Name: EC-A02-5
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &69387838633703944
+Transform:
+  m_GameObject: {fileID: 7125865445811085}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.756675025153, z: 0, w: 0.653791179437}
+  m_LocalPosition: {x: -51.15, y: 0, z: -0.55}
+  m_LocalScale: {x: 1, y: 0.05, z: 7.58023746}
+  m_Children: []
+  m_Father: {fileID: 70571886727407764}
+--- !u!33 &54566462770888272
+MeshFilter:
+  m_GameObject: {fileID: 7125865445811085}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &67274546096732495
+MeshRenderer:
+  m_GameObject: {fileID: 7125865445811085}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &46886375310950424
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 62786026585592447}
+  - component: {fileID: 58684162309310606}
+  - component: {fileID: 6872460918525829}
+  m_Layer: 0
+  m_Name: EC-A02-6
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &62786026585592447
+Transform:
+  m_GameObject: {fileID: 46886375310950424}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.664229123321, z: 0, w: 0.747529044072}
+  m_LocalPosition: {x: -43.6, y: 0, z: -0.65}
+  m_LocalScale: {x: 1, y: 0.05, z: 7.65310395}
+  m_Children: []
+  m_Father: {fileID: 70571886727407764}
+--- !u!33 &58684162309310606
+MeshFilter:
+  m_GameObject: {fileID: 46886375310950424}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &6872460918525829
+MeshRenderer:
+  m_GameObject: {fileID: 46886375310950424}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &45058766600820995
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 46419330511833850}
+  - component: {fileID: 63138127121619542}
+  - component: {fileID: 1526822440721833}
+  m_Layer: 0
+  m_Name: EC-A02-7
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &46419330511833850
+Transform:
+  m_GameObject: {fileID: 45058766600820995}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.576729983452, z: 0, w: 0.816934835949}
+  m_LocalPosition: {x: -36, y: 0, z: 1.15}
+  m_LocalScale: {x: 1, y: 0.05, z: 8.06535802}
+  m_Children: []
+  m_Father: {fileID: 70571886727407764}
+--- !u!33 &63138127121619542
+MeshFilter:
+  m_GameObject: {fileID: 45058766600820995}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &1526822440721833
+MeshRenderer:
+  m_GameObject: {fileID: 45058766600820995}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &49403200338141091
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 53194025850110110}
+  - component: {fileID: 28446802892623844}
+  - component: {fileID: 37821258340868070}
+  m_Layer: 0
+  m_Name: EC-A02-8
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &53194025850110110
+Transform:
+  m_GameObject: {fileID: 49403200338141091}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.486842221719, z: 0, w: 0.873489926188}
+  m_LocalPosition: {x: -28.4, y: 0, z: 4.85}
+  m_LocalScale: {x: 1, y: 0.05, z: 8.93588272}
+  m_Children: []
+  m_Father: {fileID: 70571886727407764}
+--- !u!33 &28446802892623844
+MeshFilter:
+  m_GameObject: {fileID: 49403200338141091}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &37821258340868070
+MeshRenderer:
+  m_GameObject: {fileID: 49403200338141091}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &61727204756775936
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 52350629397513454}
+  - component: {fileID: 53346785890679306}
+  - component: {fileID: 37205420042518609}
+  m_Layer: 0
+  m_Name: EC-A02-9
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &52350629397513454
+Transform:
+  m_GameObject: {fileID: 61727204756775936}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.386767528848, z: 0, w: 0.92217724903}
+  m_LocalPosition: {x: -21.75, y: 0, z: 10}
+  m_LocalScale: {x: 1, y: 0.05, z: 7.9906195}
+  m_Children: []
+  m_Father: {fileID: 70571886727407764}
+--- !u!33 &53346785890679306
+MeshFilter:
+  m_GameObject: {fileID: 61727204756775936}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &37205420042518609
+MeshRenderer:
+  m_GameObject: {fileID: 61727204756775936}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &59156576513061556
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 36149333669784533}
+  m_Layer: 0
+  m_Name: EC-Q02
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &36149333669784533
+Transform:
+  m_GameObject: {fileID: 59156576513061556}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 32359617921598208}
+  - {fileID: 48999248305963818}
+  - {fileID: 54177602080672112}
+  - {fileID: 38221628556456838}
+  - {fileID: 17798013926591693}
+  - {fileID: 70931240943473508}
+  m_Father: {fileID: 327154335912216}
+--- !u!1 &2323416908416961
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 32359617921598208}
+  - component: {fileID: 3924017126042152}
+  - component: {fileID: 35642058342042060}
+  m_Layer: 0
+  m_Name: EC-Q02-1
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &32359617921598208
+Transform:
+  m_GameObject: {fileID: 2323416908416961}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.999968310526, z: 0, w: 0.00796102651722}
+  m_LocalPosition: {x: 18.15, y: 0, z: -4.3}
+  m_LocalScale: {x: 1, y: 0.05, z: 31.4039806}
+  m_Children: []
+  m_Father: {fileID: 36149333669784533}
+--- !u!33 &3924017126042152
+MeshFilter:
+  m_GameObject: {fileID: 2323416908416961}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &35642058342042060
+MeshRenderer:
+  m_GameObject: {fileID: 2323416908416961}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &49410589600188978
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 48999248305963818}
+  - component: {fileID: 71670750857538281}
+  - component: {fileID: 49667817630863237}
+  m_Layer: 0
+  m_Name: EC-Q02-2
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &48999248305963818
+Transform:
+  m_GameObject: {fileID: 49410589600188978}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0.999975380373, z: 0, w: 0.00701702554787}
+  m_LocalPosition: {x: 18.2, y: 0, z: -34.25}
+  m_LocalScale: {x: 1, y: 0.05, z: 28.5028069}
+  m_Children: []
+  m_Father: {fileID: 36149333669784533}
+--- !u!33 &71670750857538281
+MeshFilter:
+  m_GameObject: {fileID: 49410589600188978}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &49667817630863237
+MeshRenderer:
+  m_GameObject: {fileID: 49410589600188978}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &47028497476530181
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 54177602080672112}
+  - component: {fileID: 4832251138947467}
+  - component: {fileID: 1456469562712578}
+  m_Layer: 0
+  m_Name: EC-Q02-3
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &54177602080672112
+Transform:
+  m_GameObject: {fileID: 47028497476530181}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0.998304196957, z: 0, w: 0.0582128021912}
+  m_LocalPosition: {x: 17.45, y: 0, z: -53.2}
+  m_LocalScale: {x: 1, y: 0.05, z: 9.46414286}
+  m_Children: []
+  m_Father: {fileID: 36149333669784533}
+--- !u!33 &4832251138947467
+MeshFilter:
+  m_GameObject: {fileID: 47028497476530181}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &1456469562712578
+MeshRenderer:
+  m_GameObject: {fileID: 47028497476530181}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &67004013430186919
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 38221628556456838}
+  - component: {fileID: 14308081491069773}
+  - component: {fileID: 4171882500260122}
+  m_Layer: 0
+  m_Name: EC-Q02-4
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &38221628556456838
+Transform:
+  m_GameObject: {fileID: 67004013430186919}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0.972439723257, z: 0, w: 0.233154422287}
+  m_LocalPosition: {x: 15.45, y: 0, z: -60.75}
+  m_LocalScale: {x: 1, y: 0.05, z: 6.39531078}
+  m_Children: []
+  m_Father: {fileID: 36149333669784533}
+--- !u!33 &14308081491069773
+MeshFilter:
+  m_GameObject: {fileID: 67004013430186919}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &4171882500260122
+MeshRenderer:
+  m_GameObject: {fileID: 67004013430186919}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &9533773395056506
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 17798013926591693}
+  - component: {fileID: 746456765635092}
+  - component: {fileID: 1713978085673812}
+  m_Layer: 0
+  m_Name: EC-Q02-5
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &17798013926591693
+Transform:
+  m_GameObject: {fileID: 9533773395056506}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0.920487510436, z: 0, w: 0.390771983556}
+  m_LocalPosition: {x: 11.1, y: 0, z: -66.4}
+  m_LocalScale: {x: 1, y: 0.05, z: 8.06225775}
+  m_Children: []
+  m_Father: {fileID: 36149333669784533}
+--- !u!33 &746456765635092
+MeshFilter:
+  m_GameObject: {fileID: 9533773395056506}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &1713978085673812
+MeshRenderer:
+  m_GameObject: {fileID: 9533773395056506}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+--- !u!1 &27125969625330685
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 70931240943473508}
+  - component: {fileID: 34611766512145959}
+  - component: {fileID: 35817734037312196}
+  m_Layer: 0
+  m_Name: EC-Q02-6
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &70931240943473508
+Transform:
+  m_GameObject: {fileID: 27125969625330685}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0.848794403737, z: 0, w: 0.52872304677}
+  m_LocalPosition: {x: 5.35, y: 0, z: -70.6}
+  m_LocalScale: {x: 1, y: 0.05, z: 6.35059052}
+  m_Children: []
+  m_Father: {fileID: 36149333669784533}
+--- !u!33 &34611766512145959
+MeshFilter:
+  m_GameObject: {fileID: 27125969625330685}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &35817734037312196
+MeshRenderer:
+  m_GameObject: {fileID: 27125969625330685}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}

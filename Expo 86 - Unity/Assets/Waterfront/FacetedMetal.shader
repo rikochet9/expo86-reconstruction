@@ -1,45 +1,78 @@
-Shader "Expo86/Faceted metal" {
-SubShader { Tags { "RenderType"="Opaque" }
-Pass {
-CGPROGRAM
-#pragma vertex vert
-#pragma fragment frag
-#include "UnityCG.cginc"
-struct v2f {float4 pos:SV_POSITION;float3 normal:TEXCOORD0;float3 world:TEXCOORD1;};
-v2f vert(appdata_base v){v2f o;o.pos=UnityObjectToClipPos(v.vertex);o.normal=UnityObjectToWorldNormal(v.normal);o.world=mul(unity_ObjectToWorld,v.vertex).xyz;return o;}
-fixed4 frag(v2f i):SV_Target{
- float3 n=normalize(i.normal);float3 r=reflect(normalize(i.world-_WorldSpaceCameraPos),n);
- float sky=smoothstep(-.1,.16,r.y);
- float3 tint=lerp(float3(.09,.14,.16),lerp(float3(.74,.83,.85),float3(.20,.42,.56),saturate(r.y)),sky);
- float highlight=pow(saturate(dot(r,normalize(float3(-.65,.6,.4)))),18);
- return float4(tint*(.78+.22*saturate(n.y))+.82*highlight,1);
-}
-ENDCG
-}
+Shader "Expo86/Faceted metal"
+{
+    SubShader
+    {
+        Tags { "RenderPipeline"="UniversalPipeline" "RenderType"="Opaque" }
 
-Pass {
-    Tags { "LightMode"="ShadowCaster" }
-    ZWrite On
+        Pass
+        {
+            Name "Forward"
+            Tags { "LightMode"="UniversalForwardOnly" }
 
-    CGPROGRAM
-    #pragma vertex shadowVert
-    #pragma fragment shadowFrag
-    #pragma multi_compile_shadowcaster
-    #include "UnityCG.cginc"
+            HLSLPROGRAM
+            #pragma vertex Vert
+            #pragma fragment Frag
+            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
 
-    struct ShadowVertex {
-        V2F_SHADOW_CASTER;
-    };
+            struct Attributes
+            {
+                float4 positionOS : POSITION;
+                float3 normalOS : NORMAL;
+                UNITY_VERTEX_INPUT_INSTANCE_ID
+            };
 
-    ShadowVertex shadowVert(appdata_base v) {
-        ShadowVertex o;
-        TRANSFER_SHADOW_CASTER_NORMALOFFSET(o)
-        return o;
+            struct Varyings
+            {
+                float4 positionCS : SV_POSITION;
+                float3 normalWS : TEXCOORD0;
+                float3 positionWS : TEXCOORD1;
+                UNITY_VERTEX_OUTPUT_STEREO
+            };
+
+            Varyings Vert(Attributes input)
+            {
+                Varyings output;
+                UNITY_SETUP_INSTANCE_ID(input);
+                UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(output);
+                VertexPositionInputs position = GetVertexPositionInputs(input.positionOS.xyz);
+                output.positionCS = position.positionCS;
+                output.positionWS = position.positionWS;
+                output.normalWS = TransformObjectToWorldNormal(input.normalOS);
+                return output;
+            }
+
+            half4 Frag(Varyings input) : SV_Target
+            {
+                UNITY_SETUP_STEREO_EYE_INDEX_POST_VERTEX(input);
+                float3 normalWS = normalize(input.normalWS);
+                float3 viewRay = normalize(input.positionWS - GetCameraPositionWS());
+                float3 reflection = reflect(viewRay, normalWS);
+                float sky = smoothstep(-.1, .16, reflection.y);
+                float3 skyTint = lerp(float3(.74, .83, .85), float3(.20, .42, .56), saturate(reflection.y));
+                float3 tint = lerp(float3(.09, .14, .16), skyTint, sky);
+                float highlight = pow(saturate(dot(reflection, normalize(float3(-.65, .6, .4)))), 18);
+                return half4(tint * (.78 + .22 * saturate(normalWS.y)) + .82 * highlight, 1);
+            }
+            ENDHLSL
+        }
+
+        UsePass "Universal Render Pipeline/Unlit/DepthOnly"
+        UsePass "Universal Render Pipeline/Unlit/DepthNormalsOnly"
+
+        Pass
+        {
+            Name "ShadowCaster"
+            Tags { "LightMode"="ShadowCaster" }
+            ZWrite On
+            ZTest LEqual
+            ColorMask 0
+
+            HLSLPROGRAM
+            #pragma vertex ShadowPassVertex
+            #pragma fragment ShadowPassFragment
+            #pragma multi_compile_vertex _ _CASTING_PUNCTUAL_LIGHT_SHADOW
+            #include "Packages/com.unity.render-pipelines.universal/Shaders/ShadowCasterPass.hlsl"
+            ENDHLSL
+        }
     }
-
-    float4 shadowFrag(ShadowVertex i) : SV_Target {
-        SHADOW_CASTER_FRAGMENT(i)
-    }
-    ENDCG
 }
-} }

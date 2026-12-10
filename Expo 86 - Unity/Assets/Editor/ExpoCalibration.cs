@@ -5,6 +5,7 @@ using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.Rendering;
 
 public static class ExpoCalibration
 {
@@ -45,6 +46,9 @@ public static class ExpoCalibration
                 child = GameObject.CreatePrimitive(PrimitiveType.Cube).transform;
                 child.name = f.id;
                 child.SetParent(root.transform, false);
+                var defaultMaterial = GraphicsSettings.currentRenderPipeline?.defaultMaterial;
+                if (defaultMaterial != null)
+                    child.GetComponent<MeshRenderer>().sharedMaterial = defaultMaterial;
             }
             child.localPosition = new Vector3((float)(f.east - fixture.originEast), f.up,
                                               (float)(f.north - fixture.originNorth));

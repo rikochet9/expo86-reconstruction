@@ -6,7 +6,7 @@ source. A catalogue link and page or frame number are enough to get started.
 
 ## Document the evidence
 
-Add sources to [the register](Research/SOURCES.md). Include creator, date,
+Follow the zone links in [the register](Research/SOURCES.md) for local work. Record site-wide sources in the register itself. Include creator, date,
 archive or publisher, stable link, page or frame, and reuse terms. Distinguish
 design proposals from what visitors saw in 1986. Label each change as
 documented, inferred or placeholder and explain uncertainty. For geometry,

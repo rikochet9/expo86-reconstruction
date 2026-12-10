@@ -18,7 +18,7 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
     float crouchTransitionTime = 0.18f;
 
     [Header("Jetpack")]
-    [SerializeField, Min(0f), Tooltip("Upward acceleration in m/sÂ² before gravity. Must exceed gravity to lift off.")]
+    [SerializeField, Min(0f), Tooltip("Upward acceleration in m/s² before gravity. Must exceed gravity to lift off.")]
     float thrust = 24f;
     [SerializeField, Min(0f), Tooltip("Maximum upward speed in m/s.")]
     float maxAscentSpeed = 8f;
@@ -41,12 +41,14 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
     Vector3 boardingPosition;
     float cabinYaw;
     int departure;
-    StarshipMotion starship;
-    Vector3 starshipReturnPosition;
-    Quaternion starshipReturnRotation;
-    internal bool Riding => cabin != null || starship != null;
+    SeatedAttraction seatedAttraction;
+    float seatedLookYaw;
+    Vector3 seatedReturnPosition;
+    Quaternion seatedReturnRotation;
+    internal bool Riding => cabin != null || seatedAttraction != null;
 
     MovingFloor support;
+    Vector3 localSupportContact;
     Vector3 anchor, momentum;
     float supportYaw;
 
@@ -55,7 +57,9 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
         if (hit.normal.y <= .7f) return;
 
         var floor = hit.collider.GetComponentInParent<MovingFloor>();
-        if (floor) support = floor;
+        if (!floor) return;
+        support = floor;
+        localSupportContact = floor.transform.InverseTransformPoint(hit.point);
     }
 
     void Awake()
@@ -70,7 +74,7 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
 
     void LateUpdate()
     {
-        FollowStarship();
+        FollowSeatedAttraction();
         // Keep the whole near plane inside the glass, even when looking diagonally.
         Vector3 local = eyes.localPosition;
         local.z = 0f;
@@ -113,6 +117,7 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
     internal void LevelView()
     {
         pitch = 0;
+        seatedLookYaw = 0f;
         eyes.localRotation = Quaternion.identity;
     }
 
@@ -120,20 +125,16 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
     {
         if (MenuOpen || ResumeFrame == Time.frameCount) return;
         bool interact = Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame;
-        if (HandleStarship(interact)) return;
         var mouse = Mouse.current;
         var keyboard = Keyboard.current;
         if (mouse != null && mouse.leftButton.wasPressedThisFrame) Cursor.lockState = CursorLockMode.Locked;
         if (keyboard != null && keyboard.escapeKey.wasPressedThisFrame) Cursor.lockState = CursorLockMode.None;
         if (mouse != null && Cursor.lockState == CursorLockMode.Locked)
-        {
-            Vector2 look = mouse.delta.ReadValue() * 0.2f;
-            transform.Rotate(0, look.x, 0);
-            pitch = Mathf.Clamp(pitch - look.y, -85, 85);
-            eyes.localRotation = Quaternion.Euler(pitch, 0, 0);
-        }
+            ApplyLook(mouse.delta.ReadValue() * 0.2f);
 
+        if (HandleSeatedAttraction(interact)) return;
         if (HandleSkyride(interact)) return;
+        if (HandleRoofBoarding(interact)) return;
 
         Vector3 direction = Vector3.zero;
         if (keyboard != null)
@@ -147,6 +148,20 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
         bool crouching = keyboard != null && (keyboard.leftCtrlKey.isPressed || keyboard.rightCtrlKey.isPressed);
         UpdateCrouch(crouching, Time.deltaTime);
         Walk(direction, Time.deltaTime, running, keyboard != null && keyboard.spaceKey.isPressed);
+    }
+
+    void ApplyLook(Vector2 look)
+    {
+        pitch = Mathf.Clamp(pitch - look.y, -85f, 85f);
+        if (seatedAttraction != null)
+        {
+            seatedLookYaw = Mathf.Repeat(seatedLookYaw + look.x + 180f, 360f) - 180f;
+            eyes.localRotation = Quaternion.Euler(pitch, seatedLookYaw, 0f);
+            return;
+        }
+
+        transform.Rotate(0f, look.x, 0f);
+        eyes.localRotation = Quaternion.Euler(pitch, 0f, 0f);
     }
 
     void UpdateCrouch(bool requested, float seconds)
@@ -176,47 +191,83 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
         crouchProgress = progress;
     }
 
-    bool HandleStarship(bool interact)
+    sealed class SeatedAttraction
     {
-        if (!ReferenceEquals(starship, null))
+        readonly StarshipMotion starship;
+        readonly ScreamMachineDemo coaster;
+
+        internal SeatedAttraction(StarshipMotion ride) => starship = ride;
+        internal SeatedAttraction(ScreamMachineDemo ride) => coaster = ride;
+        internal bool Active => starship ? starship.isActiveAndEnabled : coaster && coaster.isActiveAndEnabled;
+        internal bool BoardingOpen => starship ? starship.BoardingOpen : coaster && coaster.BoardingOpen;
+        internal Transform PassengerSeat => starship ? starship.PassengerSeat : coaster ? coaster.PassengerSeat : null;
+        internal Transform PassengerLanding => starship ? starship.PassengerLanding : coaster ? coaster.PassengerLanding : null;
+        internal bool CanBoardFrom(Vector3 position, Vector3 landing) =>
+            starship ? starship.CanBoardFrom(position, landing) : (position - landing).sqrMagnitude <= 4f;
+    }
+
+    static System.Collections.Generic.IEnumerable<SeatedAttraction> SeatedAttractions()
+    {
+        foreach (var ride in StarshipMotion.ActiveRides)
+            if (ride && ride.BoardingOpen)
+                yield return new SeatedAttraction(ride);
+        foreach (var ride in ScreamMachineDemo.ActiveRides)
+            if (ride && ride.BoardingOpen)
+                yield return new SeatedAttraction(ride);
+    }
+
+    bool HandleSeatedAttraction(bool interact)
+    {
+        if (!ReferenceEquals(seatedAttraction, null))
         {
-            if (!starship || !starship.isActiveAndEnabled || !starship.PassengerSeat)
+            if (!seatedAttraction.Active || !seatedAttraction.PassengerSeat)
             {
-                RestoreStarshipPassenger(starshipReturnPosition, starshipReturnRotation);
+                RestoreSeatedPassenger(seatedReturnPosition, seatedReturnRotation);
                 return true;
             }
 
-            if (interact && starship.BoardingOpen && TryStarshipLanding(starship, out var position))
-                RestoreStarshipPassenger(position, starship.PassengerLanding.rotation);
+            if (seatedAttraction.BoardingOpen && TrySeatedLanding(seatedAttraction, out var position))
+            {
+                if (interact)
+                    RestoreSeatedPassenger(position, seatedAttraction.PassengerLanding.rotation);
+                else
+                    OfferInteractionPrompt("Press E to exit", 0f);
+            }
             return true;
         }
 
-        if (!interact || Riding || !body.isGrounded || support) return false;
+        if (Riding || !body.isGrounded || support) return false;
 
-        foreach (var attraction in Object.FindObjectsByType<StarshipMotion>(FindObjectsSortMode.None))
+        foreach (var attraction in SeatedAttractions())
         {
-            if (!attraction.isActiveAndEnabled || !attraction.BoardingOpen ||
-                !TryStarshipLanding(attraction, out var landing) ||
-                (landing - transform.position).sqrMagnitude > 4f)
+            if (!attraction.Active || !attraction.BoardingOpen ||
+                !TrySeatedLanding(attraction, out var landing) ||
+                !attraction.CanBoardFrom(transform.position, landing))
                 continue;
 
-            starshipReturnPosition = transform.position;
-            starshipReturnRotation = transform.rotation;
+            if (!interact)
+            {
+                OfferInteractionPrompt("Press E to board", (landing - transform.position).sqrMagnitude);
+                continue;
+            }
+
+            seatedReturnPosition = transform.position;
+            seatedReturnRotation = transform.rotation;
             ResetMotion();
-            starship = attraction;
+            seatedAttraction = attraction;
             body.enabled = false;
             crouchProgress = 0f;
             body.height = standingHeight;
             body.center = standingCenter;
             eyes.localPosition = new Vector3(standingEyePosition.x, standingEyePosition.y, 0f);
             LevelView();
-            FollowStarship();
+            FollowSeatedAttraction();
             return true;
         }
         return false;
     }
 
-    bool TryStarshipLanding(StarshipMotion attraction, out Vector3 position)
+    bool TrySeatedLanding(SeatedAttraction attraction, out Vector3 position)
     {
         position = default;
         var marker = attraction.PassengerLanding;
@@ -235,16 +286,16 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
         return true;
     }
 
-    void FollowStarship()
+    void FollowSeatedAttraction()
     {
-        if (!starship || !starship.PassengerSeat) return;
-        var seat = starship.PassengerSeat;
+        if (seatedAttraction == null || !seatedAttraction.Active || !seatedAttraction.PassengerSeat) return;
+        var seat = seatedAttraction.PassengerSeat;
         transform.SetPositionAndRotation(seat.position, seat.rotation);
     }
 
-    void RestoreStarshipPassenger(Vector3 position, Quaternion rotation)
+    void RestoreSeatedPassenger(Vector3 position, Quaternion rotation)
     {
-        starship = null;
+        seatedAttraction = null;
         transform.SetPositionAndRotation(position, Quaternion.Euler(0f, rotation.eulerAngles.y, 0f));
         Physics.SyncTransforms();
         body.enabled = true;
@@ -324,9 +375,9 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
 
     internal void ResetMotion()
     {
-        if (!ReferenceEquals(starship, null))
+        if (!ReferenceEquals(seatedAttraction, null))
         {
-            starship = null;
+            seatedAttraction = null;
             body.enabled = true;
             LevelView();
         }
@@ -342,6 +393,37 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
         verticalSpeed = 0f;
     }
 
+    bool HandleRoofBoarding(bool interact)
+    {
+        if (!body.isGrounded || !support ||
+            !support.TryGetRoofEntry(support.transform.TransformPoint(localSupportContact),
+                out var floor, out var deckCentre))
+            return false;
+
+        float radius = body.radius;
+        Vector3 bottom = deckCentre + Vector3.up * .04f;
+        Physics.SyncTransforms();
+        if (Physics.CheckCapsule(bottom + Vector3.up * radius,
+                bottom + Vector3.up * (body.height - radius), radius,
+                Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore))
+            return false;
+
+        if (!interact)
+        {
+            OfferInteractionPrompt("Press E to board", 0f);
+            return false;
+        }
+
+        float yaw = transform.eulerAngles.y + Mathf.DeltaAngle(supportYaw, support.transform.eulerAngles.y);
+        Vector3 position = bottom + Vector3.up * (body.height * .5f)
+            - Quaternion.Euler(0, yaw, 0) * body.center;
+        TransferToFloor(floor, position, yaw);
+        // Establish ground contact before the vehicle moves again.
+        body.Move(Vector3.down * .08f);
+        anchor = floor.transform.InverseTransformPoint(transform.position);
+        return true;
+    }
+
     public void TransferToFloor(MovingFloor floor, Vector3 position, float yaw)
     {
         body.enabled = false;
@@ -349,6 +431,7 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
         body.enabled = true;
         Physics.SyncTransforms();
         support = floor;
+        localSupportContact = Vector3.zero;
         anchor = floor.transform.InverseTransformPoint(position);
         supportYaw = floor.Heading(position);
         momentum = Vector3.zero;

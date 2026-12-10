@@ -25,6 +25,8 @@ Material:
     m_TexEnvs: []
     m_Ints: []
     m_Floats:
+    - _Paving: 1
+    - _ReceiveSurfaceShadows: 1
     - _Water: 0
     m_Colors:
     - _Color: {r: 0.72, g: 0.68, b: 0.59, a: 1}

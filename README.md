@@ -40,14 +40,14 @@ show which 1986 photographs informed each grouping.
 
 *Cambie Bridge crosses the water on the left. The white roof of BC Place marks the stadium approach near the middle. The edges of the model show where reconstruction currently stops.*
 
-All inline views come from the same `EasternWaterfront.unity` scene.
+All inline views come from the same `Expo86.unity` scene.
 
 ## Run the project
 
 1. Clone the repository with `git clone https://github.com/rikochet9/expo86-reconstruction.git`.
 2. Install Unity **6000.4.6f1** in Unity Hub. Add the cloned project's **Expo 86 - Unity**
    folder and open it. Allow the first import and package resolution to finish.
-3. Open `Assets/Scenes/EasternWaterfront.unity` and press **Play**.
+3. Open `Assets/Scenes/Expo86.unity` and press **Play**.
    Click the Game view to look around. Move with **WASD** or the arrow keys,
    hold **Shift** to run, hold **Space** for jetpack thrust and press **Esc**
    to release the mouse.
@@ -56,7 +56,7 @@ All inline views come from the same `EasternWaterfront.unity` scene.
 
 ![Visitor view beneath the curved monorail guideway approaching East Gate Station](Screenshots/Referenced/EastGateGuideway.jpg)
 
-In `EasternWaterfront`, ten nine-coach trains share the circuit. One starts at
+In `Expo86`, ten nine-coach trains share the circuit. One starts at
 East Gate with its doors open. Step aboard and move clear of the doorway.
 Trains cruise at 20 km/h, wait 31 seconds at each stop and hold their doors if blocked.
 Expect a train about every two minutes at East Gate during uninterrupted service.
@@ -134,7 +134,7 @@ Open the **Expo 86 - Unity** folder in Unity 6000.4.6f1, open Assets/Scenes/Cali
 Use Expo 86 > Import calibration fixture to update the three named primitives from Assets/Data/Calibration.json. Their transforms are importer-owned. The player and light are authored in the saved scene.
 
 ## Walkable eastern waterfront
-Open `Expo 86 - Unity/Assets/Scenes/EasternWaterfront.unity` and press Play to start on the southeastern quay facing the Expo Centre apron. The explorer uses the calibration scene controls. Pale edges follow the four July 1986 traces. Rust-coloured edges span two unresolved gaps so the walking surface stays continuous. The 5 m paving grid, 1.5 m water drop, wall widths and inland and water extents are greybox display choices. Falling more than 5 m below the starting height returns you to your last safe footing, or to the start if none has been recorded. The original linework is an inactive editor overlay in the hierarchy. The historical site origin and vertical datum remain open.
+Open `Expo 86 - Unity/Assets/Scenes/Expo86.unity` and press Play to start on the southeastern quay facing the Expo Centre apron. The explorer uses the calibration scene controls. Pale edges follow the four July 1986 traces. Rust-coloured edges span two unresolved gaps so the walking surface stays continuous. The 5 m paving grid, 1.5 m water drop, wall widths and inland and water extents are greybox display choices. Falling more than 5 m below the starting height returns you to your last safe footing, or to the start if none has been recorded. The original linework is an inactive editor overlay in the hierarchy. The historical site origin and vertical datum remain open.
 
 [Podium revisions](Screenshots/Referenced/PodiumBeforeAfter.png)
 
@@ -142,7 +142,7 @@ Follow the pale paving north with the dome on your left. Turn right into the pla
 
 Continue north beneath the turnaround to reach [East Gate Monorail Station](Screenshots/Referenced/EastGateMonorail.png) on the waterside. Follow the pale paving around the bend and west across Highway 86 at plaza level. Turn right just after the crossing to walk around [Land Plaza](Screenshots/Referenced/RedZone.png), then head north toward the viaducts. To reach the stadium approach, stay on the main walk beside the twin beams and follow the bend around F31 toward the white roof of BC Place. At the other end of the walk, head south from the Expo Centre along the narrow quay to the Purple Zone pavilion blocks.
 
-The [two Skyrides](Research/SOURCES.md#skyride-alignment-study) run continuously in `EasternWaterfront` during Play Mode. At either Skyride, follow the ramp to the raised platform. Wait for a cabin to open beside the platform, then walk in. Walk out when the door opens at your stop. Both approaches to the West Skyride at the General Motors pier are walkable. The original East alignment guide remains inactive.
+The [two Skyrides](Research/SOURCES.md#skyride-alignment-study) run continuously in `Expo86` during Play Mode. At either Skyride, follow the ramp to the raised platform. Wait for a cabin to open beside the platform, then walk in. Walk out when the door opens at your stop. Both approaches to the West Skyride at the General Motors pier are walkable. The original East alignment guide remains inactive.
 
 See the [basin comparison](Screenshots/Referenced/EasternBasinComparison.png) and [placement notes](Research/SOURCES.md#eastern-basin-and-bc-place-approach). The open areas around the stadium, the monorail crossing height and the route beyond the traced paving are provisional. The scene does not yet show the complete fair boundary.
 

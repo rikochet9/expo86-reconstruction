@@ -29,6 +29,7 @@ public sealed class SkyTrainService : MonoBehaviour
     bool outbound;
     float position, speed, wait, opening, fade, turnaround;
     int target;
+    DoorRetry doorRetry;
     CharacterController rider;
     Track Line => outbound ? east : west;
     const float TrainSeparation = 32f;
@@ -56,7 +57,7 @@ public sealed class SkyTrainService : MonoBehaviour
         {
             var car = cars[i];
             passengerFloors[i] = car.GetComponentInChildren<MovingFloor>(true);
-            if (passengerFloors[i]) MovingFloor.TrackExterior(car);
+            if (passengerFloors[i]) MovingFloor.TrackExterior(car, passengerFloors[i]);
             foreach (Transform leaf in car)
             {
                 string n = leaf.name;
@@ -99,9 +100,7 @@ public sealed class SkyTrainService : MonoBehaviour
         }
     }
 
-    bool Occupied(bool threshold) => RiderCar(threshold) >= 0;
-
-    int RiderCar(bool threshold)
+    int RiderCar()
     {
         if (!rider || !rider.enabled) return -1;
         for (int i = 0; i < cars.Length; i++)
@@ -109,11 +108,26 @@ public sealed class SkyTrainService : MonoBehaviour
             var car = cars[i];
             Vector3 p = car.InverseTransformPoint(rider.transform.TransformPoint(rider.center));
             if (p.y < 0 || p.y > 2.4f) continue;
-            if (threshold ? Mathf.Abs(p.x - (OpensLeft ? -1.32f : 1.32f)) < rider.radius + .12f &&
-                Mathf.Abs(Mathf.Abs(p.z) - 3.25f) < .7f + rider.radius :
-                Mathf.Abs(p.x) < 1.34f && Mathf.Abs(p.z) < 6.2f) return i;
+            if (Mathf.Abs(p.x) < 1.34f && Mathf.Abs(p.z) < 6.2f) return i;
         }
         return -1;
+    }
+
+    bool DoorBlocked(float progress)
+    {
+        if (!rider || !rider.enabled) return false;
+        var worldCenter = rider.transform.TransformPoint(rider.center);
+        float x = OpensLeft ? -1.303f : 1.303f;
+        foreach (var car in cars)
+        {
+            var center = car.InverseTransformPoint(worldCenter);
+            if (DoorRetry.TouchesLeaves(rider, center - new Vector3(x, 1.025f, 3.25f),
+                    .0275f, 1.025f, .7f, .72f * progress) ||
+                DoorRetry.TouchesLeaves(rider, center - new Vector3(x, 1.025f, -3.25f),
+                    .0275f, 1.025f, .7f, .72f * progress))
+                return true;
+        }
+        return false;
     }
 
     void Update() => Advance(Time.deltaTime);
@@ -130,7 +144,7 @@ public sealed class SkyTrainService : MonoBehaviour
                 turnaround = .1f;
                 return;
             }
-            int departingCar = fade >= 1f ? RiderCar(false) : -1;
+            int departingCar = fade >= 1f ? RiderCar() : -1;
             Vector3 localPosition = default;
             float relativeYaw = 0;
             if (departingCar >= 0)
@@ -168,8 +182,7 @@ public sealed class SkyTrainService : MonoBehaviour
         if (wait > 0 || opening > 0)
         {
             wait -= dt;
-            if (Occupied(true)) wait = Mathf.Max(wait, 1);
-            opening = Mathf.MoveTowards(opening, wait > 0 ? 1 : 0, dt);
+            opening = doorRetry.Advance(opening, wait > 0, dt, 1f, DoorBlocked);
             foreach (var door in doors)
                 door.leaf.localPosition = door.closed + Vector3.forward *
                     (door.left == OpensLeft ? door.travel * opening : 0);
@@ -186,7 +199,7 @@ public sealed class SkyTrainService : MonoBehaviour
         speed = Mathf.MoveTowards(speed, limit, acceleration*dt);
         position = Mathf.MoveTowards(position, Goal, Mathf.Min(speed*dt, clearance));
         Pose();
-        if (target == 2 && remaining < 15 && Occupied(false))
+        if (target == 2 && remaining < 15 && RiderCar() >= 0)
             fade = Mathf.Clamp01((15 - Mathf.Abs(Goal-position))/12);
         if (position != Goal) return;
         if (target != 2)
@@ -195,7 +208,7 @@ public sealed class SkyTrainService : MonoBehaviour
             wait = dwell;
             return;
         }
-        bool aboard = Occupied(false);
+        bool aboard = RiderCar() >= 0;
         turnaround = aboard ? .45f : 8;
         if (aboard) fade = 1;
         else foreach (var car in cars) car.gameObject.SetActive(false);

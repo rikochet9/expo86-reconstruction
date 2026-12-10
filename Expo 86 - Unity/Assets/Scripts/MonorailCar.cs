@@ -36,12 +36,12 @@ public sealed class MonorailCar : MonoBehaviour
             leftRearLeaf.localPosition = new Vector3(-DoorX, DoorHeight * .5f, -left);
         }
 
-        public bool Blocked(CharacterController rider, int side)
+        public bool Blocked(CharacterController rider, int side, float doorOpening = 0f)
         {
-            Vector3 center = body.InverseTransformPoint(rider.bounds.center);
-            return Mathf.Abs(center.x - side * DoorX) < .24f + rider.radius &&
-                   Mathf.Abs(center.z) < DoorWidth * .5f + .04f + rider.radius &&
-                   Mathf.Abs(center.y - DoorHeight * .5f) < DoorHeight * .5f + rider.bounds.extents.y;
+            var center = body.InverseTransformPoint(rider.transform.TransformPoint(rider.center));
+            center -= new Vector3(side * DoorX, DoorHeight * .5f, 0f);
+            return DoorRetry.TouchesLeaves(rider, center, .018f, DoorHeight * .5f,
+                DoorWidth * .5f, DoorWidth * .5f * doorOpening);
         }
     }
     [System.Serializable]
@@ -74,6 +74,7 @@ public sealed class MonorailCar : MonoBehaviour
     int stop;
     float wait, opening = 1, distance, speed;
     bool travelling;
+    DoorRetry doorRetry;
 
     void Awake()
     {
@@ -84,7 +85,7 @@ public sealed class MonorailCar : MonoBehaviour
         }
         ResetService();
         foreach (var coach in coaches)
-            MovingFloor.TrackExterior(coach.body);
+            MovingFloor.TrackExterior(coach.body, coach.floor);
         for (int i = 0; i < connections.Length; i++)
             connections[i].deck.Connect(coaches[i].floor, coaches[i + 1].floor);
     }
@@ -95,6 +96,7 @@ public sealed class MonorailCar : MonoBehaviour
         stop = 0;
         distance = speed = 0;
         travelling = false;
+        doorRetry = default;
         opening = 1;
         wait = dwell;
         if (!route.IsCircuit) return;
@@ -150,13 +152,13 @@ public sealed class MonorailCar : MonoBehaviour
         return Vector3.Dot(platform.position - middle.position, middle.right) > 0 ? 1 : -1;
     }
 
-    bool DoorBlocked(int side)
+    bool DoorBlocked(int side, float doorOpening)
     {
         if (!passenger || !passenger.enabled) return false;
         foreach (var coach in coaches)
             if (side == Both
-                ? coach.Blocked(passenger, -1) || coach.Blocked(passenger, 1)
-                : coach.Blocked(passenger, side)) return true;
+                ? coach.Blocked(passenger, -1, doorOpening) || coach.Blocked(passenger, 1, doorOpening)
+                : coach.Blocked(passenger, side, doorOpening)) return true;
         return false;
     }
 
@@ -182,8 +184,8 @@ public sealed class MonorailCar : MonoBehaviour
         if (!travelling)
         {
             int side = BoardingSide();
-            if (side != 0 && wait <= 0 && DoorBlocked(side)) wait = 2;
-            opening = Mathf.MoveTowards(opening, wait > 0 ? 1 : 0, dt);
+            opening = doorRetry.Advance(opening, wait > 0, dt, 1f,
+                next => side != 0 && DoorBlocked(side, next));
             if (opening == 1) wait -= dt;
             foreach (var coach in coaches) coach.SetDoors(opening, side);
             travelling = opening == 0;

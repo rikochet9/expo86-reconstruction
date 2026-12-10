@@ -1,4 +1,4 @@
-"""Bake the pause map from EasternWaterfront's serialized Unity meshes (Pillow)."""
+"""Bake the pause map from Expo86's serialized Unity meshes (Pillow)."""
 import re
 import struct
 from pathlib import Path
@@ -28,8 +28,56 @@ def ref(s, key):
     return int(re.search(r"fileID: (-?\d+)", field(s, key))[1])
 
 
-scene = documents(assets / "Scenes/EasternWaterfront.unity")
-transforms = {ref(s, "m_GameObject"): s for s in scene.values() if s.startswith("Transform:")}
+# Only descend into extracted environment prefabs. Other authored prefabs
+# retain their original map representation (including the Highway 86 roadway).
+fairgrounds = {field(path.with_suffix(".prefab.meta").read_text(), "guid"): path
+               for path in (assets / "Data/Fairgrounds").rglob("*.prefab")}
+highway_guid = field((assets / "Data/Highway86/Highway86.prefab.meta").read_text(), "guid")
+
+
+def instance_transform(instance, source_transform=None, root_id=None):
+    values = {key: dict(zip(axes, vector(source_transform, key) if source_transform else default))
+              for key, axes, default in [("m_LocalPosition", "xyz", (0, 0, 0)),
+                                         ("m_LocalRotation", "xyzw", (0, 0, 0, 1)),
+                                         ("m_LocalScale", "xyz", (1, 1, 1))]}
+    for target, key, axis, value in re.findall(
+            r"target: \{fileID: (-?\d+),[^\n]+\n\s+propertyPath: "
+            r"(m_LocalPosition|m_LocalRotation|m_LocalScale)\.([xyzw])\s+value: ([-.0-9eE+]+)", instance):
+        if root_id is None or int(target) == root_id:
+            values[key][axis] = float(value)
+    return "\n".join(key + ": {" + ", ".join(f"{a}: {v}" for a, v in axes.items()) + "}"
+                     for key, axes in values.items())
+
+
+def collect_geometry(path, filters, highways, ancestors=(), instance=None):
+    docs = documents(path)
+    transforms = {ref(s, "m_GameObject"): key for key, s in docs.items()
+                  if s.startswith("Transform:")}
+
+    def chain(key):
+        result = []
+        while key:
+            transform = docs[key]
+            transform_id = key
+            key = ref(transform, "m_Father")
+            result.append(instance_transform(instance, transform, transform_id) if instance and not key else transform)
+        return tuple(result) + ancestors
+
+    for doc in docs.values():
+        if doc.startswith("MeshFilter:"):
+            owner = ref(doc, "m_GameObject")
+            if owner in transforms and field(docs[owner], "m_IsActive") == "1":
+                filters.append((field(docs[owner], "m_Name"), doc, chain(transforms[owner])))
+        elif doc.startswith("PrefabInstance:"):
+            guid = re.search(r"guid: (\w+)", field(doc, "m_SourcePrefab"))[1]
+            if guid in fairgrounds:
+                collect_geometry(fairgrounds[guid], filters, highways, chain(ref(doc, "m_TransformParent")), doc)
+            elif guid == highway_guid:
+                highways.append((instance_transform(doc),) + chain(ref(doc, "m_TransformParent")))
+
+
+filters, highways = [], []
+collect_geometry(assets / "Scenes/Expo86.unity", filters, highways)
 meshes = {}
 for path in (assets / "Waterfront").glob("*.asset"):
     guid = field(Path(str(path) + ".meta").read_text(), "guid")
@@ -38,16 +86,15 @@ for path in (assets / "Waterfront").glob("*.asset"):
             meshes[guid, key] = doc
 
 
-def project(point, transform):
+def project(point, chain):
     x, y, z = point
-    while transform:
+    for transform in chain:
         a, b, c = vector(transform, "m_LocalScale")
         x, y, z = x*a, y*b, z*c
         a, b, c, w = vector(transform, "m_LocalRotation")
         u, v, t = 2*(b*z-c*y), 2*(c*x-a*z), 2*(a*y-b*x)
         dx, dy, dz = vector(transform, "m_LocalPosition")
         x, y, z = x+w*u+b*t-c*v+dx, y+w*v+c*u-a*t+dy, z+w*t+a*v-b*u+dz
-        transform = scene.get(ref(transform, "m_Father"))
     return round(2*(x-west)), round(2*(north-z))
 
 
@@ -72,34 +119,26 @@ layers = [
     ("Basin monorail|Western monorail|Inland monorail|Monorail beam", "#274c61"),
     ("Cambie Bridge - .*deck|Cambie east ramp|Station platform", "#d3e4e3"),
 ]
-filters = [(field(scene[ref(s, "m_GameObject")], "m_Name"), s)
-           for s in scene.values() if s.startswith("MeshFilter:") and ref(s, "m_GameObject") in transforms
-           and field(scene[ref(s, "m_GameObject")], "m_IsActive") == "1"]
 # Keep the route and landmark layers legible through the tint.
 coverage = Image.new("L", image.size)
 for layer, (pattern, color) in enumerate(layers):
     previous = image.copy()
-    for name, s in filters:
+    for name, s, chain in filters:
         if re.search(pattern, name, re.I):
             key = ref(s, "m_Mesh")
             guid = re.search(r"guid: (\w+)", field(s, "m_Mesh"))[1]
             mesh = meshes.get((guid, key))
             if mesh or key == 10202:
-                paint(mesh, transforms[ref(s, "m_GameObject")], color)
+                paint(mesh, chain, color)
 
     changed = ImageChops.difference(image, previous).convert("L").point(lambda v: 255 if v else 0)
     coverage.paste((255, 120, 45, 0, 0)[layer], mask=changed)
 
-# Highway86 uses an unrotated prefab with the roadway at its local origin.
-highway = next(s for s in scene.values() if "value: Highway86\n" in s)
-xyz = [re.search(r"propertyPath: m_LocalPosition\." + axis + r"\s+value: (.+)", highway)[1]
-       for axis in "xyz"]
+# Draw the existing roadway from its placed prefab transform.
 road = documents(assets / "Data/Highway86/Roadway.asset")[4300000]
 previous = image.copy()
-paint(road, "m_LocalPosition: {x: %s, y: %s, z: %s}\n" % tuple(xyz)
-      + "m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n"
-      + "m_LocalScale: {x: 1, y: 1, z: 1}\nm_Father: " + field(highway, "m_TransformParent"),
-      "#d3e4e3")
+for chain in highways:
+    paint(road, chain, "#d3e4e3")
 
 image.resize((width, height), Image.Resampling.LANCZOS).save(assets / "WaterfrontMap.png")
 

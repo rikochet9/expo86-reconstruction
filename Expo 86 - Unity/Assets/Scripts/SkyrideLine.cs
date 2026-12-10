@@ -16,6 +16,7 @@ public sealed class SkyrideLine : MonoBehaviour
     const float LeafHalfWidth = .35f;
     const float DoorOffset = .12f;
     float[] openings;
+    DoorRetry[] doorRetries;
     Transform[] leftLeaves, rightLeaves;
     CharacterController passenger;
     float stationEnd;
@@ -30,7 +31,8 @@ public sealed class SkyrideLine : MonoBehaviour
         Prepare();
         if (!enabled) return;
         foreach (var cabin in cabins)
-            MovingFloor.TrackExterior(cabin);
+            if (cabin)
+                MovingFloor.TrackExterior(cabin, cabin.GetComponentInChildren<MovingFloor>(true));
     }
 
     public void Prepare()
@@ -61,6 +63,7 @@ public sealed class SkyrideLine : MonoBehaviour
         if (WalkInBoarding)
         {
             openings = new float[cabins.Length];
+            doorRetries = new DoorRetry[cabins.Length];
             leftLeaves = new Transform[cabins.Length];
             rightLeaves = new Transform[cabins.Length];
             for (int i = 0; i < cabins.Length; i++)
@@ -115,7 +118,7 @@ public sealed class SkyrideLine : MonoBehaviour
                 if (!HasPlugDoor(i)) continue;
                 var next = Sample((float)nextClock + i * Period / cabins.Length);
                 if (DoorOpen(next) || openings[i] <= 0f) continue;
-                if (DoorwayOccupied(i) || !AtPlatform(next))
+                if (!AtPlatform(next))
                     hold = true;
             }
             if (hold) nextClock = clock;
@@ -136,10 +139,11 @@ public sealed class SkyrideLine : MonoBehaviour
                 {
                     var requestedPosition = Sample((float)requestedClock + i * Period / cabins.Length);
                     bool open = AtPlatform(position) && DoorOpen(requestedPosition);
-                    if (!open && openings[i] > 0f && AtPlatform(position) && DoorwayOccupied(i))
-                        open = true;
-                    float step = seconds > 0f ? seconds / DoorSeconds : 1f;
-                    openings[i] = Mathf.MoveTowards(openings[i], open ? 1f : 0f, step);
+                    if (seconds <= 0f)
+                        openings[i] = open ? 1f : 0f;
+                    else if (openings[i] > 0f || open)
+                        openings[i] = doorRetries[i].Advance(openings[i], open, seconds, DoorSeconds,
+                            next => AtPlatform(position) && DoorwayOccupied(i, next));
                     float progress = openings[i];
                     // The patent shows simultaneous outward and sideways travel.
                     float travel = Mathf.SmoothStep(0f, LeafTravel, progress);
@@ -159,14 +163,15 @@ public sealed class SkyrideLine : MonoBehaviour
 
     bool HasPlugDoor(int index) => leftLeaves[index] && rightLeaves[index];
 
-    bool DoorwayOccupied(int index)
+    bool DoorwayOccupied(int index, float progress)
     {
         if (!passenger || !passenger.enabled) return false;
-        var centre = cabins[index].InverseTransformPoint(passenger.bounds.center);
-        float radius = passenger.radius;
-        return Mathf.Abs(centre.x - 1f) < radius + .22f &&
-            Mathf.Abs(centre.z) < .7f + radius &&
-            centre.y > -3.6f && centre.y < -.8f;
+        var door = walkInDoors[index];
+        var center = door.InverseTransformPoint(passenger.transform.TransformPoint(passenger.center));
+        float offset = DoorOffset * Mathf.Sin(progress * Mathf.PI * .5f);
+        float travel = Mathf.SmoothStep(0f, LeafTravel, progress);
+        center -= new Vector3(offset, -2.2f, 0f);
+        return DoorRetry.TouchesLeaves(passenger, center, .045f, 1.055f, 2f * LeafHalfWidth, travel);
     }
 
     bool AtPlatform(Vector3 position)

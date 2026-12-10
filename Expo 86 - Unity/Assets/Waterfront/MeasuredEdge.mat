@@ -25,6 +25,7 @@ Material:
     m_TexEnvs: []
     m_Ints: []
     m_Floats:
+    - _ReceiveSurfaceShadows: 1
     - _Water: 0
     m_Colors:
     - _Color: {r: 0.88, g: 0.85, b: 0.74, a: 1}

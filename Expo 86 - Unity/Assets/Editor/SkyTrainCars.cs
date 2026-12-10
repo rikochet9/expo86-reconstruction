@@ -11,23 +11,18 @@ public static class SkyTrainCars
         var white = Shell("Silver");
         var blue = Shell("Blue");
         var dark = Shell("Rubber");
-        var glass = Shell("Tinted glass");
+        var glass = Shell("Transit glass");
         var light = Shell("Lamp");
         var red = AssetDatabase.LoadAssetAtPath<Material>("Assets/Data/SwissPavilion/Red cladding.mat");
         var aisle = AssetDatabase.LoadAssetAtPath<Material>("Assets/Data/Monorail/Aisle.mat");
-        var car = new GameObject("Mark I - provisional").transform;
-        car.SetParent(parent, false);
+        var car = TransportPrefabAuthor.CreateChild(parent, "Mark I - provisional").transform;
 
         Transform Box(string name, Material mat, float x, float y, float z,
             float width, float height, float length, bool solid = false, Transform owner = null)
         {
-            var part = GameObject.CreatePrimitive(PrimitiveType.Cube);
-            part.name = name;
-            part.transform.SetParent(owner ? owner : car, false);
+            var part = TransportPrefabAuthor.CreateCube(owner ? owner : car, name, mat, solid);
             part.transform.localPosition = new Vector3(x, y, z);
             part.transform.localScale = new Vector3(width, height, length);
-            part.GetComponent<MeshRenderer>().sharedMaterial = mat;
-            if (!solid) Object.DestroyImmediate(part.GetComponent<BoxCollider>());
             return part.transform;
         }
 
@@ -76,8 +71,8 @@ public static class SkyTrainCars
             foreach (int door in new[] { -1, 1 })
             foreach (int sign in new[] { -1, 1 })
             {
-                var leaf = new GameObject((side < 0 ? "Left" : "Right") + (sign < 0 ? "-" : "+")).transform;
-                leaf.SetParent(car, false);
+                var leaf = TransportPrefabAuthor.CreateChild(car,
+                    (side < 0 ? "Left" : "Right") + (sign < 0 ? "-" : "+")).transform;
                 leaf.localPosition = new Vector3(side * 1.303f, 0, door * 3.25f + sign * .35f);
                 var panel = leaf.gameObject.AddComponent<BoxCollider>();
                 panel.center = Vector3.up * 1.025f;

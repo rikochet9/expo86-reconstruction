@@ -1,13 +1,12 @@
 using System;
 using System.Collections.Generic;
 using UnityEditor;
-using UnityEditor.SceneManagement;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public static class GranvilleBridgeAuthor
 {
     const string BridgeName = "Granville Bridge - 1986 scenery";
-    const string ScenePath = "Assets/Scenes/EasternWaterfront.unity";
     const string PrefabPath = "Assets/Data/GranvilleBridge.prefab";
     const string MeshPath = "Assets/Data/GranvilleBridgeMeshes.asset";
     const float DeckWidth = 29f;
@@ -27,15 +26,15 @@ public static class GranvilleBridgeAuthor
     static Vector3 EastLoopStreet => North(278, 886, 0);
 
     [MenuItem("Expo 86/Rebuild Granville Bridge scenery")]
-    public static void Build()
+    public static void Build() => TransportPrefabAuthor.InTemporaryScene(BuildPrefab);
+
+    static void BuildPrefab(Scene temporary)
     {
-        if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
-        var scene = EditorSceneManager.OpenScene(ScenePath);
         var concrete = MaterialAt("Waterfront/Paving.mat");
         var steel = MaterialAt("Data/Monorail/Graphite.mat");
         var water = MaterialAt("Waterfront/FalseCreekWater.mat");
 
-        var root = new GameObject(BridgeName);
+        var root = TransportPrefabAuthor.CreateObject(temporary, BridgeName);
         var deck = new Pieces(root, "Bridge deck and parapets", concrete);
         var roadway = new Pieces(root, "Roadway surface", MaterialAt("Waterfront/CentreBase.mat"));
         var howeRoad = new Pieces(root, "Howe Street ramp roadway", MaterialAt("Waterfront/CentreBase.mat"));
@@ -119,18 +118,8 @@ public static class GranvilleBridgeAuthor
         var parts = new[] { deck, roadway, howeRoad, seymourRoad, westLoop, eastLoop, truss, piers, ground, creek, street, frontage };
 
         foreach (var part in parts) part.SaveMesh(MeshPath);
-        var prefab = PrefabUtility.SaveAsPrefabAsset(root, PrefabPath);
-        if (!prefab) throw new InvalidOperationException("Granville Bridge prefab save failed.");
-        UnityEngine.Object.DestroyImmediate(root);
-
-        var existing = Array.Find(scene.GetRootGameObjects(), item =>
-            PrefabUtility.GetCorrespondingObjectFromSource(item) == prefab);
-        var instance = existing ? existing : (GameObject)PrefabUtility.InstantiatePrefab(prefab, scene);
-        instance.name = BridgeName;
-        PrefabUtility.RecordPrefabInstancePropertyModifications(instance);
-        AssetDatabase.SaveAssets();
-        if (!EditorSceneManager.SaveScene(scene))
-            throw new InvalidOperationException("Granville Bridge scene save failed.");
+        TransportPrefabAuthor.Save(root, PrefabPath);
+        AssetDatabase.SaveAssetIfDirty(AssetDatabase.GUIDFromAssetPath(MeshPath));
     }
 
     static Material MaterialAt(string relativePath)
@@ -415,8 +404,7 @@ public static class GranvilleBridgeAuthor
 
         public Pieces(GameObject root, string name, Material material)
         {
-            var part = new GameObject(name);
-            part.transform.SetParent(root.transform, false);
+            var part = TransportPrefabAuthor.CreateChild(root.transform, name);
             filter = part.AddComponent<MeshFilter>();
             part.AddComponent<MeshRenderer>().sharedMaterial = material;
         }
@@ -476,7 +464,7 @@ public static class GranvilleBridgeAuthor
                 asset => asset is Mesh && asset.name == filter.name) as Mesh;
             if (existing)
             {
-                EditorUtility.CopySerialized(Mesh, existing);
+                EditorUtility.CopySerializedIfDifferent(Mesh, existing);
                 UnityEngine.Object.DestroyImmediate(Mesh);
                 Mesh = existing;
             }

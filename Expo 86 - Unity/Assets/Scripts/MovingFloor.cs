@@ -5,10 +5,32 @@ public sealed class MovingFloor : MonoBehaviour
 {
     // A vehicle root carries exterior contacts in its own frame. An interior
     // floor or a gangway has its own component and takes precedence.
-    internal static void TrackExterior(Transform vehicle)
+    internal static void TrackExterior(Transform vehicle, MovingFloor interior)
     {
-        if (vehicle && !vehicle.TryGetComponent<MovingFloor>(out _))
-            vehicle.gameObject.AddComponent<MovingFloor>();
+        if (!vehicle) return;
+        if (!vehicle.TryGetComponent<MovingFloor>(out var exterior))
+            exterior = vehicle.gameObject.AddComponent<MovingFloor>();
+        if (interior && interior != exterior)
+        {
+            exterior.passengerFloor = interior;
+            exterior.passengerDeck = interior.GetComponent<BoxCollider>();
+        }
+    }
+
+    MovingFloor passengerFloor;
+    BoxCollider passengerDeck;
+
+    internal bool TryGetRoofEntry(Vector3 contact, out MovingFloor floor, out Vector3 deckCentre)
+    {
+        floor = passengerFloor;
+        deckCentre = default;
+        if (!floor || !floor.isActiveAndEnabled || !passengerDeck || !passengerDeck.enabled)
+            return false;
+
+        var deck = passengerDeck.transform;
+        deckCentre = deck.TransformPoint(passengerDeck.center + Vector3.up * (passengerDeck.size.y * .5f));
+        // Seats and steps can also resolve to the exterior frame, below the roof.
+        return Vector3.Dot(contact - deckCentre, deck.up) >= 2f;
     }
 
     MovingFloor front, back;

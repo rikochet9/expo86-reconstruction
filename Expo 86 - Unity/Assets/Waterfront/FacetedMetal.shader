@@ -15,4 +15,31 @@ fixed4 frag(v2f i):SV_Target{
  return float4(tint*(.78+.22*saturate(n.y))+.82*highlight,1);
 }
 ENDCG
-} } }
+}
+
+Pass {
+    Tags { "LightMode"="ShadowCaster" }
+    ZWrite On
+
+    CGPROGRAM
+    #pragma vertex shadowVert
+    #pragma fragment shadowFrag
+    #pragma multi_compile_shadowcaster
+    #include "UnityCG.cginc"
+
+    struct ShadowVertex {
+        V2F_SHADOW_CASTER;
+    };
+
+    ShadowVertex shadowVert(appdata_base v) {
+        ShadowVertex o;
+        TRANSFER_SHADOW_CASTER_NORMALOFFSET(o)
+        return o;
+    }
+
+    float4 shadowFrag(ShadowVertex i) : SV_Target {
+        SHADOW_CASTER_FRAGMENT(i)
+    }
+    ENDCG
+}
+} }

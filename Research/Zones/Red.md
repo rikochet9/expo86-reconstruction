@@ -36,3 +36,19 @@ The lead-car seat marker was raised 0.68 m so the camera is 0.68 m above the cus
 ### Starship pendulum motion
 
 The Starship integrates gravity, motor torque and braking at 120 Hz. The effective inertia, motor and brake settings are estimates. The motor builds momentum through swings, drives one nose-first loop and then brakes through decreasing swings. The boarding stop begins once the shuttle is within 0.69 degrees of upright and below 1.04 degrees per second. The final 0.8 second docking blend matches the incoming speed and reaches upright at zero speed before the 10 second hold. Unity Play Mode measured a 57.5 second total cycle, approximately 40 degrees per second at inversion and 90 on the descent. Five direction reversals followed the loop. Two consecutive cycles passed with the rider seated and mouse look working, followed by a grounded exit.
+
+### Looping Starship operating reference
+
+Coaster College interviews a former Kings Dominion Berserker operator at 4:31–5:48. They describe boarding through platform gates, bench rows, automatic lap bars plus manually lowered shoulder restraints, multiple inversions, and manual alignment to marks at the platform before release. This is firsthand evidence for Berserker. The Expo ride account independently describes progressively larger swings into a full inversion, with the first turn possible in either direction. The documents leave the number of Expo inversions, stopping sequence, restraint configuration and boarding deck dimensions unresolved. The 1989 Georgia photo is a geometry reference for the shuttle and visible access stairs. It does not establish the Vancouver boarding layout. The video describes the later Texas attraction as a combination of two rides, so its body and structure require separate corroboration before reuse.
+
+- [Coaster College operator interview](https://www.youtube.com/watch?v=uLzVpgLQERQ&t=271s)
+- [Expo ride account](https://bobbea.com/expo-86/rides.html)
+- [Georgia archive photo](https://dlg.usg.edu/record/gsu_ajc_13044)
+
+### Vancouver Starship onboard footage
+
+The Vancouver home movie gives a direct passenger view at about 1:52 and 2:09. The visible rows have broad, pale transverse seat backs and there is an upright square-mesh screen ahead of the camera. The revised gondola has continuous backs across all ten rows. The screen was removed because its location was inferred without sufficient evidence. Unity checked the unobstructed seated view, both frontage walks and 1,350,000 sampled moving vertex positions across a full rotation without detecting an overlap. The 1989 Georgia side photograph independently shows the exposed transverse rows and open passenger bay. The film has a strong colour cast and does not establish an exact paint colour, row count, screen dimensions or original boarding deck height.
+
+- [Vancouver onboard view at 1:52](https://www.youtube.com/watch?v=-jhuHBpeSTg&t=112s)
+- [Vancouver inverted view at 2:09](https://www.youtube.com/watch?v=-jhuHBpeSTg&t=129s)
+- [1989 Georgia side view](https://dlg.usg.edu/record/gsu_ajc_13044)

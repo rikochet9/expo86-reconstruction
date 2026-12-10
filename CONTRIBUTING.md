@@ -16,6 +16,12 @@ Link to archival material unless its terms explicitly allow redistribution.
 For third-party files, document permission for sharing, adaptation and
 noncommercial reuse, including required credits. Keep restricted files outside Git.
 
+## Screenshots
+
+Save routine captures in `Screenshots/Local/` (ignored by Git). Move images
+you select for the README to `Screenshots/Referenced/` and
+commit them with the document that links to them.
+
 ## Submit a change
 
 1. Create a branch from `main` and follow the [Unity setup](README.md#run-the-project).

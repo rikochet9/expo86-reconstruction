@@ -1,0 +1,66 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="WaterfrontPause.uss" />
+    <Style src="WaterfrontZones.uss" />
+    <ui:VisualElement name="shade">
+        <ui:VisualElement name="card">
+            <ui:VisualElement name="main">
+                <ui:Button name="resume" text="Resume" />
+                <ui:Button name="show-controls" text="Controls" />
+                <ui:Button name="teleport" text="Teleport" />
+            </ui:VisualElement>
+            <ui:VisualElement name="list">
+                <ui:VisualElement name="controls">
+                    <ui:Label name="controls-title" text="Controls" />
+                    <ui:VisualElement class="binding">
+                        <ui:Label text="Move" />
+                        <ui:Label class="input" text="WASD / Arrow keys" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="binding">
+                        <ui:Label text="Look around" />
+                        <ui:Label class="input" text="Mouse" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="binding">
+                        <ui:Label text="Run" />
+                        <ui:Label class="input" text="Hold Shift" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="binding">
+                        <ui:Label text="Crouch" />
+                        <ui:Label class="input" text="Hold Ctrl" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="binding">
+                        <ui:Label text="Fly" />
+                        <ui:Label class="input" text="Hold Space" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="binding">
+                        <ui:Label text="Speed up time (5×)" />
+                        <ui:Label class="input" text="Hold Z" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="binding">
+                        <ui:Label text="Pause / Resume" />
+                        <ui:Label class="input" text="Esc" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="stops">
+                    <ui:VisualElement name="site-map" picking-mode="Position">
+                        <ui:VisualElement name="area-purple" class="zone-area zone-purple" picking-mode="Ignore" />
+                        <ui:VisualElement name="area-red" class="zone-area zone-red" picking-mode="Ignore" />
+                        <ui:VisualElement name="area-blue" class="zone-area zone-blue" picking-mode="Ignore" />
+                        <ui:VisualElement name="area-pink" class="zone-area zone-pink" picking-mode="Ignore" />
+                        <ui:VisualElement name="area-green" class="zone-area zone-green" picking-mode="Ignore" />
+                        <ui:VisualElement name="area-yellow" class="zone-area zone-yellow" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="destinations" />
+                </ui:VisualElement>
+                <ui:Button name="back" text="Back" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="speed-boost" picking-mode="Ignore">
+        <ui:VisualElement class="arrow-clip"><ui:VisualElement class="arrow" /></ui:VisualElement>
+        <ui:VisualElement class="arrow-clip"><ui:VisualElement class="arrow" /></ui:VisualElement>
+        <ui:Label text="5×" />
+    </ui:VisualElement>
+    <ui:VisualElement name="interaction-prompt-area" picking-mode="Ignore">
+        <ui:Label name="interaction-prompt" picking-mode="Ignore" />
+    </ui:VisualElement>
+</ui:UXML>

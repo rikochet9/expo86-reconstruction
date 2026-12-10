@@ -3,6 +3,14 @@ using UnityEngine;
 // A rigid moving surface, optionally connected to its neighbours along local Z.
 public sealed class MovingFloor : MonoBehaviour
 {
+    // A vehicle root carries exterior contacts in its own frame. An interior
+    // floor or a gangway has its own component and takes precedence.
+    internal static void TrackExterior(Transform vehicle)
+    {
+        if (vehicle && !vehicle.TryGetComponent<MovingFloor>(out _))
+            vehicle.gameObject.AddComponent<MovingFloor>();
+    }
+
     MovingFloor front, back;
     bool bridge;
 

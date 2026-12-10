@@ -1,0 +1,272 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.UIElements;
+using Cursor = UnityEngine.Cursor;
+
+[DefaultExecutionOrder(-100)]
+[RequireComponent(typeof(ExpoFirstPersonController), typeof(WaterfrontReturn))]
+public sealed class WaterfrontPause : MonoBehaviour
+{
+    [SerializeField] VisualTreeAsset layout;
+    [SerializeField] Transform destinations;
+
+    ExpoFirstPersonController player;
+    WaterfrontReturn recovery;
+    PanelSettings panel;
+    VisualElement shade, main, list, controls, stops, speedBoost;
+    VisualElement card;
+    readonly System.Collections.Generic.List<Destination> targets = new();
+    Destination hoveredPin, focusedPin, pressed;
+
+    sealed class Destination
+    {
+        public Transform marker;
+        public Button row;
+        public VisualElement pin, area;
+
+        public float Coverage(Vector2 point)
+        {
+            if (area == null || !area.worldBound.Contains(point)) return 0;
+            var mask = area.resolvedStyle.backgroundImage.texture;
+            if (!mask || !mask.isReadable) return 0;
+
+            // The authored overlay stretches its cropped mask across the entire rect.
+            // Texture pixels start at bottom left, UI Toolkit starts at top left.
+            var rect = area.worldBound;
+            int x = (int)((point.x - rect.x) / rect.width * mask.width);
+            int y = (int)((point.y - rect.y) / rect.height * mask.height);
+            return mask.GetPixel(x, mask.height - 1 - y).a;
+        }
+    }
+    Label interactionPrompt;
+    float previousScale;
+    float scaleBeforeBoost;
+    bool boosting;
+    bool open, choosing;
+
+    void Start()
+    {
+        if (!layout) return;
+        player = GetComponent<ExpoFirstPersonController>();
+        recovery = GetComponent<WaterfrontReturn>();
+        panel = ScriptableObject.CreateInstance<PanelSettings>();
+        panel.scaleMode = PanelScaleMode.ScaleWithScreenSize;
+        panel.referenceResolution = new Vector2Int(1280, 720);
+        panel.match = 1;
+        var document = gameObject.AddComponent<UIDocument>();
+        document.panelSettings = panel;
+        document.visualTreeAsset = layout;
+        var root = document.rootVisualElement;
+        // Keep the overlay full-screen even when only absolute children are visible.
+        root.StretchToParentSize();
+        root.pickingMode = PickingMode.Ignore;
+        root.style.unityFont = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+        shade = root.Q("shade");
+        shade.style.display = DisplayStyle.None;
+        speedBoost = root.Q("speed-boost");
+        if (speedBoost != null) speedBoost.style.display = DisplayStyle.None;
+        interactionPrompt = root.Q<Label>("interaction-prompt");
+        card = root.Q("card");
+        main = root.Q("main");
+        list = root.Q("list");
+        controls = list.Q("controls");
+        stops = list.Q("stops");
+        main.Q<Button>("resume").clicked += Resume;
+        main.Q<Button>("show-controls").clicked += () => ShowPage(controls);
+        list.Q<Button>("back").clicked += () => ShowPage(main);
+        var teleport = main.Q<Button>("teleport");
+        teleport.style.display = DisplayStyle.None;
+        if (destinations && destinations.childCount > 0)
+        {
+            teleport.style.display = DisplayStyle.Flex;
+            teleport.clicked += () => ShowPage(stops);
+            var map = stops.Q("site-map");
+            var rows = stops.Q("destinations");
+            foreach (Transform marker in destinations)
+            {
+                var row = new Button(() => Travel(marker)) { text = marker.name };
+                // The first word in each marker name is its zone colour.
+                var zone = "zone-" + marker.name.Split(' ')[0].ToLowerInvariant();
+                row.AddToClassList(zone);
+                rows.Add(row);
+                if (map != null) BindPin(map, row, marker, zone);
+            }
+            if (map != null) BindMap(map);
+        }
+    }
+
+    void Travel(Transform marker)
+    {
+        if (!open || !marker) return;
+        recovery.Teleport(marker);
+        Resume();
+    }
+
+    Destination Pick(Vector2 point)
+    {
+        // Pins remain selectable even where they extend past the shoreline.
+        foreach (var target in targets)
+        {
+            var bounds = target.pin.worldBound;
+            if ((point - bounds.center).sqrMagnitude <= bounds.width * bounds.width * .25f)
+                return target;
+        }
+        // Antialiased borders may cover two masks. Use the stronger tint.
+        Destination best = null;
+        float strongest = 0.08f;
+        foreach (var target in targets)
+        {
+            float coverage = target.Coverage(point);
+            if (coverage <= strongest) continue;
+            strongest = coverage;
+            best = target;
+        }
+        return best;
+    }
+
+    void BindMap(VisualElement map)
+    {
+        map.RegisterCallback<PointerEnterEvent>(e => SetHighlight(Pick(e.position), focusedPin));
+        map.RegisterCallback<PointerMoveEvent>(e => SetHighlight(Pick(e.position), focusedPin));
+        map.RegisterCallback<PointerLeaveEvent>(_ =>
+        {
+            pressed = null;
+            SetHighlight(null, focusedPin);
+        });
+        map.RegisterCallback<PointerDownEvent>(e =>
+        {
+            pressed = e.button == 0 ? Pick(e.position) : null;
+        });
+        map.RegisterCallback<PointerCancelEvent>(_ => pressed = null);
+        map.RegisterCallback<ClickEvent>(e =>
+        {
+            var target = pressed;
+            pressed = null;
+            if (e.button == 0 && target != null && target == Pick(e.position))
+                Travel(target.marker);
+        });
+    }
+
+    void BindPin(VisualElement map, Button row, Transform marker, string zone)
+    {
+        var position = marker.position;
+        // Orthographic X/Z extent baked by Research/build_waterfront_map.py.
+        var pin = new VisualElement { pickingMode = PickingMode.Ignore };
+        pin.AddToClassList("map-pin");
+        pin.AddToClassList(zone);
+        pin.style.left = Length.Percent((position.x + 1920f) / 2080f * 100f);
+        pin.style.top = Length.Percent((590f - position.z) / 936f * 100f);
+        var target = new Destination
+        {
+            marker = marker, row = row, pin = pin, area = map.Q(className: zone)
+        };
+        targets.Add(target);
+        map.Add(pin);
+        row.RegisterCallback<PointerEnterEvent>(_ => SetHighlight(target, focusedPin));
+        row.RegisterCallback<PointerLeaveEvent>(_ =>
+        {
+            if (hoveredPin == target) SetHighlight(null, focusedPin);
+        });
+        row.RegisterCallback<FocusEvent>(_ => SetHighlight(hoveredPin, target));
+        row.RegisterCallback<BlurEvent>(_ =>
+        {
+            if (focusedPin == target) SetHighlight(hoveredPin, null);
+        });
+    }
+
+    void SetHighlight(Destination hovered, Destination focused)
+    {
+        var previous = hoveredPin ?? focusedPin;
+        hoveredPin = hovered;
+        focusedPin = focused;
+        var current = hovered ?? focused;
+        if (current == previous) return;
+        MarkZone(previous, false);
+        MarkZone(current, true);
+    }
+
+    static void MarkZone(Destination target, bool active)
+    {
+        if (target == null) return;
+        target.pin.EnableInClassList("highlight", active);
+        target.row.EnableInClassList("highlight", active);
+        target.area?.EnableInClassList("highlight", active);
+    }
+
+    void Update()
+    {
+        SetBoost(!open && Application.isFocused && Keyboard.current?.zKey.isPressed == true);
+        if (shade == null || Keyboard.current == null || !Keyboard.current.escapeKey.wasPressedThisFrame) return;
+        if (choosing) ShowPage(main);
+        else if (open) Resume();
+        else
+        {
+            open = player.MenuOpen = true;
+            SetBoost(false);
+            previousScale = Time.timeScale;
+            Time.timeScale = 0;
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+            ShowPage(main);
+            shade.style.display = DisplayStyle.Flex;
+        }
+    }
+
+    void LateUpdate()
+    {
+        if (interactionPrompt == null) return;
+
+        string prompt = player.InteractionPrompt;
+        bool visible = !string.IsNullOrEmpty(prompt);
+        interactionPrompt.EnableInClassList("available", visible);
+        if (visible && interactionPrompt.text != prompt) interactionPrompt.text = prompt;
+    }
+
+    void ShowPage(VisualElement page)
+    {
+        pressed = null;
+        SetHighlight(null, null);
+        card.EnableInClassList("map-open", page == stops);
+        choosing = page != main;
+        main.style.display = choosing ? DisplayStyle.None : DisplayStyle.Flex;
+        list.style.display = choosing ? DisplayStyle.Flex : DisplayStyle.None;
+        controls.style.display = page == controls ? DisplayStyle.Flex : DisplayStyle.None;
+        stops.style.display = page == stops ? DisplayStyle.Flex : DisplayStyle.None;
+    }
+
+    void Resume()
+    {
+        if (!open) return;
+        shade.style.display = DisplayStyle.None;
+        open = choosing = player.MenuOpen = false;
+        player.ResumeFrame = Time.frameCount;
+        Time.timeScale = previousScale;
+        Cursor.lockState = CursorLockMode.Locked;
+    }
+
+    void SetBoost(bool held)
+    {
+        if (held == boosting) return;
+        if (held) scaleBeforeBoost = Time.timeScale;
+        Time.timeScale = held ? scaleBeforeBoost * 5f : scaleBeforeBoost;
+        boosting = held;
+        if (speedBoost != null)
+            speedBoost.style.display = boosting ? DisplayStyle.Flex : DisplayStyle.None;
+    }
+
+    void OnApplicationFocus(bool focused)
+    {
+        if (!focused) SetBoost(false);
+    }
+
+    void OnDisable()
+    {
+        SetBoost(false);
+        Resume();
+    }
+
+    void OnDestroy()
+    {
+        if (panel) Destroy(panel);
+    }
+}

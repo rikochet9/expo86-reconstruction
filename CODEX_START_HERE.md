@@ -2,11 +2,12 @@
 
 You are helping build a historically grounded, full-site 3D reconstruction of Expo 86 in Vancouver, British Columbia, as it appeared in 1986.
 
-Read `README.md`, `Research/SOURCES.md`, and `Planning/ROADMAP.md` first.
+Read `AGENTS.md`, `README.md`, `Research/SOURCES.md`, and `Planning/ROADMAP.md` first.
 
 ## Non-negotiable project principles
 - Reconstruct the entire fairgrounds and its circulation network.
 - Historical accuracy takes priority over visual invention.
+- [Historical evidence takes precedence over provisional geometry](AGENTS.md). Correct conflicting placements and check connected features before accepting a fit.
 - Clearly distinguish documented facts, reasonable inference, and placeholders.
 - Never present an early proposal as an as-built feature.
 - Track source provenance and image/drawing usage rights.

@@ -1,0 +1,166 @@
+#speed-boost {
+    position: absolute;
+    left: 24px;
+    bottom: 24px;
+    flex-direction: row;
+    align-items: center;
+    padding: 0 12px;
+    height: 38px;
+    background-color: rgb(16, 35, 51);
+    border-left-width: 3px;
+    border-left-color: rgb(73, 211, 207);
+}
+#speed-boost .arrow-clip {
+    width: 8px;
+    height: 16px;
+    margin-right: 2px;
+    overflow: hidden;
+}
+#speed-boost .arrow {
+    position: absolute;
+    left: -5.5px;
+    top: 2.5px;
+    width: 11px;
+    height: 11px;
+    rotate: 45deg;
+    background-color: rgb(73, 211, 207);
+}
+#speed-boost Label {
+    margin: 0 0 0 6px;
+    padding: 0;
+    font-size: 20px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: white;
+}
+#shade {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(5, 14, 24, 0.58);
+}
+#card {
+    width: 360px;
+    max-width: 96%;
+    padding: 16px;
+    background-color: rgb(16, 35, 51);
+    border-top-width: 4px;
+    border-top-color: rgb(73, 211, 207);
+}
+Button {
+    height: 44px;
+    margin: 3px;
+    font-size: 18px;
+    -unity-text-align: middle-center;
+    color: white;
+    background-color: rgb(37, 67, 90);
+}
+#controls Label {
+    font-size: 16px;
+    color: white;
+    margin: 0;
+    padding: 0;
+    -unity-text-align: middle-left;
+}
+#controls #controls-title {
+    font-size: 22px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-bottom: 12px;
+}
+#controls .binding {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 36px;
+    margin: 0 3px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgb(37, 67, 90);
+}
+#controls .input {
+    color: rgb(104, 226, 219);
+    -unity-text-align: middle-right;
+}
+#back { margin-top: 12px; }
+Button:hover, Button:focus {
+    color: rgb(9, 28, 39);
+    background-color: rgb(104, 226, 219);
+}
+
+#card.map-open { width: 718px; }
+#site-map {
+    margin: 3px 3px 12px 3px;
+    height: 306px;
+    background-image: url("WaterfrontMap.png");
+    background-size: 100% 100%;
+    background-color: rgb(22, 57, 80);
+    overflow: hidden;
+}
+.zone-area {
+    position: absolute;
+    background-size: 100% 100%;
+    -unity-background-image-tint-color: var(--zone-color);
+    opacity: 0.62;
+}
+.zone-area.highlight { opacity: 1; }
+#destinations {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.zone-purple { --zone-color: #bf96ff; }
+.zone-red { --zone-color: #ff7772; }
+.zone-blue { --zone-color: #66bdff; }
+.zone-pink { --zone-color: #ff9ecf; }
+.zone-green { --zone-color: #72dfa7; }
+.zone-yellow { --zone-color: #ffda65; }
+#destinations Button {
+    width: 48%;
+    flex-grow: 1;
+    border-left-width: 7px;
+    border-left-color: var(--zone-color);
+    border-right-width: 7px;
+    border-right-color: rgba(0, 0, 0, 0);
+}
+#destinations Button:hover, #destinations Button:focus, #destinations Button.highlight {
+    background-color: var(--zone-color);
+    color: rgb(9, 28, 39);
+}
+.map-pin {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    translate: -50% -50%;
+    border-radius: 14px;
+    border-width: 3px;
+    border-color: rgb(16, 35, 51);
+    background-color: var(--zone-color);
+}
+.map-pin.highlight {
+    width: 26px;
+    height: 26px;
+    border-color: white;
+    border-width: 4px;
+}
+
+#interaction-prompt-area {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 64px;
+    align-items: center;
+}
+#interaction-prompt {
+    display: none;
+    min-width: 36px;
+    min-height: 36px;
+    margin: 0;
+    padding: 0 12px;
+    background-color: rgb(16, 35, 51);
+    color: white;
+    font-size: 18px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+#interaction-prompt.available {
+    display: flex;
+}

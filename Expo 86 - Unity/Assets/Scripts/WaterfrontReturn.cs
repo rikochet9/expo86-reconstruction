@@ -21,6 +21,7 @@ public sealed class WaterfrontReturn : MonoBehaviour
 
     void LateUpdate()
     {
+        if (movement && movement.Riding) return;
         if (transform.position.y >= fallBoundary)
         {
             if (body.isGrounded && HasFooting())
@@ -31,6 +32,19 @@ public sealed class WaterfrontReturn : MonoBehaviour
             return;
         }
 
+        Restore();
+    }
+
+    internal void Teleport(Transform marker)
+    {
+        safePosition = marker.position + Vector3.up * (body.height / 2 - body.center.y + .03f);
+        facing = Quaternion.Euler(0, marker.eulerAngles.y, 0);
+        Restore();
+        movement.LevelView();
+    }
+
+    void Restore()
+    {
         if (movement) movement.ResetMotion();
         body.enabled = false;
         transform.SetPositionAndRotation(safePosition, facing);

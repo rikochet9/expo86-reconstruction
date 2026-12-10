@@ -5,9 +5,17 @@ public sealed class MonorailCar : MonoBehaviour
 {
     public MonorailLoop route;
     public CharacterController passenger;
+    [Min(0)] public float startMetres;
+    [Min(0)] public float elapsedAtStart; // Seconds already spent at the initial circuit stop.
+    public float PositionMetres => route.StopDistance(stop) + distance;
+    public float HalfLength => (coaches.Length - 1) * spacing * .5f + 3.15f;
     [Min(.1f)] public float topSpeed = 6, acceleration = 2, dwell = 8;
-    [Min(.1f)] public float spacing = 4.6f;
+    [Min(.1f)] public float spacing = 4.2417f;
     public Coach[] coaches;
+    // Platform centres also define the boarding side in the authored scene.
+    public Transform firstPlatform, secondPlatform;
+    public const float DoorX = .9826f;
+    public const float DoorWidth = 1.10f, DoorHeight = 2.04f;
     public Connection[] connections;
 
     [System.Serializable]
@@ -16,22 +24,26 @@ public sealed class MonorailCar : MonoBehaviour
         public MovingFloor floor;
         public Transform body, frontLeaf, rearLeaf;
 
-        public void SetDoors(float opening)
+        public Transform leftFrontLeaf, leftRearLeaf;
+
+        public void SetDoors(float opening, int side)
         {
-            float z = .4f + .8f * opening;
-            frontLeaf.localPosition = new Vector3(1.54f, 1.2f, z);
-            rearLeaf.localPosition = new Vector3(1.54f, 1.2f, -z);
+            float right = DoorWidth * (.25f + (side > 0 ? .5f * opening : 0));
+            float left = DoorWidth * (.25f + (side == -1 || side == Both ? .5f * opening : 0));
+            frontLeaf.localPosition = new Vector3(DoorX, DoorHeight * .5f, right);
+            rearLeaf.localPosition = new Vector3(DoorX, DoorHeight * .5f, -right);
+            leftFrontLeaf.localPosition = new Vector3(-DoorX, DoorHeight * .5f, left);
+            leftRearLeaf.localPosition = new Vector3(-DoorX, DoorHeight * .5f, -left);
         }
 
-        public bool Blocked(CharacterController rider)
+        public bool Blocked(CharacterController rider, int side)
         {
             Vector3 center = body.InverseTransformPoint(rider.bounds.center);
-            return Mathf.Abs(center.x - 1.54f) < .24f + rider.radius &&
-                   Mathf.Abs(center.z) < .84f + rider.radius &&
-                   Mathf.Abs(center.y - 1.2f) < 1.2f + rider.bounds.extents.y;
+            return Mathf.Abs(center.x - side * DoorX) < .24f + rider.radius &&
+                   Mathf.Abs(center.z) < DoorWidth * .5f + .04f + rider.radius &&
+                   Mathf.Abs(center.y - DoorHeight * .5f) < DoorHeight * .5f + rider.bounds.extents.y;
         }
     }
-
     [System.Serializable]
     public class Connection
     {
@@ -45,36 +57,106 @@ public sealed class MonorailCar : MonoBehaviour
             Vector3 a = leading.TransformPoint(0, 0, -1.9f);
             Vector3 b = trailing.TransformPoint(0, 0, 1.9f);
             passage.SetPositionAndRotation((a + b) * .5f, Quaternion.LookRotation(a - b));
-            Span(leftWall, leading, trailing, -1.395f);
-            Span(rightWall, leading, trailing, 1.395f);
+            Span(leftWall, leading, trailing, -.8376f);
+            Span(rightWall, leading, trailing, .8376f);
         }
 
         static void Span(Transform wall, Transform leading, Transform trailing, float x)
         {
-            Vector3 a = leading.TransformPoint(x, 1.29f, -1.887f);
-            Vector3 b = trailing.TransformPoint(x, 1.29f, 1.887f);
+            Vector3 a = leading.TransformPoint(x, 1.04f, -1.887f);
+            Vector3 b = trailing.TransformPoint(x, 1.04f, 1.887f);
             wall.SetPositionAndRotation((a + b) * .5f, Quaternion.LookRotation(a - b));
-            wall.localScale = new Vector3(1, 1, Vector3.Distance(a, b));
+            wall.localScale = new Vector3(1, wall.localScale.y, Vector3.Distance(a, b));
         }
     }
 
+    const int Both = 2;
+    int stop;
     float wait, opening = 1, distance, speed;
-    bool travelling, opposite;
+    bool travelling;
 
     void Awake()
     {
-        wait = dwell;
+        if (!route || (route.IsCircuit && (route.stops == null || route.StopCount < 2)))
+        {
+            enabled = false;
+            return;
+        }
+        ResetService();
+        foreach (var coach in coaches)
+            MovingFloor.TrackExterior(coach.body);
         for (int i = 0; i < connections.Length; i++)
             connections[i].deck.Connect(coaches[i].floor, coaches[i + 1].floor);
     }
 
-    void Update() => Advance(Time.deltaTime);
+    // Also used to save the edit-mode poses of the individual prefab instances.
+    public void ResetService()
+    {
+        stop = 0;
+        distance = speed = 0;
+        travelling = false;
+        opening = 1;
+        wait = dwell;
+        if (!route.IsCircuit) return;
+        wait = Mathf.Max(0, dwell - elapsedAtStart);
+        float start = Mathf.Repeat(startMetres, route.Length);
+        while (stop + 1 < route.StopCount && route.StopDistance(stop + 1) <= start)
+            stop++;
+        distance = start - route.StopDistance(stop);
+        if (distance > .001f)
+        {
+            travelling = true;
+            opening = 0;
+            speed = Mathf.Min(topSpeed, Mathf.Sqrt(2 * acceleration * (LegLength() - distance)));
+        }
+        Place(PositionMetres);
+        int side = travelling ? 0 : BoardingSide();
+        foreach (var coach in coaches) coach.SetDoors(opening, side);
+    }
 
-    bool DoorBlocked()
+    float LegLength()
+    {
+        int next = (stop + 1) % route.StopCount;
+        float leg = route.StopDistance(next) - route.StopDistance(stop);
+        return next == 0 ? leg + route.Length : leg;
+    }
+
+    void OnEnable()
+    {
+        if (route && route.IsCircuit) route.Register(this);
+    }
+
+    void OnDisable()
+    {
+        if (route) route.Unregister(this);
+    }
+
+    void Update()
+    {
+        if (!route.IsCircuit) Advance(Time.deltaTime);
+    }
+
+    int BoardingSide()
+    {
+        if (route.IsCircuit)
+        {
+            var current = route.stops[stop];
+            if (current.leftPlatform && current.rightPlatform) return Both;
+            return current.leftPlatform ? -1 : current.rightPlatform ? 1 : 0;
+        }
+        Transform platform = stop == 1 ? secondPlatform : firstPlatform;
+        if (!platform) return 0;
+        Transform middle = coaches[coaches.Length / 2].body;
+        return Vector3.Dot(platform.position - middle.position, middle.right) > 0 ? 1 : -1;
+    }
+
+    bool DoorBlocked(int side)
     {
         if (!passenger || !passenger.enabled) return false;
         foreach (var coach in coaches)
-            if (coach.Blocked(passenger)) return true;
+            if (side == Both
+                ? coach.Blocked(passenger, -1) || coach.Blocked(passenger, 1)
+                : coach.Blocked(passenger, side)) return true;
         return false;
     }
 
@@ -91,29 +173,37 @@ public sealed class MonorailCar : MonoBehaviour
 
     public void Advance(float dt)
     {
+        Step(dt, float.PositiveInfinity);
+        Physics.SyncTransforms();
+    }
+
+    internal void Step(float dt, float freeTrack)
+    {
         if (!travelling)
         {
-            if (wait <= 0 && DoorBlocked()) wait = 2;
+            int side = BoardingSide();
+            if (side != 0 && wait <= 0 && DoorBlocked(side)) wait = 2;
             opening = Mathf.MoveTowards(opening, wait > 0 ? 1 : 0, dt);
             if (opening == 1) wait -= dt;
-            foreach (var coach in coaches) coach.SetDoors(opening);
+            foreach (var coach in coaches) coach.SetDoors(opening, side);
             travelling = opening == 0;
         }
         else
         {
-            float remaining = route.Leg - distance;
+            int next = (stop + 1) % route.StopCount;
+            float leg = LegLength();
+            float remaining = Mathf.Min(leg - distance, freeTrack);
             float target = Mathf.Min(topSpeed, Mathf.Sqrt(2 * acceleration * remaining));
             speed = Mathf.MoveTowards(speed, target, acceleration * dt);
-            distance += speed * dt;
-            if (distance >= route.Leg)
+            distance += Mathf.Min(speed * dt, freeTrack);
+            if (distance >= leg)
             {
-                opposite = !opposite;
+                stop = next;
                 travelling = false;
                 distance = speed = 0;
                 wait = dwell;
             }
-            Place(distance + (opposite ? route.Leg : 0));
+            Place(route.StopDistance(stop) + distance);
         }
-        Physics.SyncTransforms();
     }
 }

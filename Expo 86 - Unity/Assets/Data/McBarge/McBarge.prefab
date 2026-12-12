@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6067818474896277664}
+  - component: {fileID: 9057500000000000001}
   m_Layer: 0
   m_Name: McBarge
   m_TagString: Untagged
@@ -1965,3 +1966,34 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: f147b6a6d681c9baefcf4efb212d244e, type: 2}
+--- !u!114 &9057500000000000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8921361373539376746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "McBarge"
+  description: "Officially named Friendship 500, this barge served as a floating McDonald’s during Expo 86."
+  viewingDistance: 160
+  lookAtMeshes:
+  - {fileID: 10002}
+  - {fileID: 10012}
+  - {fileID: 10022}
+  - {fileID: 10042}
+  - {fileID: 10052}
+  - {fileID: 10062}
+  - {fileID: 10072}
+  - {fileID: 10082}
+  - {fileID: 10092}
+  - {fileID: 10102}
+  - {fileID: 10122}
+  - {fileID: 10132}
+  - {fileID: 10142}
+  - {fileID: 10182}
+  - {fileID: 10192}

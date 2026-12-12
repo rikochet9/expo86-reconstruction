@@ -2853,6 +2853,7 @@ GameObject:
   - component: {fileID: 14681947}
   - component: {fileID: 14681946}
   - component: {fileID: 14681945}
+  - component: {fileID: 9057600000000000127}
   m_Layer: 0
   m_Name: F33 - grill and west kiosk
   m_TagString: Untagged
@@ -3076,6 +3077,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 270347252}
+  - component: {fileID: 9057500000000000137}
   m_Layer: 0
   m_Name: F33 - Mesquite Grill exterior study
   m_TagString: Untagged
@@ -4228,3 +4230,33 @@ Transform:
   - {fileID: 1017943057}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9057500000000000137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 270347251}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Mesquite Grill"
+  description:
+  viewingDistance: 90
+--- !u!114 &9057600000000000127
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 14681943}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Mesquite Grill"
+  description: ""
+  viewingDistance: 90

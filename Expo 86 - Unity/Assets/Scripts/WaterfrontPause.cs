@@ -39,6 +39,13 @@ public sealed class WaterfrontPause : MonoBehaviour
         }
     }
     Label interactionPrompt;
+    Camera pavilionView;
+    VisualElement pavilionCard;
+    Label pavilionName, pavilionDescription;
+    PavilionIdentity viewedPavilion;
+    float pavilionLookStarted;
+    const float PavilionLookDelay = 0.25f;
+    const float PavilionRayDistance = 160f;
     float previousScale;
     float scaleBeforeBoost;
     bool boosting;
@@ -66,6 +73,10 @@ public sealed class WaterfrontPause : MonoBehaviour
         speedBoost = root.Q("speed-boost");
         if (speedBoost != null) speedBoost.style.display = DisplayStyle.None;
         interactionPrompt = root.Q<Label>("interaction-prompt");
+        pavilionView = GetComponentInChildren<Camera>();
+        pavilionCard = root.Q("pavilion-card");
+        pavilionName = root.Q<Label>("pavilion-name");
+        pavilionDescription = root.Q<Label>("pavilion-description");
         card = root.Q("card");
         main = root.Q("main");
         list = root.Q("list");
@@ -214,12 +225,52 @@ public sealed class WaterfrontPause : MonoBehaviour
 
     void LateUpdate()
     {
+        UpdatePavilionCard();
         if (interactionPrompt == null) return;
 
         string prompt = player.InteractionPrompt;
         bool visible = !string.IsNullOrEmpty(prompt);
         interactionPrompt.EnableInClassList("available", visible);
         if (visible && interactionPrompt.text != prompt) interactionPrompt.text = prompt;
+    }
+
+    void UpdatePavilionCard()
+    {
+        if (pavilionCard == null || pavilionName == null || pavilionDescription == null) return;
+
+        PavilionIdentity target = null;
+        if (!open && Application.isFocused && pavilionView)
+        {
+            var ray = new Ray(pavilionView.transform.position, pavilionView.transform.forward);
+            float distance = PavilionRayDistance;
+            if (Physics.Raycast(ray, out var hit, distance, Physics.DefaultRaycastLayers,
+                    QueryTriggerInteraction.Ignore))
+            {
+                distance = hit.distance;
+                var identity = hit.collider.GetComponentInParent<PavilionIdentity>()?.PrimaryIdentity;
+                if (identity && hit.distance <= identity.ViewingDistance)
+                    target = identity;
+            }
+
+            target = PavilionIdentity.FindVisualTarget(ray, distance) ?? target;
+            if (target && string.IsNullOrWhiteSpace(target.DisplayName)) target = null;
+        }
+
+        if (target != viewedPavilion)
+        {
+            if (!target || !viewedPavilion || target.DisplayName != viewedPavilion.DisplayName)
+                pavilionLookStarted = Time.unscaledTime;
+            viewedPavilion = target;
+        }
+
+        bool visible = target && Time.unscaledTime - pavilionLookStarted >= PavilionLookDelay;
+        pavilionCard.style.display = visible ? DisplayStyle.Flex : DisplayStyle.None;
+        if (!visible) return;
+
+        if (pavilionName.text != target.DisplayName) pavilionName.text = target.DisplayName;
+        if (pavilionDescription.text != target.Description) pavilionDescription.text = target.Description;
+        pavilionDescription.style.display = string.IsNullOrWhiteSpace(target.Description)
+            ? DisplayStyle.None : DisplayStyle.Flex;
     }
 
     void ShowPage(VisualElement page)
@@ -250,6 +301,7 @@ public sealed class WaterfrontPause : MonoBehaviour
         if (held) scaleBeforeBoost = Time.timeScale;
         Time.timeScale = held ? scaleBeforeBoost * 5f : scaleBeforeBoost;
         boosting = held;
+        pavilionCard?.EnableInClassList("with-speed-boost", held);
         if (speedBoost != null)
             speedBoost.style.display = boosting ? DisplayStyle.Flex : DisplayStyle.None;
     }

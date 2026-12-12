@@ -11174,6 +11174,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7891052326255338081}
+  - component: {fileID: 9057500000000000496}
   m_Layer: 0
   m_Name: Czechoslovakia
   m_TagString: Untagged
@@ -13055,3 +13056,18 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &9057500000000000496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7827928677359778475}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Czechoslovakia Pavilion"
+  description: "Some guests sat in balloon baskets in front of a movie screen to experience a simulated flight."
+  viewingDistance: 90

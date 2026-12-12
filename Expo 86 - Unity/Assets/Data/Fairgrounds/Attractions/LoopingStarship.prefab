@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 881860450012}
   - component: {fileID: 881860450014}
   - component: {fileID: 881860495004}
+  - component: {fileID: 9057500000000000001}
   m_Layer: 0
   m_Name: Looping Starship - static ride
   m_TagString: Untagged
@@ -245,8 +246,8 @@ MonoBehaviour:
   passengerSeat: {fileID: 881860495011}
   passengerLanding: {fileID: 881860495013}
   boardingArea:
-    m_Center: {x: 0, y: 1.5, z: 0}
-    m_Extent: {x: 18.5, y: 1.5, z: 11.5}
+    m_Center: {x: 0, y: 2.5, z: 0}
+    m_Extent: {x: 18.5, y: 2.5, z: 11.5}
 --- !u!1 &881860495010
 GameObject:
   m_ObjectHideFlags: 0
@@ -303,9 +304,24 @@ Transform:
   m_GameObject: {fileID: 881860495012}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -8.55}
+  m_LocalPosition: {x: 0, y: 3.16, z: -5.18}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 881860450011}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9057500000000000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 881860450010}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Looping Starship"
+  description:
+  viewingDistance: 90

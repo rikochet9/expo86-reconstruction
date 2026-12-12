@@ -9,6 +9,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 589008741}
+  - component: {fileID: 7894300101}
+  - component: {fileID: 9057500000000000001}
   m_Layer: 0
   m_Name: Cariboo Log Chute - inferred circuit
   m_TagString: Untagged
@@ -41,10 +43,13 @@ Transform:
   - {fileID: 7839300191}
   - {fileID: 7839300201}
   - {fileID: 7839300211}
-  - {fileID: 7839300221}
-  - {fileID: 7839300231}
-  - {fileID: 7839300241}
-  - {fileID: 7839300251}
+  - {fileID: 7894300103}
+  - {fileID: 7894300201}
+  - {fileID: 7894300301}
+  - {fileID: 7894300401}
+  - {fileID: 7894300501}
+  - {fileID: 7894300601}
+  - {fileID: 7906301001}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7839300100
@@ -1054,7 +1059,7 @@ GameObject:
   - component: {fileID: 7839300193}
   - component: {fileID: 7839300192}
   m_Layer: 0
-  m_Name: Cariboo loading pavilion DisplayPanel2
+  m_Name: Cariboo station and walkway floors
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1122,7 +1127,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 7872087f5b778af49acfdde879a4cf1a, type: 2}
+  - {fileID: 2100000, guid: f11494278d58e2848a00151f8f1c1b99, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1167,7 +1172,7 @@ GameObject:
   - component: {fileID: 7839300203}
   - component: {fileID: 7839300202}
   m_Layer: 0
-  m_Name: Cariboo loading pavilion DisplayPanel3
+  m_Name: Cariboo walkway lattice and handrails
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1235,7 +1240,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 3ee8df763106120469569fa992963929, type: 2}
+  - {fileID: 2100000, guid: 7469d62d60225724b9dba9607337774a, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1280,7 +1285,7 @@ GameObject:
   - component: {fileID: 7839300213}
   - component: {fileID: 7839300212}
   m_Layer: 0
-  m_Name: Cariboo loading pavilion DisplayPanel5
+  m_Name: Cariboo deck fascia and structural frames
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1348,7 +1353,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 195f4451c9e6fe541b159e2ddff8525c, type: 2}
+  - {fileID: 2100000, guid: 6e3ea7f7abd35014d8dc20b9ccd5f43a, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1380,7 +1385,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7839300210}
   m_Mesh: {fileID: 4300000, guid: 873f0521b4db3387b36b9e12a349068f, type: 2}
---- !u!1 &7839300220
+--- !u!114 &9057500000000000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 589008740}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Cariboo Log Chute"
+  description:
+  viewingDistance: 90
+--- !u!1 &7894300102
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1388,38 +1408,2231 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 7839300221}
-  - component: {fileID: 7839300224}
-  - component: {fileID: 7839300223}
+  - component: {fileID: 7894300103}
   m_Layer: 0
-  m_Name: Cariboo log boats DisplayPanel3
+  m_Name: Cariboo circular deck center
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &7839300221
+--- !u!4 &7894300103
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7839300220}
+  m_GameObject: {fileID: 7894300102}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 47.2242432, y: 1.25, z: -11.0649502}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 589008741}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!23 &7839300223
+--- !u!114 &7894300101
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 589008740}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d569a309b76147a98787896906b5f9cc, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  stationCenter: {fileID: 7894300103}
+  stationFloor: {fileID: 7839300192}
+  stationDeckRadius: 11.16
+  stationEntryDistance: 418.0808
+  stationExitDistance: 46.8413
+  stationDwell: 12
+  samples:
+  - position: {x: 37.383667000, y: 1.000000000, z: -18.527271300}
+    distance: 0.000000000
+    seconds: 0.000000000
+  - position: {x: 37.014526400, y: 1.000000000, z: -18.013654700}
+    distance: 0.632508335
+    seconds: 0.411290947
+  - position: {x: 36.672119100, y: 1.000000000, z: -17.481813400}
+    distance: 1.265041281
+    seconds: 0.697183209
+  - position: {x: 36.357421900, y: 1.000000000, z: -16.933137900}
+    distance: 1.897559369
+    seconds: 0.929306561
+  - position: {x: 36.071289100, y: 1.000000000, z: -16.369072000}
+    distance: 2.530048357
+    seconds: 1.129766519
+  - position: {x: 35.814331100, y: 1.000000000, z: -15.791091900}
+    distance: 3.162573779
+    seconds: 1.308777414
+  - position: {x: 35.587280300, y: 1.000000000, z: -15.200714100}
+    distance: 3.795106792
+    seconds: 1.474361972
+  - position: {x: 35.390869100, y: 1.000000000, z: -14.599489200}
+    distance: 4.427600855
+    seconds: 1.639936335
+  - position: {x: 35.225341800, y: 1.000000000, z: -13.988991700}
+    distance: 5.060140565
+    seconds: 1.805522646
+  - position: {x: 35.091430700, y: 1.000000000, z: -13.370824800}
+    distance: 5.692645505
+    seconds: 1.971099855
+  - position: {x: 34.989257800, y: 1.000000000, z: -12.746608700}
+    distance: 6.325168264
+    seconds: 2.136681730
+  - position: {x: 34.919189500, y: 1.000000000, z: -12.117982900}
+    distance: 6.957687009
+    seconds: 2.302262553
+  - position: {x: 34.881469700, y: 1.000000000, z: -11.486593200}
+    distance: 7.590202413
+    seconds: 2.467842502
+  - position: {x: 34.876098600, y: 1.000000000, z: -10.854099300}
+    distance: 8.222719118
+    seconds: 2.633422791
+  - position: {x: 34.903076200, y: 1.000000000, z: -10.222157500}
+    distance: 8.855236493
+    seconds: 2.799003256
+  - position: {x: 34.962402300, y: 1.000000000, z: -9.592426300}
+    distance: 9.487756035
+    seconds: 2.964584287
+  - position: {x: 35.053833000, y: 1.000000000, z: -8.966557500}
+    distance: 10.120267954
+    seconds: 3.130163324
+  - position: {x: 35.177246100, y: 1.000000000, z: -8.346193310}
+    distance: 10.752788721
+    seconds: 3.295744677
+  - position: {x: 35.332275400, y: 1.000000000, z: -7.732960700}
+    distance: 11.385314071
+    seconds: 3.461327229
+  - position: {x: 35.518432600, y: 1.000000000, z: -7.128468510}
+    distance: 12.017821234
+    seconds: 3.626905020
+  - position: {x: 35.735351600, y: 1.000000000, z: -6.534301760}
+    distance: 12.650346316
+    seconds: 3.792487502
+  - position: {x: 35.982299800, y: 1.000000000, z: -5.952018740}
+    distance: 13.282831042
+    seconds: 3.958059420
+  - position: {x: 36.258911100, y: 1.000000000, z: -5.383147720}
+    distance: 13.915387797
+    seconds: 4.123650194
+  - position: {x: 36.564086900, y: 1.000000000, z: -4.829180720}
+    distance: 14.547852584
+    seconds: 4.289216892
+  - position: {x: 36.897338900, y: 1.000000000, z: -4.291570190}
+    distance: 15.180372921
+    seconds: 4.454798132
+  - position: {x: 37.257690400, y: 1.000000000, z: -3.771727090}
+    distance: 15.812899642
+    seconds: 4.620381043
+  - position: {x: 37.644165000, y: 1.000000000, z: -3.271014690}
+    distance: 16.445414878
+    seconds: 4.785960948
+  - position: {x: 38.055786100, y: 1.000000000, z: -2.790746690}
+    distance: 17.077940989
+    seconds: 4.951543700
+  - position: {x: 38.491455100, y: 1.000000000, z: -2.332182410}
+    distance: 17.710466622
+    seconds: 5.117126326
+  - position: {x: 38.950073200, y: 1.000000000, z: -1.896524670}
+    distance: 18.343023520
+    seconds: 5.282717137
+  - position: {x: 39.430297900, y: 1.000000000, z: -1.484916450}
+    distance: 18.975508373
+    seconds: 5.448289088
+  - position: {x: 39.931030300, y: 1.000000000, z: -1.098437550}
+    distance: 19.608042069
+    seconds: 5.613873825
+  - position: {x: 40.450805700, y: 1.000000000, z: -0.738101721}
+    distance: 20.240504222
+    seconds: 5.779439834
+  - position: {x: 40.988525400, y: 1.000000000, z: -0.404854059}
+    distance: 20.873115066
+    seconds: 5.945044767
+  - position: {x: 41.542480500, y: 1.000000000, z: -0.099568605}
+    distance: 21.505622348
+    seconds: 6.110622589
+  - position: {x: 42.111328100, y: 1.000000000, z: 0.176953912}
+    distance: 22.138119221
+    seconds: 6.276197687
+  - position: {x: 42.693603500, y: 1.000000000, z: 0.423987865}
+    distance: 22.770630419
+    seconds: 6.441776535
+  - position: {x: 43.287719700, y: 1.000000000, z: 0.640885353}
+    distance: 23.403100639
+    seconds: 6.607344655
+  - position: {x: 43.892211900, y: 1.000000000, z: 0.827077508}
+    distance: 24.035618100
+    seconds: 6.772925142
+  - position: {x: 44.505493200, y: 1.000000000, z: 0.982075989}
+    distance: 24.668183102
+    seconds: 6.938518075
+  - position: {x: 45.125854500, y: 1.000000000, z: 1.105474110}
+    distance: 25.300698113
+    seconds: 7.104097920
+  - position: {x: 45.751709000, y: 1.000000000, z: 1.196948290}
+    distance: 25.933202169
+    seconds: 7.269674898
+  - position: {x: 46.381469700, y: 1.000000000, z: 1.256258370}
+    distance: 26.565749578
+    seconds: 7.435263225
+  - position: {x: 47.013427700, y: 1.000000000, z: 1.283248900}
+    distance: 27.198283690
+    seconds: 7.600848071
+  - position: {x: 47.645874000, y: 1.000000000, z: 1.277849200}
+    distance: 27.830753040
+    seconds: 7.766415964
+  - position: {x: 48.277221700, y: 1.000000000, z: 1.240073440}
+    distance: 28.463229859
+    seconds: 7.931985812
+  - position: {x: 48.905883800, y: 1.000000000, z: 1.170020460}
+    distance: 29.095782984
+    seconds: 8.097575635
+  - position: {x: 49.530151400, y: 1.000000000, z: 1.067874190}
+    distance: 29.728352266
+    seconds: 8.263169688
+  - position: {x: 50.148315400, y: 1.000000000, z: 0.933902621}
+    distance: 30.360867177
+    seconds: 8.428749508
+  - position: {x: 50.758789100, y: 1.000000000, z: 0.768457055}
+    distance: 30.993362532
+    seconds: 8.594324208
+  - position: {x: 51.359985400, y: 1.000000000, z: 0.571971416}
+    distance: 31.625852530
+    seconds: 8.759897506
+  - position: {x: 51.950439500, y: 1.000000000, z: 0.344961286}
+    distance: 32.258442162
+    seconds: 8.925496886
+  - position: {x: 52.528320300, y: 1.000000000, z: 0.088021994}
+    distance: 32.890869248
+    seconds: 9.091053715
+  - position: {x: 53.092407200, y: 1.000000000, z: -0.198172331}
+    distance: 33.523404798
+    seconds: 9.256638938
+  - position: {x: 53.641113300, y: 1.000000000, z: -0.512871265}
+    distance: 34.155950293
+    seconds: 9.422226763
+  - position: {x: 54.172973600, y: 1.000000000, z: -0.855249166}
+    distance: 34.788483301
+    seconds: 9.587811320
+  - position: {x: 54.686523400, y: 1.000000000, z: -1.224407910}
+    distance: 35.420947984
+    seconds: 9.753377991
+  - position: {x: 55.180664100, y: 1.000000000, z: -1.619379040}
+    distance: 36.053543609
+    seconds: 9.918978940
+  - position: {x: 55.653808600, y: 1.000000000, z: -2.039126870}
+    distance: 36.686041798
+    seconds: 10.084554382
+  - position: {x: 56.104858400, y: 1.000000000, z: -2.482550140}
+    distance: 37.318552761
+    seconds: 10.250133169
+  - position: {x: 56.532592800, y: 1.000000000, z: -2.948485370}
+    distance: 37.951049682
+    seconds: 10.415708279
+  - position: {x: 56.935913100, y: 1.000000000, z: -3.435711380}
+    distance: 38.583549840
+    seconds: 10.581284236
+  - position: {x: 57.313842800, y: 1.000000000, z: -3.942948820}
+    distance: 39.216100769
+    seconds: 10.746873485
+  - position: {x: 57.665283200, y: 1.000000000, z: -4.468868260}
+    distance: 39.848636628
+    seconds: 10.912458788
+  - position: {x: 57.989257800, y: 1.000000000, z: -5.012089730}
+    distance: 40.481130981
+    seconds: 11.078033226
+  - position: {x: 58.285034200, y: 1.000000000, z: -5.571188450}
+    distance: 41.113645848
+    seconds: 11.243613034
+  - position: {x: 58.551757800, y: 1.000000000, z: -6.144697190}
+    distance: 41.746143875
+    seconds: 11.409188434
+  - position: {x: 58.788818400, y: 1.000000000, z: -6.731112480}
+    distance: 42.378663140
+    seconds: 11.574769393
+  - position: {x: 58.995605500, y: 1.000000000, z: -7.328896520}
+    distance: 43.011202991
+    seconds: 11.740355742
+  - position: {x: 59.171386700, y: 1.000000000, z: -7.936479570}
+    distance: 43.643702946
+    seconds: 11.905931646
+  - position: {x: 59.315918000, y: 1.000000000, z: -8.552268980}
+    distance: 44.276226380
+    seconds: 12.071513697
+  - position: {x: 59.428710900, y: 1.000000000, z: -9.174650190}
+    distance: 44.908745635
+    seconds: 12.237094654
+  - position: {x: 59.509521500, y: 1.000000000, z: -9.801988600}
+    distance: 45.541267440
+    seconds: 12.402676278
+  - position: {x: 59.582675271, y: 1.000000000, z: -10.295833025}
+    distance: 46.040500642
+    seconds: 12.533365598
+  - position: {x: 59.679227065, y: 1.000000000, z: -10.800937306}
+    distance: 46.554750177
+    seconds: 12.667985895
+  - position: {x: 59.802345822, y: 1.000000000, z: -11.308491642}
+    distance: 47.077023700
+    seconds: 12.804706713
+  - position: {x: 59.955200484, y: 1.000000000, z: -11.809686232}
+    distance: 47.601008971
+    seconds: 12.941875632
+  - position: {x: 60.140959994, y: 1.000000000, z: -12.295711274}
+    distance: 48.121323238
+    seconds: 13.078083555
+  - position: {x: 60.362793291, y: 1.000000000, z: -12.757756966}
+    distance: 48.633862245
+    seconds: 13.212256070
+  - position: {x: 60.623869319, y: 1.000000000, z: -13.187013506}
+    distance: 49.136278277
+    seconds: 13.343778592
+  - position: {x: 60.927357019, y: 1.000000000, z: -13.574671093}
+    distance: 49.628602549
+    seconds: 13.472659291
+  - position: {x: 61.276425332, y: 1.000000000, z: -13.911919925}
+    distance: 50.113974017
+    seconds: 13.599719885
+  - position: {x: 61.674243200, y: 1.000000000, z: -14.189950200}
+    distance: 50.599319142
+    seconds: 13.726773582
+  - position: {x: 62.143231166, y: 1.000000000, z: -14.452558417}
+    distance: 51.136825223
+    seconds: 13.867481981
+  - position: {x: 62.621031605, y: 1.000000000, z: -14.704946389}
+    distance: 51.677188942
+    seconds: 14.008938451
+  - position: {x: 63.104727676, y: 1.000000000, z: -14.950639545}
+    distance: 52.219708080
+    seconds: 14.150959168
+  - position: {x: 63.591402538, y: 1.000000000, z: -15.193163312}
+    distance: 52.763463723
+    seconds: 14.293220469
+  - position: {x: 64.078139351, y: 1.000000000, z: -15.436043117}
+    distance: 53.307433689
+    seconds: 14.434894133
+  - position: {x: 64.562021273, y: 1.000000000, z: -15.682804387}
+    distance: 53.850602944
+    seconds: 14.575137233
+  - position: {x: 65.040131465, y: 1.000000000, z: -15.936972550}
+    distance: 54.392073914
+    seconds: 14.713226333
+  - position: {x: 65.509553086, y: 1.000000000, z: -16.202073033}
+    distance: 54.931179585
+    seconds: 14.848596652
+  - position: {x: 65.967369295, y: 1.000000000, z: -16.481631263}
+    distance: 55.467601513
+    seconds: 14.980870301
+  - position: {x: 66.410663252, y: 1.000000000, z: -16.779172667}
+    distance: 56.001493280
+    seconds: 15.109874426
+  - position: {x: 66.836518115, y: 1.000000000, z: -17.098222673}
+    distance: 56.533607244
+    seconds: 15.235650550
+  - position: {x: 67.242017045, y: 1.000000000, z: -17.442306708}
+    distance: 57.065418494
+    seconds: 15.358456128
+  - position: {x: 67.624243200, y: 1.000000000, z: -17.814950200}
+    distance: 57.599234947
+    seconds: 15.478758387
+  - position: {x: 67.985619831, y: 1.000000000, z: -18.211619415}
+    distance: 58.135834925
+    seconds: 15.596689545
+  - position: {x: 68.330835565, y: 1.000000000, z: -18.622515338}
+    distance: 58.672499962
+    seconds: 15.711666930
+  - position: {x: 68.662403405, y: 1.000000000, z: -19.045398839}
+    distance: 59.209871051
+    seconds: 15.823895052
+  - position: {x: 68.982836353, y: 1.000000000, z: -19.478030789}
+    distance: 59.748246086
+    seconds: 15.933524487
+  - position: {x: 69.294647412, y: 1.000000000, z: -19.918172059}
+    distance: 60.287644338
+    seconds: 16.040668702
+  - position: {x: 69.600349585, y: 1.000000000, z: -20.363583520}
+    distance: 60.827871316
+    seconds: 16.145419038
+  - position: {x: 69.902455874, y: 1.000000000, z: -20.812026042}
+    distance: 61.368582798
+    seconds: 16.247857586
+  - position: {x: 70.203479284, y: 1.000000000, z: -21.261260497}
+    distance: 61.909347708
+    seconds: 16.348068055
+  - position: {x: 70.505932815, y: 1.000000000, z: -21.709047755}
+    distance: 62.449710149
+    seconds: 16.446145018
+  - position: {x: 70.812329472, y: 1.000000000, z: -22.153148687}
+    distance: 62.989251203
+    seconds: 16.542202020
+  - position: {x: 71.125182257, y: 1.000000000, z: -22.591324164}
+    distance: 63.527651253
+    seconds: 16.636379093
+  - position: {x: 71.447004173, y: 1.000000000, z: -23.021335057}
+    distance: 64.064753397
+    seconds: 16.728850211
+  - position: {x: 71.780308222, y: 1.000000000, z: -23.440942236}
+    distance: 64.600628172
+    seconds: 16.819831124
+  - position: {x: 72.127607408, y: 1.000000000, z: -23.847906572}
+    distance: 65.135639102
+    seconds: 16.909587992
+  - position: {x: 72.491414733, y: 1.000000000, z: -24.239988937}
+    distance: 65.670507637
+    seconds: 16.998447068
+  - position: {x: 72.874243200, y: 1.000000000, z: -24.614950200}
+    distance: 66.206374770
+    seconds: 17.086805631
+  - position: {x: 73.151825081, y: 1.000576621, z: -25.079660526}
+    distance: 66.747676646
+    seconds: 17.175606237
+  - position: {x: 73.311816595, y: 1.002948847, z: -25.650217785}
+    distance: 67.340246049
+    seconds: 17.272572895
+  - position: {x: 73.501989911, y: 1.008080219, z: -26.167181526}
+    distance: 67.891103318
+    seconds: 17.362700067
+  - position: {x: 73.870117200, y: 1.016934280, z: -26.471111300}
+    distance: 68.368564733
+    seconds: 17.440818754
+  - position: {x: 74.470825200, y: 1.031389710, z: -26.645191200}
+    distance: 68.994154752
+    seconds: 17.545517367
+  - position: {x: 75.069824200, y: 1.048751710, z: -26.824720400}
+    distance: 69.619720076
+    seconds: 17.650604835
+  - position: {x: 75.666992200, y: 1.069241520, z: -27.009800000}
+    distance: 70.245246983
+    seconds: 17.756086821
+  - position: {x: 76.262085000, y: 1.093080760, z: -27.200527200}
+    distance: 70.870611369
+    seconds: 17.861951285
+  - position: {x: 76.875488300, y: 1.122302290, z: -27.397836700}
+    distance: 71.515629620
+    seconds: 17.971682329
+  - position: {x: 77.490234400, y: 1.157789110, z: -27.589761700}
+    distance: 72.160615890
+    seconds: 18.082099838
+  - position: {x: 78.106445300, y: 1.200151440, z: -27.775676700}
+    distance: 72.805654514
+    seconds: 18.193246639
+  - position: {x: 78.724243200, y: 1.250000000, z: -27.954950300}
+    distance: 73.450866222
+    seconds: 18.305171412
+  - position: {x: 79.332275400, y: 1.305840610, z: -28.124094000}
+    distance: 74.084451987
+    seconds: 18.415743025
+  - position: {x: 79.941406200, y: 1.367520930, z: -28.286794700}
+    distance: 74.717947300
+    seconds: 18.526845746
+  - position: {x: 80.551513700, y: 1.434736370, z: -28.443630200}
+    distance: 75.351466400
+    seconds: 18.638458332
+  - position: {x: 81.162475600, y: 1.507182000, z: -28.595178600}
+    distance: 75.985098573
+    seconds: 18.750558662
+  - position: {x: 81.773925800, y: 1.584553480, z: -28.742015800}
+    distance: 76.618674816
+    seconds: 18.863084029
+  - position: {x: 82.386108400, y: 1.666545870, z: -28.884721800}
+    distance: 77.252595387
+    seconds: 18.976068643
+  - position: {x: 82.998535200, y: 1.752854700, z: -29.023870500}
+    distance: 77.886533996
+    seconds: 19.089426992
+  - position: {x: 83.611328100, y: 1.843175170, z: -29.160041800}
+    distance: 78.520738655
+    seconds: 19.203170774
+  - position: {x: 84.224243200, y: 1.937202810, z: -29.293811800}
+    distance: 79.155089133
+    seconds: 19.317251104
+  - position: {x: 84.837036100, y: 2.034632920, z: -29.425758400}
+    distance: 79.789453122
+    seconds: 19.431617949
+  - position: {x: 85.449829100, y: 2.135160450, z: -29.556457500}
+    distance: 80.424042201
+    seconds: 19.546279454
+  - position: {x: 86.062377900, y: 2.238481280, z: -29.686487200}
+    distance: 81.058706640
+    seconds: 19.661183954
+  - position: {x: 86.674438500, y: 2.344290730, z: -29.816427200}
+    distance: 81.693291718
+    seconds: 19.776279301
+  - position: {x: 87.286010700, y: 2.452283620, z: -29.946851700}
+    distance: 82.327873131
+    seconds: 19.891552392
+  - position: {x: 87.896850600, y: 2.562155720, z: -30.078340500}
+    distance: 82.962291421
+    seconds: 20.006951007
+  - position: {x: 88.506958000, y: 2.673602340, z: -30.211465800}
+    distance: 83.596620779
+    seconds: 20.122462435
+  - position: {x: 89.116088900, y: 2.786318540, z: -30.346811300}
+    distance: 84.230705788
+    seconds: 20.238035557
+  - position: {x: 89.724243200, y: 2.900000100, z: -30.484949100}
+    distance: 84.864627867
+    seconds: 20.353659289
+  - position: {x: 90.353393600, y: 3.019894840, z: -30.629667300}
+    distance: 85.521246730
+    seconds: 20.473595394
+  - position: {x: 90.981933600, y: 3.143075230, z: -30.774232900}
+    distance: 86.177855558
+    seconds: 20.593793352
+  - position: {x: 91.609985400, y: 3.269367930, z: -30.918657300}
+    distance: 86.834557406
+    seconds: 20.714255362
+  - position: {x: 92.237304700, y: 3.398600100, z: -31.062952000}
+    distance: 87.491102468
+    seconds: 20.834924620
+  - position: {x: 92.864135700, y: 3.530599120, z: -31.207117100}
+    distance: 88.147703123
+    seconds: 20.955822237
+  - position: {x: 93.490356400, y: 3.665191890, z: -31.351167700}
+    distance: 88.804222851
+    seconds: 21.076910797
+  - position: {x: 94.116210900, y: 3.802205560, z: -31.495111500}
+    distance: 89.460870716
+    seconds: 21.198211234
+  - position: {x: 94.741577100, y: 3.941466810, z: -31.638952300}
+    distance: 90.117503609
+    seconds: 21.319685322
+  - position: {x: 95.366577100, y: 4.082803250, z: -31.782697700}
+    distance: 90.774210339
+    seconds: 21.441334077
+  - position: {x: 95.991210900, y: 4.226041790, z: -31.926355400}
+    distance: 91.430961584
+    seconds: 21.563138674
+  - position: {x: 96.615478500, y: 4.371009830, z: -32.069938700}
+    distance: 92.087727854
+    seconds: 21.685080332
+  - position: {x: 97.239502000, y: 4.517533780, z: -32.213447600}
+    distance: 92.744591158
+    seconds: 21.807159275
+  - position: {x: 97.863159200, y: 4.665441040, z: -32.356903100}
+    distance: 93.401404938
+    seconds: 21.929337165
+  - position: {x: 98.486572300, y: 4.814558510, z: -32.500297500}
+    distance: 94.058247284
+    seconds: 22.051613592
+  - position: {x: 99.109863300, y: 4.964713570, z: -32.643638600}
+    distance: 94.715198487
+    seconds: 22.173988635
+  - position: {x: 99.732910200, y: 5.115733620, z: -32.786949200}
+    distance: 95.372109762
+    seconds: 22.296423779
+  - position: {x: 100.355835000, y: 5.267445090, z: -32.930229200}
+    distance: 96.029057884
+    seconds: 22.418918526
+  - position: {x: 100.978760000, y: 5.419674870, z: -33.073478700}
+    distance: 96.686119434
+    seconds: 22.541472365
+  - position: {x: 101.601562000, y: 5.572250840, z: -33.216720600}
+    distance: 97.343143026
+    seconds: 22.664046652
+  - position: {x: 102.224243000, y: 5.724999900, z: -33.359947200}
+    distance: 98.000088809
+    seconds: 22.786620992
+  - position: {x: 102.846924000, y: 5.877748970, z: -33.503181500}
+    distance: 98.657036273
+    seconds: 22.909195613
+  - position: {x: 103.469727000, y: 6.030324940, z: -33.646423300}
+    distance: 99.314060791
+    seconds: 23.031769900
+  - position: {x: 104.092651000, y: 6.182555200, z: -33.789672900}
+    distance: 99.971121526
+    seconds: 23.154323795
+  - position: {x: 104.715576000, y: 6.334266660, z: -33.932952900}
+    distance: 100.628069835
+    seconds: 23.276818542
+  - position: {x: 105.338623000, y: 6.485286240, z: -34.076263400}
+    distance: 101.284981075
+    seconds: 23.399253630
+  - position: {x: 105.961914000, y: 6.635441300, z: -34.219604500}
+    distance: 101.941932279
+    seconds: 23.521628674
+  - position: {x: 106.585327000, y: 6.784559250, z: -34.362999000}
+    distance: 102.598774660
+    seconds: 23.643905155
+  - position: {x: 107.208984000, y: 6.932466510, z: -34.506454500}
+    distance: 103.255588250
+    seconds: 23.766083046
+  - position: {x: 107.833008000, y: 7.078990460, z: -34.649963400}
+    distance: 103.912452030
+    seconds: 23.888161989
+  - position: {x: 108.457275000, y: 7.223958020, z: -34.793548600}
+    distance: 104.569218038
+    seconds: 24.010103733
+  - position: {x: 109.081909000, y: 7.367196560, z: -34.937202500}
+    distance: 105.225968643
+    seconds: 24.131908188
+  - position: {x: 109.706909000, y: 7.508533000, z: -35.080947900}
+    distance: 105.882675373
+    seconds: 24.253556943
+  - position: {x: 110.332275000, y: 7.647794720, z: -35.224792500}
+    distance: 106.539309007
+    seconds: 24.375031227
+  - position: {x: 110.958130000, y: 7.784808160, z: -35.368736300}
+    distance: 107.195957300
+    seconds: 24.496331637
+  - position: {x: 111.584351000, y: 7.919400690, z: -35.512786900}
+    distance: 107.852477266
+    seconds: 24.617420170
+  - position: {x: 112.211182000, y: 8.051400180, z: -35.656951900}
+    distance: 108.509077994
+    seconds: 24.738317840
+  - position: {x: 112.838501000, y: 8.180632590, z: -35.801246600}
+    distance: 109.165622816
+    seconds: 24.858987126
+  - position: {x: 113.466553000, y: 8.306924820, z: -35.945671100}
+    distance: 109.822324787
+    seconds: 24.979449082
+  - position: {x: 114.095093000, y: 8.430105210, z: -36.090232800}
+    distance: 110.478932756
+    seconds: 25.099646898
+  - position: {x: 114.724243000, y: 8.550000190, z: -36.234947200}
+    distance: 111.135550442
+    seconds: 25.219582889
+  - position: {x: 115.339355000, y: 8.664907460, z: -36.378723100}
+    distance: 111.777608043
+    seconds: 25.336671718
+  - position: {x: 115.954102000, y: 8.778451920, z: -36.526527400}
+    distance: 112.419988250
+    seconds: 25.453704380
+  - position: {x: 116.568604000, y: 8.890501020, z: -36.677696200}
+    distance: 113.062654349
+    seconds: 25.570664021
+  - position: {x: 117.182861000, y: 9.000922200, z: -36.831573500}
+    distance: 113.705447257
+    seconds: 25.687512817
+  - position: {x: 117.797119000, y: 9.109580990, z: -36.987503100}
+    distance: 114.348435331
+    seconds: 25.804250574
+  - position: {x: 118.411499000, y: 9.216346740, z: -37.144821200}
+    distance: 114.991561053
+    seconds: 25.920856634
+  - position: {x: 119.026123000, y: 9.321084020, z: -37.302887000}
+    distance: 115.634769694
+    seconds: 26.037310134
+  - position: {x: 119.640991000, y: 9.423660280, z: -37.461021400}
+    distance: 116.277880132
+    seconds: 26.153569112
+  - position: {x: 120.256348000, y: 9.523943900, z: -37.618583700}
+    distance: 116.920956270
+    seconds: 26.269632458
+  - position: {x: 120.872314000, y: 9.621800420, z: -37.774917600}
+    distance: 117.563941729
+    seconds: 26.385478962
+  - position: {x: 121.489014000, y: 9.717096330, z: -37.929351800}
+    distance: 118.206787062
+    seconds: 26.501087641
+  - position: {x: 122.106689000, y: 9.809700010, z: -38.081230200}
+    distance: 118.849566103
+    seconds: 26.616459049
+  - position: {x: 122.725220000, y: 9.899477960, z: -38.229911800}
+    distance: 119.492019912
+    seconds: 26.731536643
+  - position: {x: 123.344849000, y: 9.986296650, z: -38.374725300}
+    distance: 120.134241472
+    seconds: 26.846323303
+  - position: {x: 123.965698000, y: 10.070023500, z: -38.515007000}
+    distance: 120.776224822
+    seconds: 26.960804750
+  - position: {x: 124.588013000, y: 10.150525100, z: -38.650116000}
+    distance: 121.418105581
+    seconds: 27.074989555
+  - position: {x: 125.211792000, y: 10.227668800, z: -38.779388400}
+    distance: 122.059793001
+    seconds: 27.188848727
+  - position: {x: 125.837158000, y: 10.301321000, z: -38.902168300}
+    distance: 122.701339714
+    seconds: 27.302376109
+  - position: {x: 126.464233000, y: 10.371349300, z: -39.017791700}
+    distance: 123.342819089
+    seconds: 27.415568617
+  - position: {x: 127.093262000, y: 10.437619200, z: -39.125602700}
+    distance: 123.984451690
+    seconds: 27.528446580
+  - position: {x: 127.724243000, y: 10.500000000, z: -39.224952700}
+    distance: 124.626245121
+    seconds: 27.640994760
+  - position: {x: 128.356445000, y: 10.555428500, z: -39.330421400}
+    distance: 125.269576555
+    seconds: 27.753146444
+  - position: {x: 128.994629000, y: 10.602224300, z: -39.451858500}
+    distance: 125.920894937
+    seconds: 27.865781782
+  - position: {x: 129.636963000, y: 10.641387900, z: -39.580001800}
+    distance: 126.577056091
+    seconds: 27.978437711
+  - position: {x: 130.281738000, y: 10.673921600, z: -39.705581700}
+    distance: 127.234751730
+    seconds: 28.090632592
+  - position: {x: 130.927368000, y: 10.700822800, z: -39.819343600}
+    distance: 127.890879417
+    seconds: 28.201928135
+  - position: {x: 131.572144000, y: 10.723094000, z: -39.912025500}
+    distance: 128.542663147
+    seconds: 28.311952160
+  - position: {x: 132.214478000, y: 10.741734500, z: -39.974350000}
+    distance: 129.188282833
+    seconds: 28.420502882
+  - position: {x: 132.852417000, y: 10.757744800, z: -39.997070300}
+    distance: 129.826827044
+    seconds: 28.527542089
+  - position: {x: 133.484497000, y: 10.772126200, z: -39.970924400}
+    distance: 130.459611020
+    seconds: 28.633411172
+  - position: {x: 134.109009000, y: 10.785877200, z: -39.886634800}
+    distance: 131.089935591
+    seconds: 28.738787839
+  - position: {x: 134.724243000, y: 10.800000200, z: -39.734947200}
+    distance: 131.723750597
+    seconds: 28.844789912
+  - position: {x: 135.338379000, y: 10.811387100, z: -39.519294700}
+    distance: 132.374748821
+    seconds: 28.953210205
+  - position: {x: 135.950562000, y: 10.817073800, z: -39.249916100}
+    distance: 133.043602463
+    seconds: 29.063589974
+  - position: {x: 136.545288000, y: 10.818284000, z: -38.927703900}
+    distance: 133.720005584
+    seconds: 29.174144103
+  - position: {x: 137.107422000, y: 10.816241300, z: -38.553535500}
+    distance: 134.395283895
+    seconds: 29.283005535
+  - position: {x: 137.621704000, y: 10.812168100, z: -38.128295900}
+    distance: 135.062615360
+    seconds: 29.389864650
+  - position: {x: 138.072754000, y: 10.807288200, z: -37.652862500}
+    distance: 135.717983069
+    seconds: 29.494520489
+  - position: {x: 138.445435000, y: 10.802824000, z: -37.128120400}
+    distance: 136.361617537
+    seconds: 29.597408793
+  - position: {x: 138.724243000, y: 10.800000200, z: -36.554954500}
+    distance: 136.999003624
+    seconds: 29.699837157
+  - position: {x: 138.897339000, y: 10.798419000, z: -35.913047800}
+    distance: 137.663841150
+    seconds: 29.807179637
+  - position: {x: 138.952881000, y: 10.796833000, z: -35.240615800}
+    distance: 138.338564963
+    seconds: 29.916125631
+  - position: {x: 138.903931000, y: 10.794987700, z: -34.553390500}
+    distance: 139.027533846
+    seconds: 30.027284518
+  - position: {x: 138.763550000, y: 10.792634000, z: -33.867088300}
+    distance: 139.728050137
+    seconds: 30.140127472
+  - position: {x: 138.544800000, y: 10.789519300, z: -33.197433500}
+    distance: 140.432534924
+    seconds: 30.253340852
+  - position: {x: 138.260742000, y: 10.785391800, z: -32.560142500}
+    distance: 141.130278288
+    seconds: 30.365113530
+  - position: {x: 137.924194000, y: 10.779999700, z: -31.970949200}
+    distance: 141.808837332
+    seconds: 30.473364177
+  - position: {x: 137.554688000, y: 10.773703600, z: -31.461748100}
+    distance: 142.438011461
+    seconds: 30.573334150
+  - position: {x: 137.132568000, y: 10.766552900, z: -30.996542000}
+    distance: 143.066225710
+    seconds: 30.672891860
+  - position: {x: 136.664917000, y: 10.758726100, z: -30.571298600}
+    distance: 143.698357552
+    seconds: 30.772884635
+  - position: {x: 136.158936000, y: 10.750402500, z: -30.181989700}
+    distance: 144.336830320
+    seconds: 30.873758920
+  - position: {x: 135.622070000, y: 10.741758300, z: -29.824583100}
+    distance: 144.981841406
+    seconds: 30.975598256
+  - position: {x: 135.061279000, y: 10.732975000, z: -29.495044700}
+    distance: 145.632348323
+    seconds: 31.078286577
+  - position: {x: 134.483887000, y: 10.724227900, z: -29.189342500}
+    distance: 146.285733255
+    seconds: 31.181450879
+  - position: {x: 133.897217000, y: 10.715698200, z: -28.903448100}
+    distance: 146.938412389
+    seconds: 31.284563594
+  - position: {x: 133.308228000, y: 10.707562400, z: -28.633329400}
+    distance: 147.586438890
+    seconds: 31.387037921
+  - position: {x: 132.724243000, y: 10.699999800, z: -28.374950400}
+    distance: 148.225074451
+    seconds: 31.488160429
+  - position: {x: 132.116211000, y: 10.692482900, z: -28.116369200}
+    distance: 148.885849492
+    seconds: 31.592879716
+  - position: {x: 131.503662000, y: 10.685030000, z: -27.871240600}
+    distance: 149.545667538
+    seconds: 31.697463033
+  - position: {x: 130.886719000, y: 10.677640900, z: -27.638952300}
+    distance: 150.204933128
+    seconds: 31.801976017
+  - position: {x: 130.265625000, y: 10.670315700, z: -27.418899500}
+    distance: 150.863897960
+    seconds: 31.906459253
+  - position: {x: 129.640625000, y: 10.663057300, z: -27.210470200}
+    distance: 151.522776141
+    seconds: 32.010948429
+  - position: {x: 129.011963000, y: 10.655864700, z: -27.013055800}
+    distance: 152.181745100
+    seconds: 32.115471986
+  - position: {x: 128.379761000, y: 10.648739800, z: -26.826046000}
+    distance: 152.841065051
+    seconds: 32.220072648
+  - position: {x: 127.744263000, y: 10.641682600, z: -26.648832300}
+    distance: 153.500846991
+    seconds: 32.324768404
+  - position: {x: 127.105713000, y: 10.634694100, z: -26.480804400}
+    distance: 154.161171394
+    seconds: 32.429572590
+  - position: {x: 126.464355000, y: 10.627776100, z: -26.321353900}
+    distance: 154.822089244
+    seconds: 32.534494064
+  - position: {x: 125.820312000, y: 10.620927800, z: -26.169872300}
+    distance: 155.483742446
+    seconds: 32.639555705
+  - position: {x: 125.173950000, y: 10.614151000, z: -26.025747300}
+    distance: 156.146012614
+    seconds: 32.744738935
+  - position: {x: 124.525269000, y: 10.607445700, z: -25.888372400}
+    distance: 156.809114314
+    seconds: 32.850078556
+  - position: {x: 123.874756000, y: 10.600813900, z: -25.757135400}
+    distance: 157.472766553
+    seconds: 32.955529495
+  - position: {x: 123.222412000, y: 10.594256400, z: -25.631429700}
+    distance: 158.137144170
+    seconds: 33.061120569
+  - position: {x: 122.568604000, y: 10.587772400, z: -25.510643000}
+    distance: 158.802047449
+    seconds: 33.166819324
+  - position: {x: 121.913330000, y: 10.581363700, z: -25.394168900}
+    distance: 159.467623367
+    seconds: 33.272649890
+  - position: {x: 121.257080000, y: 10.575031300, z: -25.281396900}
+    distance: 160.133522522
+    seconds: 33.378556297
+  - position: {x: 120.599976000, y: 10.568776100, z: -25.171716700}
+    distance: 160.799746614
+    seconds: 33.484539160
+  - position: {x: 119.942139000, y: 10.562598200, z: -25.064519900}
+    distance: 161.466289065
+    seconds: 33.590597305
+  - position: {x: 119.283813000, y: 10.556499500, z: -24.959196100}
+    distance: 162.133014960
+    seconds: 33.696709505
+  - position: {x: 118.625366000, y: 10.550478900, z: -24.855136900}
+    distance: 162.799661056
+    seconds: 33.802833170
+  - position: {x: 117.966797000, y: 10.544539500, z: -24.751733800}
+    distance: 163.466324843
+    seconds: 33.908984875
+  - position: {x: 117.308472000, y: 10.538680100, z: -24.648374600}
+    distance: 164.132740076
+    seconds: 34.015121225
+  - position: {x: 116.650635000, y: 10.532902700, z: -24.544452700}
+    distance: 164.798760089
+    seconds: 34.121219087
+  - position: {x: 115.993408000, y: 10.527208300, z: -24.439357800}
+    distance: 165.464361091
+    seconds: 34.227274961
+  - position: {x: 115.336914000, y: 10.521596900, z: -24.332479500}
+    distance: 166.129521847
+    seconds: 34.333285614
+  - position: {x: 114.681641000, y: 10.516069400, z: -24.223207500}
+    distance: 166.793866357
+    seconds: 34.439190444
+  - position: {x: 114.027588000, y: 10.510626800, z: -24.110937100}
+    distance: 167.457507518
+    seconds: 34.545007945
+  - position: {x: 113.375000000, y: 10.505270000, z: -23.995054200}
+    distance: 168.120326226
+    seconds: 34.650719325
+  - position: {x: 112.724243000, y: 10.500000000, z: -23.874950400}
+    distance: 168.782094591
+    seconds: 34.756287990
+  - position: {x: 112.084961000, y: 10.494940800, z: -23.756294300}
+    distance: 169.432314816
+    seconds: 34.860052272
+  - position: {x: 111.445068000, y: 10.490035100, z: -23.640934000}
+    distance: 170.082541789
+    seconds: 34.963866604
+  - position: {x: 110.804688000, y: 10.485275300, z: -23.528665500}
+    distance: 170.732705935
+    seconds: 35.067717835
+  - position: {x: 110.163818000, y: 10.480653800, z: -23.419286700}
+    distance: 171.382859330
+    seconds: 35.171611717
+  - position: {x: 109.522461000, y: 10.476161000, z: -23.312595400}
+    distance: 172.033045472
+    seconds: 35.275552915
+  - position: {x: 108.880737000, y: 10.471791300, z: -23.208391200}
+    distance: 172.683189535
+    seconds: 35.379527304
+  - position: {x: 108.238525000, y: 10.467534100, z: -23.106468200}
+    distance: 173.333453077
+    seconds: 35.483558005
+  - position: {x: 107.596069000, y: 10.463382700, z: -23.006626100}
+    distance: 173.983634122
+    seconds: 35.587610218
+  - position: {x: 106.953247000, y: 10.459328700, z: -22.908662800}
+    distance: 174.633890507
+    seconds: 35.691706861
+  - position: {x: 106.310181000, y: 10.455364200, z: -22.812374100}
+    distance: 175.284137469
+    seconds: 35.795831772
+  - position: {x: 105.666748000, y: 10.451479900, z: -22.717559800}
+    distance: 175.934530323
+    seconds: 35.900006919
+  - position: {x: 105.023193000, y: 10.447669000, z: -22.624015800}
+    distance: 176.584859502
+    seconds: 36.004196321
+  - position: {x: 104.379517000, y: 10.443923000, z: -22.531539900}
+    distance: 177.235155294
+    seconds: 36.108402241
+  - position: {x: 103.735596000, y: 10.440234200, z: -22.439930000}
+    distance: 177.885570727
+    seconds: 36.212646685
+  - position: {x: 103.091553000, y: 10.436593100, z: -22.348983800}
+    distance: 178.536013542
+    seconds: 36.316911672
+  - position: {x: 102.447388000, y: 10.432992900, z: -22.258497200}
+    distance: 179.186512837
+    seconds: 36.421199691
+  - position: {x: 101.803223000, y: 10.429425200, z: -22.168270100}
+    distance: 179.836975907
+    seconds: 36.525492820
+  - position: {x: 101.159058000, y: 10.425882300, z: -22.078100200}
+    distance: 180.487430910
+    seconds: 36.629793050
+  - position: {x: 100.515015000, y: 10.422354700, z: -21.987783400}
+    distance: 181.137785393
+    seconds: 36.734082147
+  - position: {x: 99.870849600, y: 10.418835600, z: -21.897117600}
+    distance: 181.788309592
+    seconds: 36.838401633
+  - position: {x: 99.226928700, y: 10.415316600, z: -21.805900600}
+    distance: 182.438668762
+    seconds: 36.942694409
+  - position: {x: 98.583007800, y: 10.411788900, z: -21.713932000}
+    distance: 183.089133822
+    seconds: 37.047001443
+  - position: {x: 97.939331100, y: 10.408245100, z: -21.621006000}
+    distance: 183.739493333
+    seconds: 37.151285865
+  - position: {x: 97.295776400, y: 10.404677400, z: -21.526920300}
+    distance: 184.389898975
+    seconds: 37.255569672
+  - position: {x: 96.652465800, y: 10.401077300, z: -21.431476600}
+    distance: 185.040261173
+    seconds: 37.359835445
+  - position: {x: 96.009399400, y: 10.397436100, z: -21.334466900}
+    distance: 185.690613797
+    seconds: 37.464085807
+  - position: {x: 95.366699200, y: 10.393746400, z: -21.235693000}
+    distance: 186.340870242
+    seconds: 37.568304161
+  - position: {x: 94.724243200, y: 10.390000300, z: -21.134950600}
+    distance: 186.991187685
+    seconds: 37.672513478
+  - position: {x: 94.066406200, y: 10.386183700, z: -21.030983000}
+    distance: 187.657200708
+    seconds: 37.779244566
+  - position: {x: 93.408447300, y: 10.382468200, z: -20.927547500}
+    distance: 188.323250722
+    seconds: 37.886015767
+  - position: {x: 92.750366200, y: 10.378844300, z: -20.824571600}
+    distance: 188.989349741
+    seconds: 37.992825902
+  - position: {x: 92.092285200, y: 10.375304200, z: -20.721984900}
+    distance: 189.655388153
+    seconds: 38.099654770
+  - position: {x: 91.434082000, y: 10.371838600, z: -20.619716600}
+    distance: 190.321497954
+    seconds: 38.206520596
+  - position: {x: 90.775878900, y: 10.368438700, z: -20.517694500}
+    distance: 190.987569564
+    seconds: 38.313402793
+  - position: {x: 90.117553700, y: 10.365096100, z: -20.415847800}
+    distance: 191.653734703
+    seconds: 38.420319821
+  - position: {x: 89.459228500, y: 10.361803100, z: -20.314104100}
+    distance: 192.319883855
+    seconds: 38.527251348
+  - position: {x: 88.801025400, y: 10.358549100, z: -20.212390900}
+    distance: 192.985907492
+    seconds: 38.634176025
+  - position: {x: 88.142700200, y: 10.355327600, z: -20.110639600}
+    distance: 193.652057455
+    seconds: 38.741132414
+  - position: {x: 87.484375000, y: 10.352129900, z: -20.008775700}
+    distance: 194.318224513
+    seconds: 38.848099837
+  - position: {x: 86.826049800, y: 10.348946600, z: -19.906730700}
+    distance: 194.984419217
+    seconds: 38.955076712
+  - position: {x: 86.167846700, y: 10.345768000, z: -19.804430000}
+    distance: 195.650532464
+    seconds: 39.062042031
+  - position: {x: 85.509765600, y: 10.342588400, z: -19.701805100}
+    distance: 196.316575041
+    seconds: 39.168995541
+  - position: {x: 84.851562500, y: 10.339396500, z: -19.598783500}
+    distance: 196.982799447
+    seconds: 39.275974262
+  - position: {x: 84.193603500, y: 10.336185500, z: -19.495294600}
+    distance: 197.648855232
+    seconds: 39.382919007
+  - position: {x: 83.535644500, y: 10.332945800, z: -19.391264000}
+    distance: 198.314995538
+    seconds: 39.489867554
+  - position: {x: 82.877807600, y: 10.329669000, z: -19.286623000}
+    distance: 198.981111041
+    seconds: 39.596799221
+  - position: {x: 82.220092800, y: 10.326347400, z: -19.181299200}
+    distance: 199.647213806
+    seconds: 39.703713365
+  - position: {x: 81.562622100, y: 10.322971300, z: -19.075220100}
+    distance: 200.313195709
+    seconds: 39.810589192
+  - position: {x: 80.905151400, y: 10.319532400, z: -18.968317000}
+    distance: 200.979309678
+    seconds: 39.917468968
+  - position: {x: 80.247924800, y: 10.316021900, z: -18.860515600}
+    distance: 201.645327898
+    seconds: 40.024598977
+  - position: {x: 79.590820300, y: 10.312432300, z: -18.751745200}
+    distance: 202.311383608
+    seconds: 40.132432420
+  - position: {x: 78.933960000, y: 10.308754000, z: -18.641935300}
+    distance: 202.977369492
+    seconds: 40.241356111
+  - position: {x: 78.277221700, y: 10.304978400, z: -18.531015400}
+    distance: 203.643419546
+    seconds: 40.351777242
+  - position: {x: 77.620727500, y: 10.301096900, z: -18.418911000}
+    distance: 204.309427877
+    seconds: 40.464048091
+  - position: {x: 76.964477500, y: 10.297102000, z: -18.305551500}
+    distance: 204.975408656
+    seconds: 40.578528906
+  - position: {x: 76.308471700, y: 10.292984000, z: -18.190868400}
+    distance: 205.641376209
+    seconds: 40.695568465
+  - position: {x: 75.652710000, y: 10.288734400, z: -18.074787100}
+    distance: 206.307346429
+    seconds: 40.815504960
+  - position: {x: 74.997192400, y: 10.284345600, z: -17.957235300}
+    distance: 206.973335176
+    seconds: 40.938663580
+  - position: {x: 74.342041000, y: 10.279808000, z: -17.838144300}
+    distance: 207.639238032
+    seconds: 41.065327570
+  - position: {x: 73.687133800, y: 10.275113100, z: -17.717443500}
+    distance: 208.305191608
+    seconds: 41.195801878
+  - position: {x: 73.032470700, y: 10.270252200, z: -17.595056500}
+    distance: 208.971214116
+    seconds: 41.330335858
+  - position: {x: 72.378173800, y: 10.265217800, z: -17.470916700}
+    distance: 209.637202455
+    seconds: 41.469107223
+  - position: {x: 71.724243200, y: 10.260000200, z: -17.344951600}
+    distance: 210.303175172
+    seconds: 41.612255000
+  - position: {x: 71.080078100, y: 10.256231300, z: -17.220527600}
+    distance: 210.959257646
+    seconds: 41.758318573
+  - position: {x: 70.435546900, y: 10.255131700, z: -17.096981000}
+    distance: 211.615523933
+    seconds: 41.910192304
+  - position: {x: 69.790405300, y: 10.256321000, z: -16.973991400}
+    distance: 212.272285335
+    seconds: 42.068097886
+  - position: {x: 69.145141600, y: 10.259418500, z: -16.851242100}
+    distance: 212.929127956
+    seconds: 42.230808566
+  - position: {x: 68.499633800, y: 10.264040900, z: -16.728414500}
+    distance: 213.586233964
+    seconds: 42.397666163
+  - position: {x: 67.854003900, y: 10.269809700, z: -16.605190300}
+    distance: 214.243543214
+    seconds: 42.567871831
+  - position: {x: 67.208496100, y: 10.276341400, z: -16.481248900}
+    distance: 214.900874526
+    seconds: 42.740435821
+  - position: {x: 66.563110400, y: 10.283256500, z: -16.356275600}
+    distance: 215.558285239
+    seconds: 42.914266880
+  - position: {x: 66.069580100, y: 10.238390900, z: -16.082754100}
+    distance: 216.124323303
+    seconds: 43.062195024
+  - position: {x: 65.765625000, y: 10.106232600, z: -15.571516000}
+    distance: 216.733600673
+    seconds: 43.213597040
+  - position: {x: 65.574462900, y: 9.910182000, z: -14.927907900}
+    distance: 217.433036283
+    seconds: 43.373285564
+  - position: {x: 65.419555700, y: 9.673638340, z: -14.257270800}
+    distance: 218.160843444
+    seconds: 43.524562359
+  - position: {x: 65.224243200, y: 9.420000080, z: -13.664951300}
+    distance: 218.834135157
+    seconds: 43.652633954
+  - position: {x: 64.994384800, y: 9.158786770, z: -13.160623600}
+    distance: 219.446845289
+    seconds: 43.760364838
+  - position: {x: 64.776123000, y: 8.875545500, z: -12.663033500}
+    distance: 220.059592984
+    seconds: 43.860690364
+  - position: {x: 64.566894500, y: 8.572940830, z: -12.172139200}
+    distance: 220.673044992
+    seconds: 43.954669285
+  - position: {x: 64.364624000, y: 8.253640170, z: -11.687895800}
+    distance: 221.287339658
+    seconds: 44.043142935
+  - position: {x: 64.166870100, y: 7.920308590, z: -11.210262300}
+    distance: 221.902441526
+    seconds: 44.126811634
+  - position: {x: 63.971191400, y: 7.575613020, z: -10.739193900}
+    distance: 222.518079915
+    seconds: 44.206245454
+  - position: {x: 63.775512700, y: 7.222218990, z: -10.274647700}
+    distance: 223.133693971
+    seconds: 44.281897406
+  - position: {x: 63.577270500, y: 6.862792490, z: -9.816581730}
+    distance: 223.748764546
+    seconds: 44.354161150
+  - position: {x: 63.374267600, y: 6.500000000, z: -9.364951130}
+    distance: 224.362603912
+    seconds: 44.423356502
+  - position: {x: 63.173095700, y: 6.142096040, z: -8.952240940}
+    distance: 224.944750868
+    seconds: 44.486540108
+  - position: {x: 62.963623000, y: 5.762645720, z: -8.560886380}
+    distance: 225.528719831
+    seconds: 44.547690247
+  - position: {x: 62.749267600, y: 5.367887020, z: -8.184354780}
+    distance: 226.114858649
+    seconds: 44.606960539
+  - position: {x: 62.533935500, y: 4.964059350, z: -7.816113470}
+    distance: 226.702265121
+    seconds: 44.664405098
+  - position: {x: 62.321044900, y: 4.557401180, z: -7.449631690}
+    distance: 227.289633974
+    seconds: 44.720061951
+  - position: {x: 62.114502000, y: 4.154150960, z: -7.078374860}
+    distance: 227.875383360
+    seconds: 44.773959415
+  - position: {x: 61.917846700, y: 3.760546920, z: -6.695810320}
+    distance: 228.458438310
+    seconds: 44.826181957
+  - position: {x: 61.734863300, y: 3.382828000, z: -6.295407300}
+    distance: 229.038504759
+    seconds: 44.876884808
+  - position: {x: 61.569091800, y: 3.027232890, z: -5.870631220}
+    distance: 229.616745877
+    seconds: 44.926343713
+  - position: {x: 61.424194300, y: 2.700000050, z: -5.414950850}
+    distance: 230.196160424
+    seconds: 44.974977762
+  - position: {x: 61.291381800, y: 2.404868360, z: -4.938327310}
+    distance: 230.772278357
+    seconds: 45.022568721
+  - position: {x: 61.162231400, y: 2.131082770, z: -4.440479760}
+    distance: 231.354936540
+    seconds: 45.070050968
+  - position: {x: 61.048095700, y: 1.880004640, z: -3.925182340}
+    distance: 231.939400925
+    seconds: 45.117128697
+  - position: {x: 60.960571300, y: 1.652995820, z: -3.396207330}
+    distance: 232.521644934
+    seconds: 45.163569313
+  - position: {x: 60.911499000, y: 1.451417680, z: -2.857328410}
+    distance: 233.099080928
+    seconds: 45.209257099
+  - position: {x: 60.912109400, y: 1.276631950, z: -2.312318800}
+    distance: 233.671432131
+    seconds: 45.254257596
+  - position: {x: 60.974243200, y: 1.130000000, z: -1.764950990}
+    distance: 234.241496212
+    seconds: 45.298874243
+  - position: {x: 61.095214800, y: 1.033299330, z: -1.198760750}
+    distance: 234.828485595
+    seconds: 45.344719621
+  - position: {x: 61.269775400, y: 1.000000000, z: -0.626384258}
+    distance: 235.427814467
+    seconds: 45.391863796
+  - position: {x: 61.508911100, y: 1.000000000, z: -0.077102661}
+    distance: 236.026893891
+    seconds: 45.440885676
+  - position: {x: 61.823364300, y: 1.001343010, z: 0.419802308}
+    distance: 236.614939099
+    seconds: 45.492422201
+  - position: {x: 62.224243200, y: 1.000000000, z: 0.835049033}
+    distance: 237.192118048
+    seconds: 45.546629472
+  - position: {x: 62.741333000, y: 1.000000000, z: 1.196802500}
+    distance: 237.823186532
+    seconds: 45.609951617
+  - position: {x: 63.319702100, y: 1.000000000, z: 1.492014880}
+    distance: 238.472540954
+    seconds: 45.679468635
+  - position: {x: 63.938232400, y: 1.000000000, z: 1.707066060}
+    distance: 239.127389595
+    seconds: 45.753945552
+  - position: {x: 64.575927700, y: 1.000000000, z: 1.828335640}
+    distance: 239.776513317
+    seconds: 45.831970507
+  - position: {x: 65.211669900, y: 1.000000000, z: 1.842203380}
+    distance: 240.412406750
+    seconds: 45.912310878
+  - position: {x: 65.824218800, y: 1.000000000, z: 1.735049010}
+    distance: 241.034257387
+    seconds: 45.994462394
+  - position: {x: 66.394775400, y: 1.000000000, z: 1.524277810}
+    distance: 241.642500210
+    seconds: 46.078095359
+  - position: {x: 66.925903300, y: 1.000000000, z: 1.240938900}
+    distance: 242.244478436
+    seconds: 46.163911590
+  - position: {x: 67.421386700, y: 1.000000000, z: 0.893981099}
+    distance: 242.849361495
+    seconds: 46.253044852
+  - position: {x: 67.885253900, y: 1.000000000, z: 0.492353082}
+    distance: 243.462939398
+    seconds: 46.346282460
+  - position: {x: 68.321289100, y: 1.000000000, z: 0.045003533}
+    distance: 244.087637977
+    seconds: 46.444108259
+  - position: {x: 68.733520500, y: 1.000000000, z: -0.439118862}
+    distance: 244.723491121
+    seconds: 46.547280585
+  - position: {x: 69.125732400, y: 1.000000000, z: -0.951065063}
+    distance: 245.368409013
+    seconds: 46.657065602
+  - position: {x: 69.501953100, y: 1.000000000, z: -1.481886630}
+    distance: 246.019034521
+    seconds: 46.774939292
+  - position: {x: 69.865966800, y: 1.000000000, z: -2.022634740}
+    distance: 246.670889177
+    seconds: 46.902044207
+  - position: {x: 70.221801800, y: 1.000000000, z: -2.564360620}
+    distance: 247.319029189
+    seconds: 47.038682845
+  - position: {x: 70.573242200, y: 1.000000000, z: -3.098115440}
+    distance: 247.958094572
+    seconds: 47.183724854
+  - position: {x: 70.924194300, y: 1.000000000, z: -3.614951130}
+    distance: 248.582823718
+    seconds: 47.334417736
+  - position: {x: 71.241210900, y: 1.000000000, z: -4.132653710}
+    distance: 249.189878482
+    seconds: 47.487186212
+  - position: {x: 71.509033200, y: 1.000000000, z: -4.689347270}
+    distance: 249.807645836
+    seconds: 47.646321689
+  - position: {x: 71.737915000, y: 1.000000000, z: -5.276221750}
+    distance: 250.437573240
+    seconds: 47.809961063
+  - position: {x: 71.938354500, y: 1.000000000, z: -5.884466170}
+    distance: 251.077992843
+    seconds: 47.976391230
+  - position: {x: 72.120483400, y: 1.000000000, z: -6.505270000}
+    distance: 251.724961413
+    seconds: 48.143470602
+  - position: {x: 72.294677700, y: 1.000000000, z: -7.129821780}
+    distance: 252.373350633
+    seconds: 48.308916791
+  - position: {x: 72.471313500, y: 1.000000000, z: -7.749311450}
+    distance: 253.017530466
+    seconds: 48.470529767
+  - position: {x: 72.660644500, y: 1.000000000, z: -8.354927060}
+    distance: 253.652051147
+    seconds: 48.626438939
+  - position: {x: 72.872924800, y: 1.000000000, z: -8.937859540}
+    distance: 254.272432644
+    seconds: 48.775313759
+  - position: {x: 73.118774400, y: 1.000000000, z: -9.489297870}
+    distance: 254.876192743
+    seconds: 48.916562045
+  - position: {x: 73.408203100, y: 1.000000000, z: -10.000431100}
+    distance: 255.463582011
+    seconds: 49.050399400
+  - position: {x: 73.751586900, y: 1.000000000, z: -10.462447200}
+    distance: 256.039230611
+    seconds: 49.178086321
+  - position: {x: 74.159301800, y: 1.000000000, z: -10.866537100}
+    distance: 256.613269013
+    seconds: 49.302006357
+  - position: {x: 74.641723600, y: 1.000000000, z: -11.203889800}
+    distance: 257.201943487
+    seconds: 49.425619890
+  - position: {x: 75.203491200, y: 1.000000000, z: -11.527381900}
+    distance: 257.850194963
+    seconds: 49.557821833
+  - position: {x: 75.764770500, y: 1.000000000, z: -11.851823800}
+    distance: 258.498498132
+    seconds: 49.686124182
+  - position: {x: 76.324951200, y: 1.000000000, z: -12.177825000}
+    distance: 259.146633302
+    seconds: 49.810728583
+  - position: {x: 76.883789100, y: 1.000000000, z: -12.505992900}
+    distance: 259.794702719
+    seconds: 49.931929288
+  - position: {x: 77.440795900, y: 1.000000000, z: -12.836936000}
+    distance: 260.442606964
+    seconds: 50.050002629
+  - position: {x: 77.995727500, y: 1.000000000, z: -13.171263700}
+    distance: 261.090468131
+    seconds: 50.165280454
+  - position: {x: 78.548095700, y: 1.000000000, z: -13.509583500}
+    distance: 261.738211070
+    seconds: 50.278069903
+  - position: {x: 79.097534200, y: 1.000000000, z: -13.852502800}
+    distance: 262.385880980
+    seconds: 50.388709022
+  - position: {x: 79.643554700, y: 1.000000000, z: -14.200632100}
+    distance: 263.033439777
+    seconds: 50.497530575
+  - position: {x: 80.185913100, y: 1.000000000, z: -14.554578800}
+    distance: 263.681074628
+    seconds: 50.604915217
+  - position: {x: 80.724243200, y: 1.000000000, z: -14.914951300}
+    distance: 264.328892222
+    seconds: 50.711242375
+  - position: {x: 81.263549800, y: 1.000000000, z: -15.289119700}
+    distance: 264.985286616
+    seconds: 50.818256753
+  - position: {x: 81.795898400, y: 1.000000000, z: -15.673730900}
+    distance: 265.642036803
+    seconds: 50.925022475
+  - position: {x: 82.322021500, y: 1.000000000, z: -16.067604100}
+    distance: 266.299259454
+    seconds: 51.031856845
+  - position: {x: 82.842651400, y: 1.000000000, z: -16.469564400}
+    distance: 266.957003763
+    seconds: 51.138776021
+  - position: {x: 83.358642600, y: 1.000000000, z: -16.878429400}
+    distance: 267.615348283
+    seconds: 51.245792759
+  - position: {x: 83.870605500, y: 1.000000000, z: -17.293022200}
+    distance: 268.274129886
+    seconds: 51.352880543
+  - position: {x: 84.379516600, y: 1.000000000, z: -17.712163900}
+    distance: 268.933425171
+    seconds: 51.460051843
+  - position: {x: 84.885986300, y: 1.000000000, z: -18.134674100}
+    distance: 269.592990502
+    seconds: 51.567267027
+  - position: {x: 85.390869100, y: 1.000000000, z: -18.559373900}
+    distance: 270.252745427
+    seconds: 51.674513033
+  - position: {x: 85.894897500, y: 1.000000000, z: -18.985084500}
+    distance: 270.912498520
+    seconds: 51.781758739
+  - position: {x: 86.398925800, y: 1.000000000, z: -19.410629300}
+    distance: 271.572144564
+    seconds: 51.888987043
+  - position: {x: 86.903686500, y: 1.000000000, z: -19.834825500}
+    distance: 272.231481944
+    seconds: 51.996165185
+  - position: {x: 87.409912100, y: 1.000000000, z: -20.256498300}
+    distance: 272.890323585
+    seconds: 52.103262734
+  - position: {x: 87.918335000, y: 1.000000000, z: -20.674465200}
+    distance: 273.548495428
+    seconds: 52.210251391
+  - position: {x: 88.429809600, y: 1.000000000, z: -21.087549200}
+    distance: 274.205948588
+    seconds: 52.317123241
+  - position: {x: 88.945190400, y: 1.000000000, z: -21.494571700}
+    distance: 274.862671273
+    seconds: 52.423876350
+  - position: {x: 89.465087900, y: 1.000000000, z: -21.894352000}
+    distance: 275.518504864
+    seconds: 52.530484918
+  - position: {x: 89.990356400, y: 1.000000000, z: -22.285713200}
+    distance: 276.173539661
+    seconds: 52.636963656
+  - position: {x: 90.521728500, y: 1.000000000, z: -22.667474700}
+    distance: 276.827831761
+    seconds: 52.743321658
+  - position: {x: 91.060058600, y: 1.000000000, z: -23.038457900}
+    distance: 277.481611411
+    seconds: 52.849596349
+  - position: {x: 91.606079100, y: 1.000000000, z: -23.397483800}
+    distance: 278.135092844
+    seconds: 52.955822577
+  - position: {x: 92.160522500, y: 1.000000000, z: -23.743375800}
+    distance: 278.788582522
+    seconds: 53.062050133
+  - position: {x: 92.724243200, y: 1.000000000, z: -24.074951200}
+    distance: 279.442588083
+    seconds: 53.168361556
+  - position: {x: 93.295776400, y: 1.050631640, z: -24.390596400}
+    distance: 280.097451163
+    seconds: 53.281964230
+  - position: {x: 93.876220700, y: 1.102252240, z: -24.691984200}
+    distance: 280.753511281
+    seconds: 53.395862191
+  - position: {x: 94.464233400, y: 1.156261090, z: -24.979957600}
+    distance: 281.410477467
+    seconds: 53.510142135
+  - position: {x: 95.058837900, y: 1.214057450, z: -25.255353900}
+    distance: 282.068305753
+    seconds: 53.624927347
+  - position: {x: 95.658935500, y: 1.277040720, z: -25.519014400}
+    distance: 282.726789527
+    seconds: 53.740307926
+  - position: {x: 96.263549800, y: 1.346610070, z: -25.771780000}
+    distance: 283.385795441
+    seconds: 53.856379051
+  - position: {x: 96.871460000, y: 1.424165010, z: -26.014488200}
+    distance: 284.044944021
+    seconds: 53.973187800
+  - position: {x: 97.481567400, y: 1.511104700, z: -26.247980100}
+    distance: 284.703964519
+    seconds: 54.090792615
+  - position: {x: 98.092895500, y: 1.608828540, z: -26.473096800}
+    distance: 285.362712971
+    seconds: 54.209267335
+  - position: {x: 98.704223600, y: 1.718735810, z: -26.690677600}
+    distance: 286.020849019
+    seconds: 54.328648149
+  - position: {x: 99.314575200, y: 1.842225910, z: -26.901563600}
+    distance: 286.678307600
+    seconds: 54.449013675
+  - position: {x: 99.922851600, y: 1.980697990, z: -27.106594100}
+    distance: 287.334975097
+    seconds: 54.570431780
+  - position: {x: 100.527954000, y: 2.135551450, z: -27.306608200}
+    distance: 287.990821229
+    seconds: 54.692982761
+  - position: {x: 101.128784000, y: 2.308185820, z: -27.502447100}
+    distance: 288.645918313
+    seconds: 54.816763442
+  - position: {x: 101.724243000, y: 2.500000000, z: -27.694950100}
+    distance: 289.300457468
+    seconds: 54.941890852
+  - position: {x: 102.319702000, y: 2.711128230, z: -27.882217400}
+    distance: 289.959407839
+    seconds: 55.069199633
+  - position: {x: 102.912109000, y: 2.936950680, z: -28.059282300}
+    distance: 290.617658408
+    seconds: 55.197471753
+  - position: {x: 103.501343000, y: 3.176550150, z: -28.226949700}
+    distance: 291.275470669
+    seconds: 55.326677840
+  - position: {x: 104.087769000, y: 3.429009910, z: -28.386022600}
+    distance: 291.933449066
+    seconds: 55.456849423
+  - position: {x: 104.671387000, y: 3.693413020, z: -28.537309600}
+    distance: 292.591785402
+    seconds: 55.587949398
+  - position: {x: 105.252197000, y: 3.968842740, z: -28.681610100}
+    distance: 293.250590700
+    seconds: 55.719928098
+  - position: {x: 105.830566000, y: 4.254382130, z: -28.819730800}
+    distance: 293.910227548
+    seconds: 55.852779346
+  - position: {x: 106.406372000, y: 4.549114230, z: -28.952476500}
+    distance: 294.570561540
+    seconds: 55.986413120
+  - position: {x: 106.979980000, y: 4.852122310, z: -29.080650300}
+    distance: 295.231824390
+    seconds: 56.120802295
+  - position: {x: 107.551270000, y: 5.162489410, z: -29.205057100}
+    distance: 295.893773824
+    seconds: 56.255838855
+  - position: {x: 108.120483000, y: 5.479298590, z: -29.326499900}
+    distance: 296.556435012
+    seconds: 56.391461231
+  - position: {x: 108.687744000, y: 5.801632880, z: -29.445785500}
+    distance: 297.219694758
+    seconds: 56.527583539
+  - position: {x: 109.253174000, y: 6.128576280, z: -29.563718800}
+    distance: 297.883405037
+    seconds: 56.664114677
+  - position: {x: 109.816895000, y: 6.459210870, z: -29.681100800}
+    distance: 298.547392335
+    seconds: 56.800958959
+  - position: {x: 110.379028000, y: 6.792620180, z: -29.798736600}
+    distance: 299.211465719
+    seconds: 56.938017987
+  - position: {x: 110.939575000, y: 7.127887250, z: -29.917432800}
+    distance: 299.875322432
+    seconds: 57.075173874
+  - position: {x: 111.498779000, y: 7.464095120, z: -30.037992500}
+    distance: 300.538858028
+    seconds: 57.212342927
+  - position: {x: 112.056763000, y: 7.800327300, z: -30.161218600}
+    distance: 301.201868506
+    seconds: 57.349424253
+  - position: {x: 112.613525000, y: 8.135666850, z: -30.287920000}
+    distance: 301.864054117
+    seconds: 57.486301035
+  - position: {x: 113.169312000, y: 8.469196320, z: -30.418893800}
+    distance: 302.525337138
+    seconds: 57.622893530
+  - position: {x: 113.724243000, y: 8.800000190, z: -30.554952600}
+    distance: 303.185558019
+    seconds: 57.759109050
+  - position: {x: 114.265503000, y: 9.134914400, z: -30.696844100}
+    distance: 303.837680027
+    seconds: 57.894242111
+  - position: {x: 114.795410000, y: 9.487546920, z: -30.847112700}
+    distance: 304.491692087
+    seconds: 58.030974163
+  - position: {x: 115.316040000, y: 9.854805950, z: -31.004011200}
+    distance: 305.147856648
+    seconds: 58.169127759
+  - position: {x: 115.829346000, y: 10.233595800, z: -31.165807700}
+    distance: 305.805992582
+    seconds: 58.308449561
+  - position: {x: 116.337158000, y: 10.620826700, z: -31.330766700}
+    distance: 306.465562343
+    seconds: 58.448625613
+  - position: {x: 116.841553000, y: 11.013402900, z: -31.497152300}
+    distance: 307.126027752
+    seconds: 58.589340625
+  - position: {x: 117.344360000, y: 11.408232700, z: -31.663229000}
+    distance: 307.786547941
+    seconds: 58.730228215
+  - position: {x: 117.847778000, y: 11.802222300, z: -31.827257200}
+    distance: 308.446519712
+    seconds: 58.870961654
+  - position: {x: 118.353638000, y: 12.192279800, z: -31.987501100}
+    distance: 309.105091880
+    seconds: 59.011172447
+  - position: {x: 118.863892000, y: 12.575311700, z: -32.142227200}
+    distance: 309.761607491
+    seconds: 59.150525247
+  - position: {x: 119.380493000, y: 12.948225000, z: -32.289703400}
+    distance: 310.415587729
+    seconds: 59.288715656
+  - position: {x: 119.905396000, y: 13.307926200, z: -32.428184500}
+    distance: 311.066805916
+    seconds: 59.425482060
+  - position: {x: 120.440674000, y: 13.651322400, z: -32.555938700}
+    distance: 311.715469637
+    seconds: 59.560637930
+  - position: {x: 120.988281000, y: 13.975320800, z: -32.671226500}
+    distance: 312.362106836
+    seconds: 59.694050915
+  - position: {x: 121.550049000, y: 14.276828800, z: -32.772316000}
+    distance: 313.007637197
+    seconds: 59.825654379
+  - position: {x: 122.128052000, y: 14.552752500, z: -32.857467700}
+    distance: 313.653758059
+    seconds: 59.955511299
+  - position: {x: 122.724243000, y: 14.800000200, z: -32.924949600}
+    distance: 314.302702541
+    seconds: 60.083768723
+  - position: {x: 123.335571000, y: 15.003294900, z: -32.992225600}
+    distance: 314.950449960
+    seconds: 60.208599189
+  - position: {x: 123.971558000, y: 15.161884300, z: -33.070053100}
+    distance: 315.610516003
+    seconds: 60.332148991
+  - position: {x: 124.624146000, y: 15.283266100, z: -33.143859900}
+    distance: 316.278387310
+    seconds: 60.454094756
+  - position: {x: 125.285034000, y: 15.374935200, z: -33.199073800}
+    distance: 316.947883201
+    seconds: 60.573855751
+  - position: {x: 125.945801000, y: 15.444390300, z: -33.221115100}
+    distance: 317.612655987
+    seconds: 60.690876970
+  - position: {x: 126.598389000, y: 15.499127400, z: -33.195396400}
+    distance: 318.268040378
+    seconds: 60.804964336
+  - position: {x: 127.234497000, y: 15.546643300, z: -33.107353200}
+    distance: 318.911967977
+    seconds: 60.916446221
+  - position: {x: 127.845825000, y: 15.594434700, z: -32.942390400}
+    distance: 319.546962991
+    seconds: 61.026474066
+  - position: {x: 128.424194000, y: 15.649999600, z: -32.685951200}
+    distance: 320.182068668
+    seconds: 61.137272110
+  - position: {x: 128.915405000, y: 15.694719300, z: -32.362945600}
+    distance: 320.771662355
+    seconds: 61.239467120
+  - position: {x: 129.366699000, y: 15.720460900, z: -31.959169400}
+    distance: 321.377768059
+    seconds: 61.342381199
+  - position: {x: 129.760620000, y: 15.732543000, z: -31.490095100}
+    distance: 321.990426553
+    seconds: 61.444619773
+  - position: {x: 130.079956000, y: 15.736282300, z: -30.971212400}
+    distance: 322.599711970
+    seconds: 61.544877813
+  - position: {x: 130.306885000, y: 15.736995700, z: -30.418001200}
+    distance: 323.197658382
+    seconds: 61.642484836
+  - position: {x: 130.424194000, y: 15.739999800, z: -29.845951100}
+    distance: 323.781620490
+    seconds: 61.738448229
+  - position: {x: 130.422241000, y: 15.744099600, z: -29.238151600}
+    distance: 324.389436955
+    seconds: 61.838542369
+  - position: {x: 130.309082000, y: 15.744237900, z: -28.642389300}
+    distance: 324.995850754
+    seconds: 61.937258390
+  - position: {x: 130.104980000, y: 15.741094600, z: -28.058939000}
+    distance: 325.613978378
+    seconds: 62.036451214
+  - position: {x: 129.829956000, y: 15.735352500, z: -27.488071400}
+    distance: 326.247666779
+    seconds: 62.137322366
+  - position: {x: 129.504272000, y: 15.727690700, z: -26.930065200}
+    distance: 326.893808938
+    seconds: 62.239630524
+  - position: {x: 129.147949000, y: 15.718791000, z: -26.385192900}
+    distance: 327.544908860
+    seconds: 62.342381418
+  - position: {x: 128.781250000, y: 15.709334400, z: -25.853731200}
+    distance: 328.190671295
+    seconds: 62.444110885
+  - position: {x: 128.424194000, y: 15.699999800, z: -25.335950900}
+    distance: 328.819696383
+    seconds: 62.543168900
+  - position: {x: 128.075562000, y: 15.690181700, z: -24.828067800}
+    distance: 329.435801820
+    seconds: 62.640003660
+  - position: {x: 127.715332000, y: 15.678898800, z: -24.322309500}
+    distance: 330.056836774
+    seconds: 62.737233615
+  - position: {x: 127.341919000, y: 15.666446700, z: -23.822549800}
+    distance: 330.680817608
+    seconds: 62.834626597
+  - position: {x: 126.954102000, y: 15.653119100, z: -23.332660700}
+    distance: 331.305774391
+    seconds: 62.931947060
+  - position: {x: 126.550659000, y: 15.639208800, z: -22.856512100}
+    distance: 331.930015723
+    seconds: 63.029000807
+  - position: {x: 126.130127000, y: 15.625012400, z: -22.397974000}
+    distance: 332.552354770
+    seconds: 63.125674260
+  - position: {x: 125.691162000, y: 15.610820800, z: -21.960918400}
+    distance: 333.171958894
+    seconds: 63.221908036
+  - position: {x: 125.232422000, y: 15.596930500, z: -21.549217200}
+    distance: 333.788508329
+    seconds: 63.317726930
+  - position: {x: 124.752563000, y: 15.583633400, z: -21.166742300}
+    distance: 334.402290475
+    seconds: 63.413253020
+  - position: {x: 124.250244000, y: 15.571226100, z: -20.817361800}
+    distance: 335.014291335
+    seconds: 63.508724845
+  - position: {x: 123.724243000, y: 15.560000400, z: -20.504951500}
+    distance: 335.626176343
+    seconds: 63.604492911
+  - position: {x: 123.135864000, y: 15.548929200, z: -20.203256600}
+    distance: 336.287487338
+    seconds: 63.708285530
+  - position: {x: 122.535767000, y: 15.538476000, z: -19.930009800}
+    distance: 336.946948855
+    seconds: 63.811950174
+  - position: {x: 121.925049000, y: 15.528591200, z: -19.683490800}
+    distance: 337.605618577
+    seconds: 63.915645542
+  - position: {x: 121.304199000, y: 15.519224200, z: -19.461978900}
+    distance: 338.264868139
+    seconds: 64.019580941
+  - position: {x: 120.674438000, y: 15.510328300, z: -19.263753900}
+    distance: 338.925149295
+    seconds: 64.123817757
+  - position: {x: 120.036377000, y: 15.501853900, z: -19.087093400}
+    distance: 339.587269063
+    seconds: 64.228473763
+  - position: {x: 119.390991000, y: 15.493751500, z: -18.930280700}
+    distance: 340.251482102
+    seconds: 64.333576726
+  - position: {x: 118.739136000, y: 15.485972400, z: -18.791593600}
+    distance: 340.917972587
+    seconds: 64.439143436
+  - position: {x: 118.081543000, y: 15.478467000, z: -18.669311500}
+    distance: 341.586880501
+    seconds: 64.545182449
+  - position: {x: 117.419312000, y: 15.471187600, z: -18.561714200}
+    distance: 342.257835094
+    seconds: 64.651620367
+  - position: {x: 116.753174000, y: 15.464083700, z: -18.467083000}
+    distance: 342.930698649
+    seconds: 64.758419915
+  - position: {x: 116.083984000, y: 15.457107500, z: -18.383693700}
+    distance: 343.605100383
+    seconds: 64.865507025
+  - position: {x: 115.412598000, y: 15.450209600, z: -18.309831600}
+    distance: 344.280572331
+    seconds: 64.972791293
+  - position: {x: 114.739868000, y: 15.443340300, z: -18.243770600}
+    distance: 344.956572993
+    seconds: 65.080169648
+  - position: {x: 114.066772000, y: 15.436451900, z: -18.183794000}
+    distance: 345.632370942
+    seconds: 65.187509431
+  - position: {x: 113.393921000, y: 15.429494900, z: -18.128181500}
+    distance: 346.307552117
+    seconds: 65.294728692
+  - position: {x: 112.722534000, y: 15.422420500, z: -18.075210600}
+    distance: 346.981062671
+    seconds: 65.401641903
+  - position: {x: 112.053101000, y: 15.415179300, z: -18.023160900}
+    distance: 347.652555149
+    seconds: 65.508178356
+  - position: {x: 111.386719000, y: 15.407721500, z: -17.970315900}
+    distance: 348.321070805
+    seconds: 65.614168088
+  - position: {x: 110.724243000, y: 15.399999600, z: -17.914951300}
+    distance: 348.985901097
+    seconds: 65.719482876
+  - position: {x: 110.075684000, y: 15.392400700, z: -17.860754000}
+    distance: 349.636765036
+    seconds: 65.822573851
+  - position: {x: 109.425781000, y: 15.385019300, z: -17.810733800}
+    distance: 350.288631905
+    seconds: 65.925891364
+  - position: {x: 108.774780000, y: 15.377823800, z: -17.765417100}
+    distance: 350.941247934
+    seconds: 66.029385634
+  - position: {x: 108.122681000, y: 15.370777100, z: -17.725330400}
+    distance: 351.594615905
+    seconds: 66.133046258
+  - position: {x: 107.469849000, y: 15.363844900, z: -17.691001900}
+    distance: 352.248386600
+    seconds: 66.236806361
+  - position: {x: 106.816406000, y: 15.356992700, z: -17.662956200}
+    distance: 352.902467075
+    seconds: 66.340640642
+  - position: {x: 106.162720000, y: 15.350186300, z: -17.641719800}
+    distance: 353.556533355
+    seconds: 66.444486623
+  - position: {x: 105.508789000, y: 15.343390500, z: -17.627819100}
+    distance: 354.210647385
+    seconds: 66.548343363
+  - position: {x: 104.854858000, y: 15.336569800, z: -17.621784200}
+    distance: 354.864641800
+    seconds: 66.652173251
+  - position: {x: 104.201294000, y: 15.329690000, z: -17.624136000}
+    distance: 355.518246241
+    seconds: 66.755922298
+  - position: {x: 103.548096000, y: 15.322716700, z: -17.635406500}
+    distance: 356.171578682
+    seconds: 66.859599151
+  - position: {x: 102.895630000, y: 15.315615700, z: -17.656118400}
+    distance: 356.824411959
+    seconds: 66.963156796
+  - position: {x: 102.244019000, y: 15.308350600, z: -17.686800000}
+    distance: 357.476785347
+    seconds: 67.066591078
+  - position: {x: 101.593506000, y: 15.300887100, z: -17.727977800}
+    distance: 358.128643060
+    seconds: 67.169882822
+  - position: {x: 100.944214000, y: 15.293191000, z: -17.780178100}
+    distance: 358.780075484
+    seconds: 67.273037007
+  - position: {x: 100.296387000, y: 15.285226800, z: -17.843929300}
+    distance: 359.431080450
+    seconds: 67.376043345
+  - position: {x: 99.650268600, y: 15.276960400, z: -17.919754000}
+    distance: 360.081685327
+    seconds: 67.478896736
+  - position: {x: 99.006103500, y: 15.268357300, z: -18.008182500}
+    distance: 360.731948573
+    seconds: 67.581597479
+  - position: {x: 98.364013700, y: 15.259382200, z: -18.109739300}
+    distance: 361.382082134
+    seconds: 67.684170526
+  - position: {x: 97.724243200, y: 15.250000000, z: -18.224950800}
+    distance: 362.032211358
+    seconds: 67.786627009
+  - position: {x: 97.086181600, y: 15.239992100, z: -18.371690800}
+    distance: 362.687005517
+    seconds: 67.889661437
+  - position: {x: 96.459716800, y: 15.229399700, z: -18.560089100}
+    distance: 363.341271720
+    seconds: 67.992447876
+  - position: {x: 95.842651400, y: 15.218312300, z: -18.782466900}
+    distance: 363.997278217
+    seconds: 68.095379148
+  - position: {x: 95.232910200, y: 15.206820500, z: -19.031139400}
+    distance: 364.655878555
+    seconds: 68.198618883
+  - position: {x: 94.628295900, y: 15.195013000, z: -19.298425700}
+    distance: 365.317044067
+    seconds: 68.302187113
+  - position: {x: 94.026855500, y: 15.182981500, z: -19.576643000}
+    distance: 365.979826217
+    seconds: 68.405955765
+  - position: {x: 93.426269500, y: 15.170813600, z: -19.858110400}
+    distance: 366.643208081
+    seconds: 68.509784445
+  - position: {x: 92.824462900, y: 15.158600800, z: -20.135145200}
+    distance: 367.305830611
+    seconds: 68.613478463
+  - position: {x: 92.219482400, y: 15.146432900, z: -20.400064500}
+    distance: 367.966384696
+    seconds: 68.716850585
+  - position: {x: 91.609008800, y: 15.134398500, z: -20.645187400}
+    distance: 368.624342201
+    seconds: 68.819839457
+  - position: {x: 90.991088900, y: 15.122588200, z: -20.862829200}
+    distance: 369.279576846
+    seconds: 68.922449205
+  - position: {x: 90.363525400, y: 15.111092600, z: -21.045312900}
+    distance: 369.933234551
+    seconds: 69.024889638
+  - position: {x: 89.724243200, y: 15.100000400, z: -21.184951800}
+    distance: 370.587683778
+    seconds: 69.127568044
+  - position: {x: 89.066528300, y: 15.088964500, z: -21.291214000}
+    distance: 371.254018781
+    seconds: 69.232182026
+  - position: {x: 88.405883800, y: 15.077947600, z: -21.375965100}
+    distance: 371.920168371
+    seconds: 69.336771320
+  - position: {x: 87.742919900, y: 15.066978500, z: -21.440668100}
+    distance: 372.586372493
+    seconds: 69.441382553
+  - position: {x: 87.077758800, y: 15.056087500, z: -21.486784000}
+    distance: 373.253219236
+    seconds: 69.546119201
+  - position: {x: 86.410888700, y: 15.045303300, z: -21.515770000}
+    distance: 373.920806097
+    seconds: 69.651024162
+  - position: {x: 85.742553700, y: 15.034658400, z: -21.529090900}
+    distance: 374.589358588
+    seconds: 69.756479797
+  - position: {x: 85.073242200, y: 15.024180400, z: -21.528204000}
+    distance: 375.258752686
+    seconds: 69.862902339
+  - position: {x: 84.403320300, y: 15.013900800, z: -21.514570200}
+    distance: 375.928892152
+    seconds: 69.970692329
+  - position: {x: 83.732910200, y: 15.003849000, z: -21.489652600}
+    distance: 376.599840456
+    seconds: 70.080261309
+  - position: {x: 83.062744100, y: 14.994054800, z: -21.454910300}
+    distance: 377.270977965
+    seconds: 70.191893551
+  - position: {x: 82.392822300, y: 14.984548600, z: -21.411802300}
+    distance: 377.942352589
+    seconds: 70.305974438
+  - position: {x: 81.723632800, y: 14.975359900, z: -21.361793500}
+    distance: 378.613470983
+    seconds: 70.422783813
+  - position: {x: 81.055542000, y: 14.966518400, z: -21.306341200}
+    distance: 379.283917436
+    seconds: 70.542597630
+  - position: {x: 80.389038100, y: 14.958055500, z: -21.246906300}
+    distance: 379.953119631
+    seconds: 70.665640871
+  - position: {x: 79.724243200, y: 14.949999800, z: -21.184951800}
+    distance: 380.620843760
+    seconds: 70.792172268
+  - position: {x: 79.079956100, y: 14.942701300, z: -21.119018600}
+    distance: 381.268536838
+    seconds: 70.918822484
+  - position: {x: 78.437011700, y: 14.936002700, z: -21.043550500}
+    distance: 381.915929923
+    seconds: 71.049538114
+  - position: {x: 77.795288100, y: 14.929840100, z: -20.959188500}
+    distance: 382.563204288
+    seconds: 71.184523791
+  - position: {x: 77.154785200, y: 14.924150500, z: -20.866567600}
+    distance: 383.210394343
+    seconds: 71.323896899
+  - position: {x: 76.515258800, y: 14.918869000, z: -20.766326900}
+    distance: 383.857750588
+    seconds: 71.467747854
+  - position: {x: 75.876709000, y: 14.913933800, z: -20.659105300}
+    distance: 384.505258638
+    seconds: 71.616016732
+  - position: {x: 75.239013700, y: 14.909278900, z: -20.545539900}
+    distance: 385.153004008
+    seconds: 71.768549114
+  - position: {x: 74.602172900, y: 14.904843300, z: -20.426269500}
+    distance: 385.800932482
+    seconds: 71.925023328
+  - position: {x: 73.966064500, y: 14.900561300, z: -20.301933300}
+    distance: 386.449092742
+    seconds: 72.084985632
+  - position: {x: 73.330688500, y: 14.896369900, z: -20.173170100}
+    distance: 387.097398373
+    seconds: 72.247783479
+  - position: {x: 72.695678700, y: 14.892206200, z: -20.040615100}
+    distance: 387.746109102
+    seconds: 72.412683808
+  - position: {x: 72.061279300, y: 14.888006200, z: -19.904909100}
+    distance: 388.394874358
+    seconds: 72.578636706
+  - position: {x: 71.485961900, y: 14.852937700, z: -19.952238100}
+    distance: 388.973199478
+    seconds: 72.725438261
+  - position: {x: 70.944946300, y: 14.756151200, z: -20.248165100}
+    distance: 389.597409615
+    seconds: 72.878510956
+  - position: {x: 70.427734400, y: 14.598290400, z: -20.637476000}
+    distance: 390.263736231
+    seconds: 73.031765090
+  - position: {x: 69.924194300, y: 14.380000100, z: -20.964950600}
+    distance: 390.902831608
+    seconds: 73.166999584
+  - position: {x: 69.431030300, y: 14.104448300, z: -21.217596100}
+    distance: 391.521676721
+    seconds: 73.286353127
+  - position: {x: 68.961425800, y: 13.785112400, z: -21.471668200}
+    distance: 392.143815319
+    seconds: 73.395683160
+  - position: {x: 68.510864300, y: 13.428496400, z: -21.715303400}
+    distance: 392.767945712
+    seconds: 73.496126238
+  - position: {x: 68.074218800, y: 13.041103400, z: -21.936639800}
+    distance: 393.392223240
+    seconds: 73.588739189
+  - position: {x: 67.646972700, y: 12.629436500, z: -22.123809800}
+    distance: 394.014349815
+    seconds: 73.674415483
+  - position: {x: 67.224243200, y: 12.199999800, z: -22.264951700}
+    distance: 394.633249763
+    seconds: 73.754082703
+  - position: {x: 66.839721700, y: 11.782598500, z: -22.356845900}
+    distance: 395.208162950
+    seconds: 73.823811313
+  - position: {x: 66.470581100, y: 11.345473300, z: -22.421005200}
+    distance: 395.783888265
+    seconds: 73.890017134
+  - position: {x: 66.114013700, y: 10.892938600, z: -22.459064500}
+    distance: 396.361275896
+    seconds: 73.953194706
+  - position: {x: 65.767211900, y: 10.429303200, z: -22.472652400}
+    distance: 396.940425189
+    seconds: 74.013706241
+  - position: {x: 65.427612300, y: 9.958880420, z: -22.463403700}
+    distance: 397.520693247
+    seconds: 74.071800106
+  - position: {x: 65.092285200, y: 9.485981940, z: -22.432949100}
+    distance: 398.101214322
+    seconds: 74.127675963
+  - position: {x: 64.801735979, y: 9.046440615, z: -22.399014640}
+    distance: 398.629198199
+    seconds: 74.176743388
+  - position: {x: 64.532469872, y: 8.584682920, z: -22.370268164}
+    distance: 399.164502565
+    seconds: 74.224916027
+  - position: {x: 64.280482159, y: 8.105073043, z: -22.347082201}
+    distance: 399.706776509
+    seconds: 74.272208341
+  - position: {x: 64.041768123, y: 7.611975169, z: -22.329829285}
+    distance: 400.254889242
+    seconds: 74.318583578
+  - position: {x: 63.812323045, y: 7.109753485, z: -22.318881945}
+    distance: 400.807149604
+    seconds: 74.363974395
+  - position: {x: 63.588142206, y: 6.602772178, z: -22.314612714}
+    distance: 401.361500866
+    seconds: 74.408298953
+  - position: {x: 63.365220887, y: 6.095395434, z: -22.317394121}
+    distance: 401.915696509
+    seconds: 74.451473619
+  - position: {x: 63.139554369, y: 5.591987439, z: -22.327598699}
+    distance: 402.467465591
+    seconds: 74.493423489
+  - position: {x: 62.907137935, y: 5.096912381, z: -22.345598978}
+    distance: 403.014677362
+    seconds: 74.534091878
+  - position: {x: 62.663966864, y: 4.614534445, z: -22.371767489}
+    distance: 403.555515076
+    seconds: 74.573449783
+  - position: {x: 62.406036439, y: 4.149217819, z: -22.406476765}
+    distance: 404.088668338
+    seconds: 74.611506165
+  - position: {x: 62.129341941, y: 3.705326689, z: -22.450099335}
+    distance: 404.613551286
+    seconds: 74.648319673
+  - position: {x: 61.829878652, y: 3.287225240, z: -22.503007731}
+    distance: 405.130548754
+    seconds: 74.684012091
+  - position: {x: 61.503641851, y: 2.899277661, z: -22.565574485}
+    distance: 405.641281926
+    seconds: 74.718783122
+  - position: {x: 61.146626822, y: 2.545848136, z: -22.638172127}
+    distance: 406.148866971
+    seconds: 74.752925070
+  - position: {x: 60.754828844, y: 2.231300854, z: -22.721173188}
+    distance: 406.658116246
+    seconds: 74.786834630
+  - position: {x: 60.324243200, y: 1.960000000, z: -22.814950200}
+    distance: 407.175612408
+    seconds: 74.821017989
+  - position: {x: 59.850204003, y: 1.723745881, z: -22.917962968}
+    distance: 407.715187055
+    seconds: 74.856445041
+  - position: {x: 59.356546721, y: 1.523463336, z: -23.020942279}
+    distance: 408.257787597
+    seconds: 74.891917105
+  - position: {x: 58.846693138, y: 1.357774308, z: -23.120438751}
+    distance: 408.803042655
+    seconds: 74.927464591
+  - position: {x: 58.324065040, y: 1.225300743, z: -23.213003004}
+    distance: 409.350087000
+    seconds: 74.963082642
+  - position: {x: 57.792084212, y: 1.124664585, z: -23.295185656}
+    distance: 409.897704774
+    seconds: 74.998740825
+  - position: {x: 57.254172439, y: 1.054487779, z: -23.363537327}
+    distance: 410.444464145
+    seconds: 75.034391844
+  - position: {x: 56.713751507, y: 1.013392269, z: -23.414608635}
+    distance: 410.988846275
+    seconds: 75.070130893
+  - position: {x: 56.174243200, y: 1.000000000, z: -23.444950200}
+    distance: 411.529373034
+    seconds: 75.106856046
+  - position: {x: 55.648045980, y: 1.000000000, z: -23.461709892}
+    distance: 412.055837089
+    seconds: 75.145082887
+  - position: {x: 55.121763838, y: 1.000000000, z: -23.475275508}
+    distance: 412.582294037
+    seconds: 75.186250486
+  - position: {x: 54.595406926, y: 1.000000000, z: -23.485822757}
+    distance: 413.108756613
+    seconds: 75.230416373
+  - position: {x: 54.068985393, y: 1.000000000, z: -23.493527343}
+    distance: 413.635234524
+    seconds: 75.277593305
+  - position: {x: 53.542509389, y: 1.000000000, z: -23.498564975}
+    distance: 414.161734629
+    seconds: 75.327774534
+  - position: {x: 53.015989064, y: 1.000000000, z: -23.501111359}
+    distance: 414.688261112
+    seconds: 75.380935180
+  - position: {x: 52.489434568, y: 1.000000000, z: -23.501342200}
+    distance: 415.214815659
+    seconds: 75.437033987
+  - position: {x: 51.962856051, y: 1.000000000, z: -23.499433207}
+    distance: 415.741397636
+    seconds: 75.496015339
+  - position: {x: 51.436263663, y: 1.000000000, z: -23.495560086}
+    distance: 416.268004267
+    seconds: 75.557811408
+  - position: {x: 50.909667554, y: 1.000000000, z: -23.489898543}
+    distance: 416.794630810
+    seconds: 75.622344524
+  - position: {x: 50.383077874, y: 1.000000000, z: -23.482624285}
+    distance: 417.321270730
+    seconds: 75.689649597
+  - position: {x: 49.856504772, y: 1.000000000, z: -23.473913019}
+    distance: 417.847915883
+    seconds: 75.760240341
+  - position: {x: 49.329958400, y: 1.000000000, z: -23.463940451}
+    distance: 418.374556685
+    seconds: 75.835245569
+  - position: {x: 48.803448907, y: 1.000000000, z: -23.452882289}
+    distance: 418.901182292
+    seconds: 75.916165210
+  - position: {x: 48.276986442, y: 1.000000000, z: -23.440914239}
+    distance: 419.427780773
+    seconds: 76.004636950
+  - position: {x: 47.750581157, y: 1.000000000, z: -23.428212007}
+    distance: 419.954339290
+    seconds: 76.102176844
+  - position: {x: 47.224243200, y: 1.000000000, z: -23.414951300}
+    distance: 420.480844267
+    seconds: 76.209811812
+  - position: {x: 46.591918900, y: 1.000000000, z: -23.398754100}
+    distance: 421.113375981
+    seconds: 76.352338877
+  - position: {x: 45.961303700, y: 1.000000000, z: -23.350202600}
+    distance: 421.745857427
+    seconds: 76.507093594
+  - position: {x: 45.333984400, y: 1.000000000, z: -23.269428300}
+    distance: 422.378355642
+    seconds: 76.669444081
+  - position: {x: 44.711547900, y: 1.000000000, z: -23.156639100}
+    distance: 423.010928641
+    seconds: 76.834639267
+  - position: {x: 44.095825200, y: 1.000000000, z: -23.012132600}
+    distance: 423.643381463
+    seconds: 77.000202832
+  - position: {x: 43.488159200, y: 1.000000000, z: -22.836288500}
+    distance: 424.275978582
+    seconds: 77.165804173
+  - position: {x: 42.890380900, y: 1.000000000, z: -22.629566200}
+    distance: 424.908491827
+    seconds: 77.331383556
+  - position: {x: 42.303955100, y: 1.000000000, z: -22.392511400}
+    distance: 425.541018663
+    seconds: 77.496966497
+  - position: {x: 41.730468800, y: 1.000000000, z: -22.125740100}
+    distance: 426.173516459
+    seconds: 77.662541837
+  - position: {x: 41.171386700, y: 1.000000000, z: -21.829958000}
+    distance: 426.806019301
+    seconds: 77.828118497
+  - position: {x: 40.628173800, y: 1.000000000, z: -21.505937600}
+    distance: 427.438529755
+    seconds: 77.993697150
+  - position: {x: 40.102294900, y: 1.000000000, z: -21.154529600}
+    distance: 428.071013905
+    seconds: 78.159268917
+  - position: {x: 39.594970700, y: 1.000000000, z: -20.776655200}
+    distance: 428.703601374
+    seconds: 78.324867731
+  - position: {x: 39.107788100, y: 1.000000000, z: -20.373306300}
+    distance: 429.336086331
+    seconds: 78.503866277
+  - position: {x: 38.641845700, y: 1.000000000, z: -19.945541400}
+    distance: 429.968609161
+    seconds: 78.704335568
+  - position: {x: 38.198364300, y: 1.000000000, z: -19.494482000}
+    distance: 430.601167723
+    seconds: 78.936473934
+  - position: {x: 37.778686500, y: 1.000000000, z: -19.021310800}
+    distance: 431.233639414
+    seconds: 79.222337597
+  - position: {x: 37.383667000, y: 1.000000000, z: -18.527271300}
+    distance: 431.866186197
+    seconds: 79.633646858
+--- !u!1 &7894300200
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300201}
+  - component: {fileID: 7894300204}
+  m_Layer: 0
+  m_Name: Cariboo log boat 1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300201
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300200}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.000000000, y: -0.318744159, z: -0.000000000, w: 0.947840789}
+  m_LocalPosition: {x: 37.448985840, y: 1.070000000, z: -18.477738707}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7894300295}
+  - {fileID: 7894300203}
+  - {fileID: 7894300211}
+  - {fileID: 7894300221}
+  - {fileID: 7894300231}
+  - {fileID: 7894300241}
+  m_Father: {fileID: 589008741}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7894300204
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb32ee09131b40c7bfc7608aadd3f6aa, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  route: {fileID: 7894300101}
+  passengerSeat: {fileID: 7894300203}
+  passengerLanding: {fileID: 7894300295}
+  departureOffset: 0.000000000
+--- !u!1 &7894300202
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300203}
+  m_Layer: 0
+  m_Name: Passenger seat
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300203
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300202}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.48, z: -0.25}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300201}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7894300210
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300211}
+  - component: {fileID: 7894300214}
+  - component: {fileID: 7894300213}
+  m_Layer: 0
+  m_Name: DisplayPanel3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300211
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300210}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300201}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300213
 MeshRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7839300220}
+  m_GameObject: {fileID: 7894300210}
   m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
@@ -1462,15 +3675,15 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &7839300224
+--- !u!33 &7894300214
 MeshFilter:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7839300220}
+  m_GameObject: {fileID: 7894300210}
   m_Mesh: {fileID: 4300000, guid: 7448a9070ad823d817a08d0d066237fe, type: 2}
---- !u!1 &7839300230
+--- !u!1 &7894300220
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1478,38 +3691,38 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 7839300231}
-  - component: {fileID: 7839300234}
-  - component: {fileID: 7839300233}
+  - component: {fileID: 7894300221}
+  - component: {fileID: 7894300224}
+  - component: {fileID: 7894300223}
   m_Layer: 0
-  m_Name: Cariboo log boats DisplayPanel2
+  m_Name: DisplayPanel2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &7839300231
+--- !u!4 &7894300221
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7839300230}
+  m_GameObject: {fileID: 7894300220}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 589008741}
+  m_Father: {fileID: 7894300201}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!23 &7839300233
+--- !u!23 &7894300223
 MeshRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7839300230}
+  m_GameObject: {fileID: 7894300220}
   m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
@@ -1552,15 +3765,15 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &7839300234
+--- !u!33 &7894300224
 MeshFilter:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7839300230}
+  m_GameObject: {fileID: 7894300220}
   m_Mesh: {fileID: 4300000, guid: 7f480b1ee669b52e8f50e11ada022d06, type: 2}
---- !u!1 &7839300240
+--- !u!1 &7894300230
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1568,38 +3781,38 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 7839300241}
-  - component: {fileID: 7839300244}
-  - component: {fileID: 7839300243}
+  - component: {fileID: 7894300231}
+  - component: {fileID: 7894300234}
+  - component: {fileID: 7894300233}
   m_Layer: 0
-  m_Name: Cariboo log boats Graphite
+  m_Name: Graphite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &7839300241
+--- !u!4 &7894300231
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7839300240}
+  m_GameObject: {fileID: 7894300230}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 589008741}
+  m_Father: {fileID: 7894300201}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!23 &7839300243
+--- !u!23 &7894300233
 MeshRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7839300240}
+  m_GameObject: {fileID: 7894300230}
   m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
@@ -1642,15 +3855,15 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &7839300244
+--- !u!33 &7894300234
 MeshFilter:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7839300240}
+  m_GameObject: {fileID: 7894300230}
   m_Mesh: {fileID: 4300000, guid: 3f573099e6c99a8892d9d09d4718794c, type: 2}
---- !u!1 &7839300250
+--- !u!1 &7894300240
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1658,38 +3871,38 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 7839300251}
-  - component: {fileID: 7839300254}
-  - component: {fileID: 7839300253}
+  - component: {fileID: 7894300241}
+  - component: {fileID: 7894300244}
+  - component: {fileID: 7894300243}
   m_Layer: 0
-  m_Name: Cariboo log boats DisplayPanel5
+  m_Name: DisplayPanel5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &7839300251
+--- !u!4 &7894300241
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7839300250}
+  m_GameObject: {fileID: 7894300240}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 589008741}
+  m_Father: {fileID: 7894300201}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!23 &7839300253
+--- !u!23 &7894300243
 MeshRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7839300250}
+  m_GameObject: {fileID: 7894300240}
   m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
@@ -1732,11 +3945,2036 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &7839300254
+--- !u!33 &7894300244
 MeshFilter:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7839300250}
+  m_GameObject: {fileID: 7894300240}
   m_Mesh: {fileID: 4300000, guid: 35182ab62c5fdf05130c8e95a2a0dbd5, type: 2}
+--- !u!1 &7894300300
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300301}
+  - component: {fileID: 7894300304}
+  m_Layer: 0
+  m_Name: Cariboo log boat 2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300301
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300300}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.000000000, y: 0.548244161, z: 0.000000000, w: 0.836318325}
+  m_LocalPosition: {x: 42.320293680, y: 1.070000000, z: 0.180304717}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7894300395}
+  - {fileID: 7894300303}
+  - {fileID: 7894300311}
+  - {fileID: 7894300321}
+  - {fileID: 7894300331}
+  - {fileID: 7894300341}
+  m_Father: {fileID: 589008741}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7894300304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300300}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb32ee09131b40c7bfc7608aadd3f6aa, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  route: {fileID: 7894300101}
+  passengerSeat: {fileID: 7894300303}
+  passengerLanding: {fileID: 7894300395}
+  departureOffset: 18.326729372
+--- !u!1 &7894300302
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300303}
+  m_Layer: 0
+  m_Name: Passenger seat
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300303
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300302}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.48, z: -0.25}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300301}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7894300310
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300311}
+  - component: {fileID: 7894300314}
+  - component: {fileID: 7894300313}
+  m_Layer: 0
+  m_Name: DisplayPanel3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300311
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300310}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300301}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300313
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300310}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 3ee8df763106120469569fa992963929, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300314
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300310}
+  m_Mesh: {fileID: 4300000, guid: 7448a9070ad823d817a08d0d066237fe, type: 2}
+--- !u!1 &7894300320
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300321}
+  - component: {fileID: 7894300324}
+  - component: {fileID: 7894300323}
+  m_Layer: 0
+  m_Name: DisplayPanel2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300321
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300320}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300301}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300323
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300320}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7872087f5b778af49acfdde879a4cf1a, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300324
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300320}
+  m_Mesh: {fileID: 4300000, guid: 7f480b1ee669b52e8f50e11ada022d06, type: 2}
+--- !u!1 &7894300330
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300331}
+  - component: {fileID: 7894300334}
+  - component: {fileID: 7894300333}
+  m_Layer: 0
+  m_Name: Graphite
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300331
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300330}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300301}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300333
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300330}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 6e3ea7f7abd35014d8dc20b9ccd5f43a, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300334
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300330}
+  m_Mesh: {fileID: 4300000, guid: 3f573099e6c99a8892d9d09d4718794c, type: 2}
+--- !u!1 &7894300340
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300341}
+  - component: {fileID: 7894300344}
+  - component: {fileID: 7894300343}
+  m_Layer: 0
+  m_Name: DisplayPanel5
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300341
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300340}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300301}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300343
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300340}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 195f4451c9e6fe541b159e2ddff8525c, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300344
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300340}
+  m_Mesh: {fileID: 4300000, guid: 35182ab62c5fdf05130c8e95a2a0dbd5, type: 2}
+--- !u!1 &7894300400
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300401}
+  - component: {fileID: 7894300404}
+  m_Layer: 0
+  m_Name: Cariboo log boat 3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300401
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300400}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.063105256, y: 0.778326661, z: 0.079267401, w: 0.619630547}
+  m_LocalPosition: {x: 111.772409074, y: 8.028748622, z: -35.556028253}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7894300495}
+  - {fileID: 7894300403}
+  - {fileID: 7894300411}
+  - {fileID: 7894300421}
+  - {fileID: 7894300431}
+  - {fileID: 7894300441}
+  m_Father: {fileID: 589008741}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7894300404
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300400}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb32ee09131b40c7bfc7608aadd3f6aa, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  route: {fileID: 7894300101}
+  passengerSeat: {fileID: 7894300403}
+  passengerLanding: {fileID: 7894300495}
+  departureOffset: 36.653458743
+--- !u!1 &7894300402
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300403}
+  m_Layer: 0
+  m_Name: Passenger seat
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300403
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300402}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.48, z: -0.25}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300401}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7894300410
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300411}
+  - component: {fileID: 7894300414}
+  - component: {fileID: 7894300413}
+  m_Layer: 0
+  m_Name: DisplayPanel3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300411
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300410}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300401}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300413
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300410}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 3ee8df763106120469569fa992963929, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300414
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300410}
+  m_Mesh: {fileID: 4300000, guid: 7448a9070ad823d817a08d0d066237fe, type: 2}
+--- !u!1 &7894300420
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300421}
+  - component: {fileID: 7894300424}
+  - component: {fileID: 7894300423}
+  m_Layer: 0
+  m_Name: DisplayPanel2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300421
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300420}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300401}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300423
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300420}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7872087f5b778af49acfdde879a4cf1a, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300424
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300420}
+  m_Mesh: {fileID: 4300000, guid: 7f480b1ee669b52e8f50e11ada022d06, type: 2}
+--- !u!1 &7894300430
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300431}
+  - component: {fileID: 7894300434}
+  - component: {fileID: 7894300433}
+  m_Layer: 0
+  m_Name: Graphite
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300431
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300430}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300401}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300433
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300430}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 6e3ea7f7abd35014d8dc20b9ccd5f43a, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300434
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300430}
+  m_Mesh: {fileID: 4300000, guid: 3f573099e6c99a8892d9d09d4718794c, type: 2}
+--- !u!1 &7894300440
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300441}
+  - component: {fileID: 7894300444}
+  - component: {fileID: 7894300443}
+  m_Layer: 0
+  m_Name: DisplayPanel5
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300441
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300440}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300401}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300443
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300440}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 195f4451c9e6fe541b159e2ddff8525c, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300444
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300440}
+  m_Mesh: {fileID: 4300000, guid: 35182ab62c5fdf05130c8e95a2a0dbd5, type: 2}
+--- !u!1 &7894300500
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300501}
+  - component: {fileID: 7894300504}
+  m_Layer: 0
+  m_Name: Cariboo log boat 4
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300501
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300500}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.052555605, y: -0.460605164, z: 0.027333636, w: 0.885626142}
+  m_LocalPosition: {x: 66.662649036, y: 10.333263038, z: -15.853180008}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7894300595}
+  - {fileID: 7894300503}
+  - {fileID: 7894300511}
+  - {fileID: 7894300521}
+  - {fileID: 7894300531}
+  - {fileID: 7894300541}
+  m_Father: {fileID: 589008741}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7894300504
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300500}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb32ee09131b40c7bfc7608aadd3f6aa, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  route: {fileID: 7894300101}
+  passengerSeat: {fileID: 7894300503}
+  passengerLanding: {fileID: 7894300595}
+  departureOffset: 54.980188115
+--- !u!1 &7894300502
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300503}
+  m_Layer: 0
+  m_Name: Passenger seat
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300503
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300502}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.48, z: -0.25}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300501}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7894300510
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300511}
+  - component: {fileID: 7894300514}
+  - component: {fileID: 7894300513}
+  m_Layer: 0
+  m_Name: DisplayPanel3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300511
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300510}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300501}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300513
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300510}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 3ee8df763106120469569fa992963929, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300514
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300510}
+  m_Mesh: {fileID: 4300000, guid: 7448a9070ad823d817a08d0d066237fe, type: 2}
+--- !u!1 &7894300520
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300521}
+  - component: {fileID: 7894300524}
+  - component: {fileID: 7894300523}
+  m_Layer: 0
+  m_Name: DisplayPanel2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300521
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300520}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300501}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300523
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300520}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7872087f5b778af49acfdde879a4cf1a, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300524
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300520}
+  m_Mesh: {fileID: 4300000, guid: 7f480b1ee669b52e8f50e11ada022d06, type: 2}
+--- !u!1 &7894300530
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300531}
+  - component: {fileID: 7894300534}
+  - component: {fileID: 7894300533}
+  m_Layer: 0
+  m_Name: Graphite
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300531
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300530}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300501}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300533
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300530}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 6e3ea7f7abd35014d8dc20b9ccd5f43a, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300534
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300530}
+  m_Mesh: {fileID: 4300000, guid: 3f573099e6c99a8892d9d09d4718794c, type: 2}
+--- !u!1 &7894300540
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300541}
+  - component: {fileID: 7894300544}
+  - component: {fileID: 7894300543}
+  m_Layer: 0
+  m_Name: DisplayPanel5
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300541
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300540}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300501}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300543
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300540}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 195f4451c9e6fe541b159e2ddff8525c, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300544
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300540}
+  m_Mesh: {fileID: 4300000, guid: 35182ab62c5fdf05130c8e95a2a0dbd5, type: 2}
+--- !u!1 &7894300600
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300601}
+  - component: {fileID: 7894300604}
+  m_Layer: 0
+  m_Name: Cariboo log boat 5
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300601
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300600}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.020414395, y: 0.401645954, z: 0.008955923, w: 0.915523660}
+  m_LocalPosition: {x: 129.055876118, y: 15.781590464, z: -31.925111016}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7894300695}
+  - {fileID: 7894300603}
+  - {fileID: 7894300611}
+  - {fileID: 7894300621}
+  - {fileID: 7894300631}
+  - {fileID: 7894300641}
+  m_Father: {fileID: 589008741}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7894300604
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300600}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb32ee09131b40c7bfc7608aadd3f6aa, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  route: {fileID: 7894300101}
+  passengerSeat: {fileID: 7894300603}
+  passengerLanding: {fileID: 7894300695}
+  departureOffset: 73.306917486
+--- !u!1 &7894300602
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300603}
+  m_Layer: 0
+  m_Name: Passenger seat
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300603
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300602}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.48, z: -0.25}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300601}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7894300610
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300611}
+  - component: {fileID: 7894300614}
+  - component: {fileID: 7894300613}
+  m_Layer: 0
+  m_Name: DisplayPanel3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300611
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300610}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300601}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300613
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300610}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 3ee8df763106120469569fa992963929, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300614
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300610}
+  m_Mesh: {fileID: 4300000, guid: 7448a9070ad823d817a08d0d066237fe, type: 2}
+--- !u!1 &7894300620
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300621}
+  - component: {fileID: 7894300624}
+  - component: {fileID: 7894300623}
+  m_Layer: 0
+  m_Name: DisplayPanel2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300621
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300620}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300601}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300623
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300620}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7872087f5b778af49acfdde879a4cf1a, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300624
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300620}
+  m_Mesh: {fileID: 4300000, guid: 7f480b1ee669b52e8f50e11ada022d06, type: 2}
+--- !u!1 &7894300630
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300631}
+  - component: {fileID: 7894300634}
+  - component: {fileID: 7894300633}
+  m_Layer: 0
+  m_Name: Graphite
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300631
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300630}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300601}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300633
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300630}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 6e3ea7f7abd35014d8dc20b9ccd5f43a, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300634
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300630}
+  m_Mesh: {fileID: 4300000, guid: 3f573099e6c99a8892d9d09d4718794c, type: 2}
+--- !u!1 &7894300640
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300641}
+  - component: {fileID: 7894300644}
+  - component: {fileID: 7894300643}
+  m_Layer: 0
+  m_Name: DisplayPanel5
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300641
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300640}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300601}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7894300643
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300640}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 195f4451c9e6fe541b159e2ddff8525c, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7894300644
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300640}
+  m_Mesh: {fileID: 4300000, guid: 35182ab62c5fdf05130c8e95a2a0dbd5, type: 2}
+--- !u!1 &7906301000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7906301001}
+  - component: {fileID: 7906301004}
+  - component: {fileID: 7906301003}
+  m_Layer: 0
+  m_Name: Cariboo teal hipped canopies
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7906301001
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7906301000}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 589008741}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &7906301003
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7906301000}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9b5037367254b0945a5bdc3508044474, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &7906301004
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7906301000}
+  m_Mesh: {fileID: 4300000, guid: 46665907843fdbfd61898d052b96f84c, type: 2}
+--- !u!1 &7894300296
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300295}
+  m_Layer: 0
+  m_Name: Deck transfer point
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300295
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300296}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300201}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7894300396
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300395}
+  m_Layer: 0
+  m_Name: Deck transfer point
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300395
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300396}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300301}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7894300496
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300495}
+  m_Layer: 0
+  m_Name: Deck transfer point
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300495
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300496}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300401}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7894300596
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300595}
+  m_Layer: 0
+  m_Name: Deck transfer point
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300595
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300596}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300501}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7894300696
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7894300695}
+  m_Layer: 0
+  m_Name: Deck transfer point
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7894300695
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894300696}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7894300601}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

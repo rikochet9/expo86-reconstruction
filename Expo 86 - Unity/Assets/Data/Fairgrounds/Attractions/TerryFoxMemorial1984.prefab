@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 100101}
+  - component: {fileID: 9057500000000000001}
   m_Layer: 0
   m_Name: Terry Fox Memorial (1984)
   m_TagString: Untagged
@@ -851,3 +852,18 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 101070}
   m_Mesh: {fileID: 4300007, guid: 4594b953bb0f49409bd80b7d55f44cb9, type: 2}
+--- !u!114 &9057500000000000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100100}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Terry Fox Memorial"
+  description: "In 2011, four bronze figures by Douglas Coupland replaced this arch. Together they show Terry Fox’s running stride."
+  viewingDistance: 90

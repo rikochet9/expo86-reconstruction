@@ -302,6 +302,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1734604042}
+  - component: {fileID: 9057500000000000014}
   m_Layer: 0
   m_Name: 1907 carousel - provisional exterior
   m_TagString: Untagged
@@ -418,3 +419,18 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2090709486}
   m_Mesh: {fileID: 7253565277196382960, guid: cae0283283f6485398eb8615e884b883, type: 2}
+--- !u!114 &9057500000000000014
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1734604041}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "1907 Carousel"
+  description: "Built by the Philadelphia Toboggan Company in 1907, this carousel was restored for Expo 86."
+  viewingDistance: 90

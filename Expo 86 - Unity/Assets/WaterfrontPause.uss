@@ -1,7 +1,37 @@
-#speed-boost {
+#corner-hud {
     position: absolute;
     left: 24px;
     bottom: 24px;
+    align-items: flex-start;
+}
+
+#pavilion-card {
+    display: none;
+    max-width: 300px;
+    padding: 8px 12px;
+    background-color: rgb(16, 35, 51);
+    border-left-width: 3px;
+    border-left-color: rgb(73, 211, 207);
+}
+
+#pavilion-card Label {
+    margin: 0;
+    padding: 0;
+    color: rgb(244, 249, 251);
+    white-space: normal;
+    font-size: 15px;
+}
+
+#pavilion-card.with-speed-boost {
+    margin-bottom: 8px;
+}
+
+#pavilion-card #pavilion-name {
+    font-size: 18px;
+    -unity-font-style: bold;
+}
+
+#speed-boost {
     flex-direction: row;
     align-items: center;
     padding: 0 12px;
@@ -107,12 +137,12 @@ Button:hover, Button:focus {
     flex-direction: row;
     flex-wrap: wrap;
 }
-.zone-purple { --zone-color: #bf96ff; }
-.zone-red { --zone-color: #ff7772; }
-.zone-blue { --zone-color: #66bdff; }
-.zone-pink { --zone-color: #ff9ecf; }
-.zone-green { --zone-color: #72dfa7; }
-.zone-yellow { --zone-color: #ffda65; }
+.zone-purple { --zone-color: #6f498b; }
+.zone-red { --zone-color: #ae0f19; }
+.zone-blue { --zone-color: #4867b3; }
+.zone-pink { --zone-color: #f35186; }
+.zone-green { --zone-color: #499678; }
+.zone-yellow { --zone-color: #d3b111; }
 #destinations Button {
     width: 48%;
     flex-grow: 1;
@@ -123,7 +153,18 @@ Button:hover, Button:focus {
 }
 #destinations Button:hover, #destinations Button:focus, #destinations Button.highlight {
     background-color: var(--zone-color);
-    color: rgb(9, 28, 39);
+    color: rgb(3, 8, 12);
+}
+#destinations Button.zone-purple:hover,
+#destinations Button.zone-purple:focus,
+#destinations Button.zone-purple.highlight,
+#destinations Button.zone-red:hover,
+#destinations Button.zone-red:focus,
+#destinations Button.zone-red.highlight,
+#destinations Button.zone-blue:hover,
+#destinations Button.zone-blue:focus,
+#destinations Button.zone-blue.highlight {
+    color: white;
 }
 .map-pin {
     position: absolute;

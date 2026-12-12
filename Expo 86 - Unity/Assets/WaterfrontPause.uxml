@@ -55,10 +55,16 @@
             </ui:VisualElement>
         </ui:VisualElement>
     </ui:VisualElement>
-    <ui:VisualElement name="speed-boost" picking-mode="Ignore">
-        <ui:VisualElement class="arrow-clip"><ui:VisualElement class="arrow" /></ui:VisualElement>
-        <ui:VisualElement class="arrow-clip"><ui:VisualElement class="arrow" /></ui:VisualElement>
-        <ui:Label text="5×" />
+    <ui:VisualElement name="corner-hud" picking-mode="Ignore">
+        <ui:VisualElement name="pavilion-card" picking-mode="Ignore">
+            <ui:Label name="pavilion-name" picking-mode="Ignore" />
+            <ui:Label name="pavilion-description" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement name="speed-boost" picking-mode="Ignore">
+            <ui:VisualElement class="arrow-clip"><ui:VisualElement class="arrow" /></ui:VisualElement>
+            <ui:VisualElement class="arrow-clip"><ui:VisualElement class="arrow" /></ui:VisualElement>
+            <ui:Label text="5×" />
+        </ui:VisualElement>
     </ui:VisualElement>
     <ui:VisualElement name="interaction-prompt-area" picking-mode="Ignore">
         <ui:Label name="interaction-prompt" picking-mode="Ignore" />

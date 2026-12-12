@@ -875,6 +875,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3883880364136798260}
+  - component: {fileID: 9057300000000000039}
   m_Layer: 0
   m_Name: SwissPavilion
   m_TagString: Untagged
@@ -2342,7 +2343,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 429d0b0f70dfcf84ca021f0cf44de219, type: 2}
+  - {fileID: 2100000, guid: a5aa15ac92ab8dcc6097b7dd6f75f5c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -3636,7 +3637,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 429d0b0f70dfcf84ca021f0cf44de219, type: 2}
+  - {fileID: 2100000, guid: a5aa15ac92ab8dcc6097b7dd6f75f5c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -3759,7 +3760,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 429d0b0f70dfcf84ca021f0cf44de219, type: 2}
+  - {fileID: 2100000, guid: a5aa15ac92ab8dcc6097b7dd6f75f5c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -5971,3 +5972,18 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &9057300000000000039
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1166520912092331421}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Swiss Pavilion"
+  description: "A giant Swatch stood outside with working hands."
+  viewingDistance: 140

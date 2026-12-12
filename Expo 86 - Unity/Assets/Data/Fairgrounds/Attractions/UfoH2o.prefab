@@ -1453,6 +1453,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1335213042}
+  - component: {fileID: 9057500000000000065}
   m_Layer: 0
   m_Name: UFO H2O - inferred sunken plaza
   m_TagString: Untagged
@@ -2013,3 +2014,18 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1964459305}
   m_Mesh: {fileID: -1848087554800380498, guid: 275370bd40f72e14499dfb4c16dfa6c6, type: 2}
+--- !u!114 &9057500000000000065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1335213041}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "UFO H2O"
+  description: "Water jets fired in unpredictable patterns, so kids could try to dodge them or get soaked on purpose."
+  viewingDistance: 90

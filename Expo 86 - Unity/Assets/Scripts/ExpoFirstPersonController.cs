@@ -195,15 +195,22 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
     {
         readonly StarshipMotion starship;
         readonly ScreamMachineDemo coaster;
+        readonly YellowSeatedRide yellowRide;
 
         internal SeatedAttraction(StarshipMotion ride) => starship = ride;
         internal SeatedAttraction(ScreamMachineDemo ride) => coaster = ride;
-        internal bool Active => starship ? starship.isActiveAndEnabled : coaster && coaster.isActiveAndEnabled;
-        internal bool BoardingOpen => starship ? starship.BoardingOpen : coaster && coaster.BoardingOpen;
-        internal Transform PassengerSeat => starship ? starship.PassengerSeat : coaster ? coaster.PassengerSeat : null;
-        internal Transform PassengerLanding => starship ? starship.PassengerLanding : coaster ? coaster.PassengerLanding : null;
+        internal SeatedAttraction(YellowSeatedRide ride) => yellowRide = ride;
+        internal bool Active => starship ? starship.isActiveAndEnabled :
+            coaster ? coaster.isActiveAndEnabled : yellowRide && yellowRide.isActiveAndEnabled;
+        internal bool BoardingOpen => starship ? starship.BoardingOpen :
+            coaster ? coaster.BoardingOpen : yellowRide && yellowRide.BoardingOpen;
+        internal Transform PassengerSeat => starship ? starship.PassengerSeat :
+            coaster ? coaster.PassengerSeat : yellowRide ? yellowRide.PassengerSeat : null;
+        internal Transform PassengerLanding => starship ? starship.PassengerLanding :
+            coaster ? coaster.PassengerLanding : yellowRide ? yellowRide.PassengerLanding : null;
         internal bool CanBoardFrom(Vector3 position, Vector3 landing) =>
-            starship ? starship.CanBoardFrom(position, landing) : (position - landing).sqrMagnitude <= 4f;
+            starship ? starship.CanBoardFrom(position, landing) :
+            yellowRide ? yellowRide.CanBoardFrom(position, landing) : (position - landing).sqrMagnitude <= 4f;
     }
 
     static System.Collections.Generic.IEnumerable<SeatedAttraction> SeatedAttractions()
@@ -212,6 +219,9 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
             if (ride && ride.BoardingOpen)
                 yield return new SeatedAttraction(ride);
         foreach (var ride in ScreamMachineDemo.ActiveRides)
+            if (ride && ride.BoardingOpen)
+                yield return new SeatedAttraction(ride);
+        foreach (var ride in YellowSeatedRide.ActiveRides)
             if (ride && ride.BoardingOpen)
                 yield return new SeatedAttraction(ride);
     }
@@ -238,6 +248,8 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
 
         if (Riding || !body.isGrounded || support) return false;
 
+        SeatedAttraction nearest = null;
+        float nearestDistance = float.PositiveInfinity;
         foreach (var attraction in SeatedAttractions())
         {
             if (!attraction.Active || !attraction.BoardingOpen ||
@@ -245,35 +257,38 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
                 !attraction.CanBoardFrom(transform.position, landing))
                 continue;
 
-            if (!interact)
-            {
-                OfferInteractionPrompt("Press E to board", (landing - transform.position).sqrMagnitude);
-                continue;
-            }
-
-            seatedReturnPosition = transform.position;
-            seatedReturnRotation = transform.rotation;
-            ResetMotion();
-            seatedAttraction = attraction;
-            body.enabled = false;
-            crouchProgress = 0f;
-            body.height = standingHeight;
-            body.center = standingCenter;
-            eyes.localPosition = new Vector3(standingEyePosition.x, standingEyePosition.y, 0f);
-            LevelView();
-            FollowSeatedAttraction();
-            return true;
+            float distance = (landing - transform.position).sqrMagnitude;
+            if (distance >= nearestDistance) continue;
+            nearest = attraction;
+            nearestDistance = distance;
         }
-        return false;
+
+        if (nearest == null) return false;
+        if (!interact)
+        {
+            OfferInteractionPrompt("Press E to board", nearestDistance);
+            return false;
+        }
+
+        seatedReturnPosition = transform.position;
+        seatedReturnRotation = transform.rotation;
+        ResetMotion();
+        seatedAttraction = nearest;
+        body.enabled = false;
+        crouchProgress = 0f;
+        body.height = standingHeight;
+        body.center = standingCenter;
+        eyes.localPosition = new Vector3(standingEyePosition.x, standingEyePosition.y, 0f);
+        LevelView();
+        FollowSeatedAttraction();
+        return true;
     }
 
     bool TrySeatedLanding(SeatedAttraction attraction, out Vector3 position)
     {
         position = default;
         var marker = attraction.PassengerLanding;
-        if (!marker || !Physics.Raycast(marker.position + Vector3.up, Vector3.down,
-                out var floor, 1.5f, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore) ||
-            floor.normal.y < .9f)
+        if (!marker || !TrySeatedFloor(marker.position + Vector3.up, out var floor) || floor.normal.y < .9f)
             return false;
 
         var foot = floor.point + Vector3.up * .04f;
@@ -284,6 +299,24 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
         foreach (var blocker in blockers)
             if (blocker != body) return false;
         return true;
+    }
+
+    bool TrySeatedFloor(Vector3 origin, out RaycastHit floor)
+    {
+        const float probeLength = 1.5f;
+        const int layerMask = Physics.DefaultRaycastLayers;
+        if (!Physics.Raycast(origin, Vector3.down, out floor, probeLength, layerMask, QueryTriggerInteraction.Ignore))
+            return false;
+        if (floor.collider != body) return true;
+
+        float nearest = float.PositiveInfinity;
+        foreach (var hit in Physics.RaycastAll(origin, Vector3.down, probeLength, layerMask, QueryTriggerInteraction.Ignore))
+        {
+            if (hit.collider == body || hit.distance >= nearest) continue;
+            nearest = hit.distance;
+            floor = hit;
+        }
+        return nearest < float.PositiveInfinity;
     }
 
     void FollowSeatedAttraction()

@@ -30896,6 +30896,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4273401587910443505}
+  - component: {fileID: 9057500000000001373}
   m_Layer: 0
   m_Name: Peru
   m_TagString: Untagged
@@ -58612,6 +58613,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8879175071319367228}
+  - component: {fileID: 9057700000000000001}
   m_Layer: 0
   m_Name: Air Plaza
   m_TagString: Untagged
@@ -74162,6 +74164,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 558296983791820851}
+  - component: {fileID: 9057500000000003257}
   m_Layer: 0
   m_Name: Sri Lanka
   m_TagString: Untagged
@@ -104517,3 +104520,51 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &9057500000000001373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2715081086015862476}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Peru Pavilion"
+  description:
+  viewingDistance: 90
+--- !u!114 &9057500000000003257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6621259888472591414}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Sri Lanka Pavilion"
+  description:
+  viewingDistance: 90
+--- !u!114 &9057700000000000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5245812707060547516}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Air Plaza"
+  description: "Flying machines hung inside the lattice towers, with a striped airship and balloon suspended overhead."
+  viewingDistance: 90
+  lookAtMeshes:
+  - {fileID: 6655049416091324525}
+  - {fileID: 8941758419115702322}

@@ -1068,6 +1068,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 925116891}
+  - component: {fileID: 9057500000000000048}
   m_Layer: 0
   m_Name: Plaza of Nations - inferred Discovery BC waterfront
   m_TagString: Untagged
@@ -1660,6 +1661,7 @@ GameObject:
   - component: {fileID: 1241272474}
   - component: {fileID: 1241272473}
   - component: {fileID: 1241272472}
+  - component: {fileID: 9057500000000000073}
   m_Layer: 0
   m_Name: Discovery BC - provisional circular roof
   m_TagString: Untagged
@@ -2069,6 +2071,7 @@ GameObject:
   - component: {fileID: 1620679482}
   - component: {fileID: 1620679481}
   - component: {fileID: 1620679480}
+  - component: {fileID: 9057500000000000092}
   m_Layer: 0
   m_Name: Discovery BC - flanking entrance walls
   m_TagString: Untagged
@@ -2182,6 +2185,7 @@ GameObject:
   - component: {fileID: 1680921254}
   - component: {fileID: 1680921253}
   - component: {fileID: 1680921252}
+  - component: {fileID: 9057500000000000097}
   m_Layer: 0
   m_Name: Discovery BC - pitched glass roof and clerestory
   m_TagString: Untagged
@@ -2295,6 +2299,7 @@ GameObject:
   - component: {fileID: 1706511298}
   - component: {fileID: 1706511297}
   - component: {fileID: 1706511296}
+  - component: {fileID: 9057500000000000102}
   m_Layer: 0
   m_Name: Discovery BC - concrete base
   m_TagString: Untagged
@@ -2498,6 +2503,7 @@ GameObject:
   - component: {fileID: 1784415603}
   - component: {fileID: 1784415602}
   - component: {fileID: 1784415601}
+  - component: {fileID: 9057500000000000111}
   m_Layer: 0
   m_Name: Discovery BC - circular eastern enclosure
   m_TagString: Untagged
@@ -2927,6 +2933,7 @@ GameObject:
   - component: {fileID: 1881427694}
   - component: {fileID: 1881427693}
   - component: {fileID: 1881427692}
+  - component: {fileID: 9057500000000000130}
   m_Layer: 0
   m_Name: Discovery BC - glazed envelope
   m_TagString: Untagged
@@ -3130,6 +3137,7 @@ GameObject:
   - component: {fileID: 1921622130}
   - component: {fileID: 1921622129}
   - component: {fileID: 1921622128}
+  - component: {fileID: 9057900001921622126}
   m_Layer: 0
   m_Name: Plaza waterfront - provisional floating stage
   m_TagString: Untagged
@@ -4941,3 +4949,123 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d5d93a958ec425e956176617fe2f336, type: 3}
   m_Name:
   m_EditorClassIdentifier:
+--- !u!114 &9057500000000000048
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 925116890}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Plaza of Nations"
+  description:
+  viewingDistance: 90
+--- !u!114 &9057500000000000073
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1241272470}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Discovery BC"
+  description: "Visitors entered through a transplanted temperate rainforest before exploring exhibits about British Columbia’s natural history."
+  viewingDistance: 90
+--- !u!114 &9057500000000000092
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1620679478}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Discovery BC"
+  description: "Visitors entered through a transplanted temperate rainforest before exploring exhibits about British Columbia’s natural history."
+  viewingDistance: 90
+--- !u!114 &9057500000000000097
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1680921250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Discovery BC"
+  description: "Visitors entered through a transplanted temperate rainforest before exploring exhibits about British Columbia’s natural history."
+  viewingDistance: 90
+--- !u!114 &9057500000000000102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1706511294}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Discovery BC"
+  description: "Visitors entered through a transplanted temperate rainforest before exploring exhibits about British Columbia’s natural history."
+  viewingDistance: 90
+--- !u!114 &9057500000000000111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1784415599}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Discovery BC"
+  description: "Visitors entered through a transplanted temperate rainforest before exploring exhibits about British Columbia’s natural history."
+  viewingDistance: 90
+--- !u!114 &9057500000000000130
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1881427690}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Discovery BC"
+  description: "Visitors entered through a transplanted temperate rainforest before exploring exhibits about British Columbia’s natural history."
+  viewingDistance: 90
+--- !u!114 &9057900001921622126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1921622126}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  displayName: "Floating Stage"
+  description: "During Expo 86, this floating stage hosted the Loggers’ Sports Show. Today, it’s the Plaza of Nations ferry stop for Aquabus and False Creek Ferries."
+  viewingDistance: 90

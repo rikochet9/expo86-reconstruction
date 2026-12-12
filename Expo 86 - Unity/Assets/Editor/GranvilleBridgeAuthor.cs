@@ -59,21 +59,30 @@ public static class GranvilleBridgeAuthor
             South(979, 507, 17), South(992, 433, 11), South(993, 376, 7)
         };
         Vector3[] pacific = PacificStreet();
+        Vector3[] eastLoopPoints = {
+            Merge(north, EastLoopMerge), North(309, 803, 13.6f), North(319, 802, 13.1f),
+            North(333, 809, 12.4f), North(345, 820, 11.2f), North(353, 832, 10), North(358, 847, 8.7f),
+            North(358, 862, 7.4f), North(351, 875, 6.1f), North(341, 885, 4.9f),
+            North(329, 891, 3.8f), North(315, 895, 2.7f), North(303, 896, 1.55f),
+            North(292, 891, .45f), PacificLane(pacific, EastLoopStreet)
+        };
         Road(deck, roadway, truss, piers, north, DeckWidth, true,
             new[] { WestLoopMerge, EastLoopMerge, HoweMerge, SeymourMerge }, streetBelow: pacific);
         Road(deck, roadway, truss, piers, new[] { north[^1], crossingEnd }, DeckWidth, false);
         Road(deck, roadway, truss, piers, south, DeckWidth, true);
 
+        // Keep the traced alignment and end grades. The provisional profile
+        // carries Seymour's deck and girders above the east loop.
         Vector3[] seymour = ApproachRamp(north, SeymourMerge, new[] {
-            North(207, 949, 21), North(266, 918, 17), North(314, 899, 14),
-            North(359, 871, 11), North(394, 839, 8), North(431, 803, 5), North(455, 778, 3)
+            North(207, 949, 21), North(266, 918, 20), North(314, 899, 19),
+            North(359, 871, 15.5f), North(394, 839, 12), North(431, 803, 7), North(455, 778, 3)
         });
         Vector3[] howe = ApproachRamp(north, HoweMerge, new[] {
             North(151, 903, 21), North(166, 847, 17), North(177, 801, 15),
             North(188, 763, 12), North(207, 730, 9), North(233, 702, 6), North(263, 668, 3)
         });
         Road(deck, seymourRoad, truss, piers, seymour, RampWidth, true,
-            freeEnds: true, streetBelow: pacific, approachSide: SeymourMerge.Side);
+            freeEnds: true, streetBelow: pacific, approachSide: SeymourMerge.Side, crossingBelow: eastLoopPoints);
         Road(deck, howeRoad, truss, piers, howe, RampWidth, true,
             freeEnds: true, streetBelow: pacific, approachSide: HoweMerge.Side);
 
@@ -85,13 +94,7 @@ public static class GranvilleBridgeAuthor
             North(195, 773, 2.6f), North(194, 786, 1.7f), North(196, 797, 1.0f),
             North(201, 807, .45f), PacificLane(pacific, WestLoopStreet)
         }, RampWidth, true, freeEnds: true, streetBelow: pacific);
-        Road(deck, eastLoop, truss, piers, new[] {
-            Merge(north, EastLoopMerge), North(309, 803, 13.6f), North(319, 802, 13.1f),
-            North(333, 809, 12.4f), North(345, 820, 11.2f), North(353, 832, 10), North(358, 847, 8.7f),
-            North(358, 862, 7.4f), North(351, 875, 6.1f), North(341, 885, 4.9f),
-            North(329, 891, 3.8f), North(315, 895, 2.7f), North(303, 896, 1.55f),
-            North(292, 891, .45f), PacificLane(pacific, EastLoopStreet)
-        }, RampWidth, true, freeEnds: true, streetBelow: pacific);
+        Road(deck, eastLoop, truss, piers, eastLoopPoints, RampWidth, true, freeEnds: true, streetBelow: pacific);
 
         MarineTruss(truss, piers, north[^1], crossingEnd);
 
@@ -115,11 +118,69 @@ public static class GranvilleBridgeAuthor
             MaterialAt("Waterfront/CentreStructure.mat"));
         NorthBank(ground, street, frontage, pacific);
 
-        var parts = new[] { deck, roadway, howeRoad, seymourRoad, westLoop, eastLoop, truss, piers, ground, creek, street, frontage };
+        var inlandRoads = new Pieces(root, "Granville north approaches to Davie Street", MaterialAt("Waterfront/CentreBase.mat"));
+        var inlandBanks = new Pieces(root, "Granville north approach embankments", concrete);
+        NorthStreetConnections(inlandRoads, inlandBanks, north, howe, seymour);
+
+        var parts = new[] { deck, roadway, howeRoad, seymourRoad, westLoop, eastLoop, truss, piers, ground, creek, street, frontage,
+            inlandRoads, inlandBanks };
 
         foreach (var part in parts) part.SaveMesh(MeshPath);
         TransportPrefabAuthor.Save(root, PrefabPath);
         AssetDatabase.SaveAssetIfDirty(AssetDatabase.GUIDFromAssetPath(MeshPath));
+    }
+
+    static void NorthStreetConnections(Pieces asphalt, Pieces banks, Vector3[] granville, Vector3[] howe, Vector3[] seymour)
+    {
+        // Native frame 152 picks. The last point overlaps the existing West Gate Davie mesh.
+        const float streetHeight = .071f; // Clears the existing Davie asphalt by 4 mm in the overlap.
+        const float davieHalfWidth = 4.8f;
+        Vector3 davieWest = North(415, 523, streetHeight);
+        Vector3 davieEast = North(644, 753, streetHeight);
+        Vector3 davieSide = Across(davieWest, davieEast) * davieHalfWidth;
+        Vector3 davieStart = davieWest - (davieEast - davieWest).normalized * 4.5f;
+        asphalt.Quad(davieStart - davieSide, davieEast - davieSide, davieEast + davieSide, davieStart + davieSide);
+
+        ConnectNorthStreet(asphalt, banks, howe[^1], howe[^1] - howe[^2], RampWidth, 4.5f,
+            North(306, 628, 1.1f), North(348, 588, streetHeight), davieWest, davieSide);
+        ConnectNorthStreet(asphalt, banks, granville[0], granville[0] - granville[1], DeckWidth, 8.5f,
+            North(412, 673, 3.1f), North(452, 634, streetHeight),
+            Vector3.Lerp(davieWest, davieEast, (490f - 415) / (644 - 415)), davieSide);
+        ConnectNorthStreet(asphalt, banks, seymour[^1], seymour[^1] - seymour[^2], RampWidth, 4.5f,
+            North(486, 748, 1.35f), North(518, 720, streetHeight),
+            Vector3.Lerp(davieWest, davieEast, (565f - 415) / (644 - 415)), davieSide);
+    }
+
+    static void ConnectNorthStreet(Pieces asphalt, Pieces banks, Vector3 deckEnd, Vector3 deckDirection,
+        float deckWidth, float streetHalfWidth, Vector3 slopeEnd, Vector3 levelPoint, Vector3 crossing, Vector3 davieSide)
+    {
+        // End at the edge of Davie on the same grade. Match the original asphalt width at the bridge.
+        Vector3 nearSide = Vector3.Dot(davieSide, levelPoint - crossing) > 0 ? davieSide : -davieSide;
+        Vector3 start = deckEnd + Vector3.up * .045f;
+        Vector3 finish = crossing + nearSide;
+        Vector3[] points = { start, slopeEnd, levelPoint, finish };
+        Vector3 left = Vector3.Cross(Vector3.up, deckDirection).normalized * (deckWidth / 2 - 1.25f);
+        for (int i = 1; i < points.Length; i++)
+        {
+            Vector3 next = i == points.Length - 1
+                ? Vector3.Cross(Vector3.up, nearSide).normalized * streetHalfWidth
+                : RoadEdge(points, i, streetHalfWidth);
+            if (Vector3.Dot(left, next) < 0) next = -next;
+            Vector3 a = points[i - 1], b = points[i];
+            asphalt.Quad(a - left, b - next, b + next, a + left);
+            // The shallow fill meets the study ground underneath each approach.
+            foreach (float side in new[] { -1f, 1f })
+            {
+                Vector3 edgeA = a + left * side - Vector3.up * .025f;
+                Vector3 edgeB = b + next * side - Vector3.up * .025f;
+                Vector3 toeA = edgeA + left.normalized * side * Mathf.Max(0, a.y) * 1.3f;
+                Vector3 toeB = edgeB + next.normalized * side * Mathf.Max(0, b.y) * 1.3f;
+                toeA.y = toeB.y = -.2f;
+                if (side < 0) banks.Quad(edgeA, edgeB, toeB, toeA);
+                else banks.Quad(toeA, toeB, edgeB, edgeA);
+            }
+            left = next;
+        }
     }
 
     static Material MaterialAt(string relativePath)
@@ -173,7 +234,7 @@ public static class GranvilleBridgeAuthor
 
     static void Road(Pieces deck, Pieces roadway, Pieces girders, Pieces piers, Vector3[] points,
         float width, bool supports, (int Segment, float Along, int Side)[] merges = null,
-        bool freeEnds = false, Vector3[] streetBelow = null, int approachSide = 0)
+        bool freeEnds = false, Vector3[] streetBelow = null, int approachSide = 0, Vector3[] crossingBelow = null)
     {
         const float approachPierSpacing = 28;
         float distance = 0;
@@ -209,7 +270,8 @@ public static class GranvilleBridgeAuthor
                 {
                     float t = (nextSupport - distance) / length;
                     Vector3 top = Vector3.Lerp(start, end, t) - Vector3.up * 2.3f;
-                    if (top.y > 2 && ClearOfStreet(top, side, width * .76f, 1.6f, streetBelow))
+                    if (top.y > 2 && ClearOfStreet(top, side, width * .76f, 1.6f, streetBelow)
+                        && (crossingBelow == null || ClearOfStreet(top, side, width * .76f, 1.6f, crossingBelow, RampWidth / 2)))
                         Pier(piers, top, side, width * .76f, 1.6f);
                     nextSupport += approachPierSpacing;
                 }
@@ -234,9 +296,10 @@ public static class GranvilleBridgeAuthor
         }
     }
 
-    static bool ClearOfStreet(Vector3 top, Vector3 side, float width, float thickness, Vector3[] street)
+    static bool ClearOfStreet(Vector3 top, Vector3 side, float width, float thickness, Vector3[] street,
+        float halfWidth = 0)
     {
-        float clearance = PacificHalfWidth + thickness;
+        float clearance = (halfWidth > 0 ? halfWidth : PacificHalfWidth) + thickness;
         foreach (float offset in new[] { -.34f, .34f })
         {
             Vector3 column = top + side * (width * offset);
@@ -326,7 +389,8 @@ public static class GranvilleBridgeAuthor
         // Low roof masses only in the built lots visible on the inland side of the bend.
         Roof(frontage, 389, 867, 406, 847, 17, 5);
         Roof(frontage, 408, 887, 432, 860, 16, 5);
-        Roof(frontage, 427, 908, 452, 879, 20, 6);
+        // Frame 152 separates this roof from the two buildings farther south along Richards.
+        Roof(frontage, 439, 883, 452, 870, 14, 6);
     }
 
     static void Roof(Pieces frontage, float x0, float z0, float x1, float z1, float width, float height)

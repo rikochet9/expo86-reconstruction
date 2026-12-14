@@ -8,7 +8,7 @@ This is an open-source recreation of the Expo 86 fairgrounds in Unity. I wanted 
 
 *Historical photo by Symphony Girl. [Original photo](https://commons.wikimedia.org/wiki/File:Hwy86-2.jpeg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)*
 
-![Swiss Pavilion giant watch at Expo 86 (left) and in Unity (right)](Screenshots/Referenced/SwissWatchComparison.jpg)
+![Swiss Pavilion giant watch at Expo 86 (left) and in Unity (right)](Screenshots/Referenced/SwissWatchAndPassingMonorail.jpg)
 
 *Historical photo by Jerrye and Roy Klotz, cropped. [Original photo](https://commons.wikimedia.org/wiki/File:SWITZERLAND_PAVILION_AT_EXPO_86,_VANCOUVER,_B.C..jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)*
 

@@ -16,7 +16,9 @@ This is an open-source recreation of the Expo 86 fairgrounds in Unity. I wanted 
 
 The entire fairgrounds and its six zones are currently modeled to various levels of detail from graybox to low-poly. I also modeled large areas around the fairgrounds to give its location context.
 
-My main references for building placements were the July 1986 aerial photos from GeoBC’s [collection](https://a100.gov.bc.ca/pub/wimsi/) (roll BC86039, [frame 148](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_148_thumb.jpg) and [frame 149](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_149_thumb.jpg)) and the [Expo 86 Official Site Map](https://www.worldsfairphotos.com/expo86/booklets/official-site-map.pdf).
+I based the 3D models of the pavilions, rides, and exhibits on photos of Expo 86 that I found online.
+
+My main references for building placements were the July 1986 aerial photos from GeoBC’s [collection](https://a100.gov.bc.ca/pub/wimsi/) ([east](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_149_thumb.jpg), [central](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_150_thumb.jpg), [west](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_188_thumb.jpg)) and the [Expo 86 Official Site Map](https://www.worldsfairphotos.com/expo86/booklets/official-site-map.pdf).
 
 ![General Motors Pavilion on the waterfront](Screenshots/Referenced/GeneralMotorsPavilion.jpg)
 

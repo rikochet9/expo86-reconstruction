@@ -1,8 +1,7 @@
 # Contributing to Expo 86
 
-Historical corrections, measurements, models and code are welcome. For a
-correction, open an issue with the location, what appears wrong, and a dated
-source. A catalogue link and page or frame number are enough to get started.
+Pick a part of Expo 86 you’d like to bring to life. If you want ideas, the
+[README](README.md#contribute) lists a few places to start.
 
 ## Document the evidence
 

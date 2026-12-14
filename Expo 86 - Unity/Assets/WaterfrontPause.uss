@@ -22,13 +22,26 @@
     font-size: 15px;
 }
 
-#pavilion-card.with-speed-boost {
+#pavilion-card.with-speed-control {
     margin-bottom: 8px;
 }
 
 #pavilion-card #pavilion-name {
     font-size: 18px;
     -unity-font-style: bold;
+}
+
+#ride-speed-hint {
+    display: none;
+    height: 38px;
+    margin: 0;
+    padding: 0 12px;
+    background-color: rgb(16, 35, 51);
+    border-left-width: 3px;
+    border-left-color: rgb(73, 211, 207);
+    color: rgb(244, 249, 251);
+    font-size: 15px;
+    -unity-text-align: middle-left;
 }
 
 #speed-boost {
@@ -92,13 +105,15 @@ Button {
     padding: 0;
     -unity-text-align: middle-left;
 }
-#controls #controls-title {
+#controls #controls-title,
+#options-title {
     font-size: 22px;
     -unity-font-style: bold;
     -unity-text-align: middle-center;
     margin-bottom: 12px;
 }
-#controls .binding {
+#controls .binding,
+#options .binding {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
@@ -111,6 +126,52 @@ Button {
     color: rgb(104, 226, 219);
     -unity-text-align: middle-right;
 }
+#options Label {
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+#options #options-title { margin-bottom: 12px; }
+#transport-speed-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 3px;
+    padding: 4px 0 8px;
+}
+#options #transport-speed-label {
+    font-size: 16px;
+    margin-right: 12px;
+    -unity-text-align: middle-left;
+}
+#transport-speed-stepper {
+    flex-direction: row;
+    flex-shrink: 0;
+    align-items: center;
+}
+#transport-speed-stepper Button {
+    width: 44px;
+    margin: 0;
+    padding: 0;
+    font-size: 24px;
+}
+#transport-speed-stepper #transport-speed-value {
+    width: 108px;
+    height: 44px;
+    font-size: 16px;
+    -unity-text-align: middle-center;
+}
+#transport-limits { margin-top: 16px; }
+#options #transport-limits-title {
+    margin: 0 3px 4px;
+    font-size: 16px;
+    -unity-font-style: bold;
+}
+#transport-limits .binding Label { font-size: 16px; }
+#options .transport-limit-value {
+    color: rgb(104, 226, 219);
+    -unity-text-align: middle-right;
+}
 #back { margin-top: 12px; }
 Button:hover, Button:focus {
     color: rgb(9, 28, 39);
@@ -118,6 +179,7 @@ Button:hover, Button:focus {
 }
 
 #card.map-open { width: 718px; }
+#card.options-open { width: 408px; }
 #site-map {
     margin: 3px 3px 12px 3px;
     height: 306px;

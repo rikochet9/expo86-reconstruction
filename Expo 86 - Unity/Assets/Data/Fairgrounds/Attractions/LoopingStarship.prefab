@@ -105,7 +105,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 881860450010}
-  m_Mesh: {fileID: 8442705411888426580, guid: 08a5ebe96964f8944bbbf617a0c80d35, type: 2}
+  m_Mesh: {fileID: 8442705411888426580, guid: 46c7e32877db5c41bfc532d1b82f8bb1, type: 2}
 --- !u!64 &881860450014
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -127,7 +127,7 @@ MeshCollider:
   serializedVersion: 5
   m_Convex: 0
   m_CookingOptions: 30
-  m_Mesh: {fileID: 8442705411888426580, guid: 08a5ebe96964f8944bbbf617a0c80d35, type: 2}
+  m_Mesh: {fileID: 8442705411888426580, guid: 46c7e32877db5c41bfc532d1b82f8bb1, type: 2}
 --- !u!1 &881860495000
 GameObject:
   m_ObjectHideFlags: 0
@@ -229,7 +229,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 881860495000}
-  m_Mesh: {fileID: 8850993700515978408, guid: 08a5ebe96964f8944bbbf617a0c80d35, type: 2}
+  m_Mesh: {fileID: 8850993700515978408, guid: 46c7e32877db5c41bfc532d1b82f8bb1, type: 2}
 --- !u!114 &881860495004
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -323,5 +323,5 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   displayName: "Looping Starship"
-  description:
+  description: "Up to 50 riders swung through a full loop in a shuttle-shaped cabin and felt briefly weightless at the top."
   viewingDistance: 90

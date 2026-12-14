@@ -1,0 +1,497 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8401759099005540357
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5889804652559539862}
+  - component: {fileID: 8989131975118426565}
+  m_Layer: 0
+  m_Name: ExpoFerryFleet
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5889804652559539862
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8401759099005540357}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6574306212386292462}
+  - {fileID: 4004984832081693602}
+  - {fileID: 6470020264436969784}
+  - {fileID: 1696550532435248411}
+  - {fileID: 4671360021636640011}
+  - {fileID: 2705984644877438075}
+  - {fileID: 3082686591015937008}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8989131975118426565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8401759099005540357}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ce717f0716e4ddc9076bc0150137306, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ExpoFerryFleet
+  ferries:
+  - {fileID: 6574306212386292462}
+  - {fileID: 4004984832081693602}
+  - {fileID: 6470020264436969784}
+  - {fileID: 1696550532435248411}
+  - {fileID: 4671360021636640011}
+  - {fileID: 2705984644877438075}
+  - {fileID: 3082686591015937008}
+  cruiseSpeed: 6
+  stopSeconds: 12
+--- !u!1001 &4166556996496305282
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5889804652559539862}
+    m_Modifications:
+    - target: {fileID: 100000, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_Name
+      value: Expo ferry 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -54.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.58
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -49.85
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+--- !u!4 &6574306212386292462 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+  m_PrefabInstance: {fileID: 4166556996496305282}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4261553201219723092
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5889804652559539862}
+    m_Modifications:
+    - target: {fileID: 100000, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_Name
+      value: Expo ferry 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -969.6028
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.58
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -141.488571
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9146477
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.404251873
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 312.311491
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+--- !u!4 &6470020264436969784 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+  m_PrefabInstance: {fileID: 4261553201219723092}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6159417220955366862
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5889804652559539862}
+    m_Modifications:
+    - target: {fileID: 6583579609193737952, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_Name
+      value: Expo ferry 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -194.984528
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -40.8077469
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7083419
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7058695
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 270.200335
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+--- !u!4 &4004984832081693602 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+  m_PrefabInstance: {fileID: 6159417220955366862}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4734282228134284794
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5889804652559539862}
+    m_Modifications:
+    - target: {fileID: 6583579609193737952, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_Name
+      value: Expo ferry 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1143.51453
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -265.705536
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5582348
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.829683065
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 247.867617
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+--- !u!4 &1696550532435248411 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+  m_PrefabInstance: {fileID: 4734282228134284794}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4722571890110730302
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5889804652559539862}
+    m_Modifications:
+    - target: {fileID: 100000, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_Name
+      value: Expo ferry 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1830.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.58
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -243.34
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.918791234
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.39474386
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 46.4999993
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+--- !u!4 &4671360021636640011 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+  m_PrefabInstance: {fileID: 4722571890110730302}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4436414210326081164
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5889804652559539862}
+    m_Modifications:
+    - target: {fileID: 6583579609193737952, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_Name
+      value: Expo ferry 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1279.77527
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -277.77533
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7954982
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.605955958
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 74.5953262
+      objectReference: {fileID: 0}
+    - target: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+--- !u!4 &2705984644877438075 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7128693707455950444, guid: cdda69543ce413444bec1da5a4a722fd, type: 3}
+  m_PrefabInstance: {fileID: 4436414210326081164}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1077834938990540583
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5889804652559539862}
+    m_Modifications:
+    - target: {fileID: 100000, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_Name
+      value: Expo ferry 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -897.779663
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.58
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -71.24422
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.738408864
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6743533
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 84.8078995
+      objectReference: {fileID: 0}
+    - target: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+--- !u!4 &3082686591015937008 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 100001, guid: f4098d925cab4bd3bc508e7762b674ee, type: 3}
+  m_PrefabInstance: {fileID: 1077834938990540583}
+  m_PrefabAsset: {fileID: 0}

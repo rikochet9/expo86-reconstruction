@@ -1332,6 +1332,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  displayName: "Swiss Pavilion"
+  displayName: "Giant Swatch"
   description: "A giant Swatch stood outside with working hands."
   viewingDistance: 140
+  lookAtMeshes:
+  - {fileID: 5185558558707899309}
+  - {fileID: 1303779003032317098}
+  - {fileID: 7715869826238151141}
+  - {fileID: 6472273886750874762}
+  - {fileID: 7316001785708774742}
+  - {fileID: 8679317178572206945}
+  - {fileID: 740079678366060688}
+  - {fileID: 3043082778262339913}
+  - {fileID: 2719021208056429974}
+  - {fileID: 2729225813735834351}

@@ -75,6 +75,8 @@ public sealed class MonorailCar : MonoBehaviour
     float wait, opening = 1, distance, speed;
     bool travelling;
     DoorRetry doorRetry;
+    BoardingDeparture boarding;
+    ExpoFirstPersonController explorer;
 
     void Awake()
     {
@@ -83,6 +85,7 @@ public sealed class MonorailCar : MonoBehaviour
             enabled = false;
             return;
         }
+        if (passenger) explorer = passenger.GetComponent<ExpoFirstPersonController>();
         ResetService();
         foreach (var coach in coaches)
             MovingFloor.TrackExterior(coach.body, coach.floor);
@@ -97,6 +100,7 @@ public sealed class MonorailCar : MonoBehaviour
         distance = speed = 0;
         travelling = false;
         doorRetry = default;
+        boarding = default;
         opening = 1;
         wait = dwell;
         if (!route.IsCircuit) return;
@@ -184,6 +188,21 @@ public sealed class MonorailCar : MonoBehaviour
         if (!travelling)
         {
             int side = BoardingSide();
+            if (wait > 0 && side != 0 && explorer && passenger.enabled && passenger.isGrounded)
+            {
+                var floor = explorer.GroundedMovingFloor;
+                bool inside = false;
+                foreach (var coach in coaches)
+                    inside |= floor && floor == coach.floor;
+                foreach (var connection in connections)
+                    inside |= floor && floor == connection.deck;
+                if (boarding.Advance(!inside, inside && opening == 1f && !DoorBlocked(side, 0f), dt))
+                    wait = 0f;
+            }
+            else
+            {
+                boarding.Advance(false, false, dt);
+            }
             opening = doorRetry.Advance(opening, wait > 0, dt, 1f,
                 next => side != 0 && DoorBlocked(side, next));
             if (opening == 1) wait -= dt;
@@ -196,14 +215,16 @@ public sealed class MonorailCar : MonoBehaviour
             float leg = LegLength();
             float remaining = Mathf.Min(leg - distance, freeTrack);
             float target = Mathf.Min(topSpeed, Mathf.Sqrt(2 * acceleration * remaining));
-            speed = Mathf.MoveTowards(speed, target, acceleration * dt);
-            distance += Mathf.Min(speed * dt, freeTrack);
+            float travelTime = dt * TransportationSettings.SpeedMultiplier;
+            speed = Mathf.MoveTowards(speed, target, acceleration * travelTime);
+            distance += Mathf.Min(speed * travelTime, freeTrack);
             if (distance >= leg)
             {
                 stop = next;
                 travelling = false;
                 distance = speed = 0;
                 wait = dwell;
+                boarding = default;
             }
             Place(route.StopDistance(stop) + distance);
         }

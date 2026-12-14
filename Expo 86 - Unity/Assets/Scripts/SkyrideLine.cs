@@ -15,9 +15,9 @@ public sealed class SkyrideLine : MonoBehaviour
     const float LeafTravel = .72f;
     const float LeafHalfWidth = .35f;
     const float DoorOffset = .12f;
-    float[] openings;
-    DoorRetry[] doorRetries;
+
     Transform[] leftLeaves, rightLeaves;
+    float[] doorOpenings;
     CharacterController passenger;
     float stationEnd;
     float[] times, speeds;
@@ -49,23 +49,14 @@ public sealed class SkyrideLine : MonoBehaviour
         stationEnd = end;
         times = new float[path.Length + 1];
         speeds = new float[times.Length];
-        for (int i = 0; i <= path.Length; i++)
-        {
-            var p = path[i % path.Length];
-            float clear = Mathf.Min(p.z, end - p.z) - 14f;
-            float t = Mathf.Clamp01(clear / transition);
-            speeds[i] = Mathf.Sqrt(Mathf.Lerp(stationSpeed * stationSpeed, lineSpeed * lineSpeed, t));
-            if (i == 0) continue;
-            float distance = Vector3.Distance(path[i - 1], p);
-            times[i] = times[i - 1] + 2f * distance / (speeds[i - 1] + speeds[i]);
-        }
+        BuildTiming();
         clock = 0;
         if (WalkInBoarding)
         {
-            openings = new float[cabins.Length];
-            doorRetries = new DoorRetry[cabins.Length];
+
             leftLeaves = new Transform[cabins.Length];
             rightLeaves = new Transform[cabins.Length];
+            doorOpenings = new float[cabins.Length];
             for (int i = 0; i < cabins.Length; i++)
             {
                 if (!walkInDoors[i]) continue;
@@ -80,6 +71,23 @@ public sealed class SkyrideLine : MonoBehaviour
         }
         Advance(0);
     }
+
+    void BuildTiming()
+    {
+        for (int i = 0; i <= path.Length; i++)
+        {
+            var p = path[i % path.Length];
+            float clear = DistanceFromTerminal(p);
+            float blend = Mathf.Clamp01((clear - 14f) / transition);
+            speeds[i] = Mathf.Sqrt(Mathf.Lerp(stationSpeed * stationSpeed,
+                lineSpeed * lineSpeed, blend));
+            if (i == 0) continue;
+            float distance = Vector3.Distance(path[i - 1], p);
+            times[i] = times[i - 1] + 2f * distance / (speeds[i - 1] + speeds[i]);
+        }
+    }
+
+    float DistanceFromTerminal(Vector3 point) => Mathf.Min(point.z, stationEnd - point.z);
 
     // Only the level, slow section inside each shelter is a boarding area.
     internal int Station(Transform cabin)
@@ -108,22 +116,9 @@ public sealed class SkyrideLine : MonoBehaviour
 
     public void Advance(float seconds)
     {
-        double requestedClock = (clock + seconds) % Period;
-        double nextClock = requestedClock;
-        if (WalkInBoarding)
-        {
-            bool hold = false;
-            for (int i = 0; i < cabins.Length; i++)
-            {
-                if (!HasPlugDoor(i)) continue;
-                var next = Sample((float)nextClock + i * Period / cabins.Length);
-                if (DoorOpen(next) || openings[i] <= 0f) continue;
-                if (!AtPlatform(next))
-                    hold = true;
-            }
-            if (hold) nextClock = clock;
-        }
-        clock = nextClock;
+        // Apply the rate to the whole line so neither terminals nor door holds can compress cabin spacing.
+        double travelTime = (double)seconds * TransportationSettings.SpeedMultiplier;
+        clock = (clock + travelTime) % Period;
         for (int i = 0; i < cabins.Length; i++)
         {
             var cabin = cabins[i];
@@ -137,23 +132,22 @@ public sealed class SkyrideLine : MonoBehaviour
             {
                 if (HasPlugDoor(i))
                 {
-                    var requestedPosition = Sample((float)requestedClock + i * Period / cabins.Length);
-                    bool open = AtPlatform(position) && DoorOpen(requestedPosition);
-                    if (seconds <= 0f)
-                        openings[i] = open ? 1f : 0f;
-                    else if (openings[i] > 0f || open)
-                        openings[i] = doorRetries[i].Advance(openings[i], open, seconds, DoorSeconds,
-                            next => AtPlatform(position) && DoorwayOccupied(i, next));
-                    float progress = openings[i];
-                    // The patent shows simultaneous outward and sideways travel.
-                    float travel = Mathf.SmoothStep(0f, LeafTravel, progress);
-                    float offset = DoorOffset * Mathf.Sin(progress * Mathf.PI * .5f);
+                    float requestedOpening = DoorOpening(t, position);
+                    float previousOpening = doorOpenings[i];
+                    float opening = requestedOpening >= previousOpening || seconds <= 0f
+                        ? requestedOpening
+                        : Mathf.MoveTowards(previousOpening, requestedOpening, (float)(travelTime / DoorSeconds));
+                    if (opening < previousOpening && DoorwayOccupied(i, opening))
+                        opening = previousOpening;
+                    doorOpenings[i] = opening;
+                    float travel = LeafDisplacement(opening);
+                    float offset = LeafOffset(opening);
                     leftLeaves[i].localPosition = new Vector3(offset, 0f, -LeafHalfWidth - travel);
                     rightLeaves[i].localPosition = new Vector3(offset, 0f, LeafHalfWidth + travel);
                 }
                 else
                 {
-                    walkInDoors[i].gameObject.SetActive(!DoorOpen(position));
+                    walkInDoors[i].gameObject.SetActive(!AtPlatform(position));
                 }
             }
         }
@@ -163,15 +157,38 @@ public sealed class SkyrideLine : MonoBehaviour
 
     bool HasPlugDoor(int index) => leftLeaves[index] && rightLeaves[index];
 
-    bool DoorwayOccupied(int index, float progress)
+    float DoorOpening(float time, Vector3 position)
+    {
+        if (AtPlatform(position)) return 1f;
+
+        // Find the nearby platform boundary in cable time so each transition takes
+        // the same time at every line speed, including across the loop seam.
+        float direction;
+        if (AtPlatform(Sample(time + DoorSeconds))) direction = 1f;
+        else if (AtPlatform(Sample(time - DoorSeconds))) direction = -1f;
+        else return 0f;
+
+        float outside = 0f, inside = DoorSeconds;
+        for (int i = 0; i < 12; i++)
+        {
+            float offset = (outside + inside) * .5f;
+            if (AtPlatform(Sample(time + direction * offset))) inside = offset;
+            else outside = offset;
+        }
+        return 1f - inside / DoorSeconds;
+    }
+
+    static float LeafDisplacement(float opening) => Mathf.SmoothStep(0f, LeafTravel, opening);
+    static float LeafOffset(float opening) => DoorOffset * Mathf.Sin(opening * Mathf.PI * .5f);
+
+    bool DoorwayOccupied(int index, float opening)
     {
         if (!passenger || !passenger.enabled) return false;
         var door = walkInDoors[index];
         var center = door.InverseTransformPoint(passenger.transform.TransformPoint(passenger.center));
-        float offset = DoorOffset * Mathf.Sin(progress * Mathf.PI * .5f);
-        float travel = Mathf.SmoothStep(0f, LeafTravel, progress);
-        center -= new Vector3(offset, -2.2f, 0f);
-        return DoorRetry.TouchesLeaves(passenger, center, .045f, 1.055f, 2f * LeafHalfWidth, travel);
+        center -= new Vector3(LeafOffset(opening), -2.2f, 0f);
+        return DoorRetry.TouchesLeaves(passenger, center, .045f, 1.055f, 2f * LeafHalfWidth,
+            LeafDisplacement(opening));
     }
 
     bool AtPlatform(Vector3 position)
@@ -180,11 +197,6 @@ public sealed class SkyrideLine : MonoBehaviour
         return distance >= 3.55f && distance <= 13.45f && Mathf.Abs(position.x) > 2.55f;
     }
 
-    bool DoorOpen(Vector3 position)
-    {
-        float distance = Mathf.Min(position.z, stationEnd - position.z);
-        return distance >= 4.2f && distance <= 12.8f && Mathf.Abs(position.x) > 2.55f;
-    }
 
     Vector3 Sample(float time)
     {

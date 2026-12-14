@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UIElements;
@@ -13,7 +14,7 @@ public sealed class WaterfrontPause : MonoBehaviour
     ExpoFirstPersonController player;
     WaterfrontReturn recovery;
     PanelSettings panel;
-    VisualElement shade, main, list, controls, stops, speedBoost;
+    VisualElement shade, main, list, controls, options, stops, speedBoost;
     VisualElement card;
     readonly System.Collections.Generic.List<Destination> targets = new();
     Destination hoveredPin, focusedPin, pressed;
@@ -38,13 +39,15 @@ public sealed class WaterfrontPause : MonoBehaviour
             return mask.GetPixel(x, mask.height - 1 - y).a;
         }
     }
-    Label interactionPrompt;
+    Label interactionPrompt, rideSpeedHint;
     Camera pavilionView;
     VisualElement pavilionCard;
     Label pavilionName, pavilionDescription;
     PavilionIdentity viewedPavilion;
     float pavilionLookStarted;
     const float PavilionLookDelay = 0.25f;
+    const float RideSpeedHintDelay = 3f;
+    float rideStarted = -1f;
     const float PavilionRayDistance = 160f;
     float previousScale;
     float scaleBeforeBoost;
@@ -71,6 +74,7 @@ public sealed class WaterfrontPause : MonoBehaviour
         shade = root.Q("shade");
         shade.style.display = DisplayStyle.None;
         speedBoost = root.Q("speed-boost");
+        rideSpeedHint = root.Q<Label>("ride-speed-hint");
         if (speedBoost != null) speedBoost.style.display = DisplayStyle.None;
         interactionPrompt = root.Q<Label>("interaction-prompt");
         pavilionView = GetComponentInChildren<Camera>();
@@ -82,6 +86,8 @@ public sealed class WaterfrontPause : MonoBehaviour
         list = root.Q("list");
         controls = list.Q("controls");
         stops = list.Q("stops");
+        options = list.Q("options");
+        BindOptions();
         main.Q<Button>("resume").clicked += Resume;
         main.Q<Button>("show-controls").clicked += () => ShowPage(controls);
         list.Q<Button>("back").clicked += () => ShowPage(main);
@@ -104,6 +110,56 @@ public sealed class WaterfrontPause : MonoBehaviour
             }
             if (map != null) BindMap(map);
         }
+    }
+
+    void BindOptions()
+    {
+        var down = options.Q<Button>("transport-speed-down");
+        var up = options.Q<Button>("transport-speed-up");
+        var value = options.Q<Label>("transport-speed-value");
+        var limits = options.Q("transport-limits");
+        var monorail = limits.Q<Label>("monorail-speed-limit");
+        var skytrain = limits.Q<Label>("skytrain-speed-limit");
+        var hsst = limits.Q<Label>("hsst-speed-limit");
+        var skyride = limits.Q<Label>("skyride-speed-limit");
+        var ferry = limits.Q<Label>("ferry-speed-limit");
+
+        void Refresh()
+        {
+            int multiplier = TransportationSettings.SpeedMultiplier;
+            value.text = multiplier == TransportationSettings.DefaultSpeedMultiplier
+                ? $"{multiplier}x (Default)"
+                : $"{multiplier}x";
+            down.SetEnabled(multiplier > 1);
+            up.SetEnabled(TransportationSettings.CanIncreaseSpeed);
+
+            bool hasLimits = SetSpeedLimit<MonorailCar>(monorail, multiplier, car => car.topSpeed);
+            hasLimits |= SetSpeedLimit<SkyTrainService>(skytrain, multiplier,
+                train => train.stadiumShuttle ? 0f : train.cruise);
+            hasLimits |= SetSpeedLimit<HSSTShuttle>(hsst, multiplier, _ => HSSTShuttle.TopSpeed);
+            hasLimits |= SetSpeedLimit<SkyrideLine>(skyride, multiplier, line => line.lineSpeed);
+            hasLimits |= SetSpeedLimit<ExpoFerryFleet>(ferry, multiplier, fleet => fleet.CruiseSpeed);
+            limits.style.display = hasLimits ? DisplayStyle.Flex : DisplayStyle.None;
+        }
+
+        down.clicked += () => { TransportationSettings.ChangeSpeed(false); Refresh(); };
+        up.clicked += () => { TransportationSettings.ChangeSpeed(true); Refresh(); };
+        main.Q<Button>("show-options").clicked += () => { Refresh(); ShowPage(options); };
+    }
+
+    static bool SetSpeedLimit<T>(Label value, int multiplier, Func<T, float> getSpeed) where T : MonoBehaviour
+    {
+        float speed = 0f;
+        foreach (var service in FindObjectsByType<T>())
+        {
+            if (service.isActiveAndEnabled)
+                speed = Mathf.Max(speed, getSpeed(service));
+        }
+
+        bool available = speed > 0f;
+        value.parent.style.display = available ? DisplayStyle.Flex : DisplayStyle.None;
+        if (available) value.text = $"{speed * multiplier * 3.6f:0.#} km/h";
+        return available;
     }
 
     void Travel(Transform marker)
@@ -226,6 +282,15 @@ public sealed class WaterfrontPause : MonoBehaviour
     void LateUpdate()
     {
         UpdatePavilionCard();
+        bool riding = player && (player.Riding || player.GroundedMovingFloor);
+        float now = Time.unscaledTime;
+        if (!riding) rideStarted = -1f;
+        else if (rideStarted < 0f) rideStarted = now;
+
+        bool showRideHint = riding && !open && !boosting && now - rideStarted >= RideSpeedHintDelay;
+        if (rideSpeedHint != null)
+            rideSpeedHint.style.display = showRideHint ? DisplayStyle.Flex : DisplayStyle.None;
+        pavilionCard?.EnableInClassList("with-speed-control", boosting || (rideSpeedHint != null && showRideHint));
         if (interactionPrompt == null) return;
 
         string prompt = player.InteractionPrompt;
@@ -247,9 +312,12 @@ public sealed class WaterfrontPause : MonoBehaviour
                     QueryTriggerInteraction.Ignore))
             {
                 distance = hit.distance;
-                var identity = hit.collider.GetComponentInParent<PavilionIdentity>()?.PrimaryIdentity;
-                if (identity && hit.distance <= identity.ViewingDistance)
-                    target = identity;
+                var identity = hit.collider.GetComponentInParent<PavilionIdentity>();
+                if (identity && identity.AcceptsCollider(hit.collider))
+                {
+                    var primary = identity.ResolveSurface(hit);
+                    if (hit.distance <= primary.ViewingDistance) target = primary;
+                }
             }
 
             target = PavilionIdentity.FindVisualTarget(ray, distance) ?? target;
@@ -278,11 +346,13 @@ public sealed class WaterfrontPause : MonoBehaviour
         pressed = null;
         SetHighlight(null, null);
         card.EnableInClassList("map-open", page == stops);
+        card.EnableInClassList("options-open", page == options);
         choosing = page != main;
         main.style.display = choosing ? DisplayStyle.None : DisplayStyle.Flex;
         list.style.display = choosing ? DisplayStyle.Flex : DisplayStyle.None;
         controls.style.display = page == controls ? DisplayStyle.Flex : DisplayStyle.None;
         stops.style.display = page == stops ? DisplayStyle.Flex : DisplayStyle.None;
+        options.style.display = page == options ? DisplayStyle.Flex : DisplayStyle.None;
     }
 
     void Resume()
@@ -301,7 +371,6 @@ public sealed class WaterfrontPause : MonoBehaviour
         if (held) scaleBeforeBoost = Time.timeScale;
         Time.timeScale = held ? scaleBeforeBoost * 5f : scaleBeforeBoost;
         boosting = held;
-        pavilionCard?.EnableInClassList("with-speed-boost", held);
         if (speedBoost != null)
             speedBoost.style.display = boosting ? DisplayStyle.Flex : DisplayStyle.None;
     }

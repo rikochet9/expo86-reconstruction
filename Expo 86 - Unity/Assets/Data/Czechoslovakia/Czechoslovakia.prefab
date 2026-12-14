@@ -1181,6 +1181,7 @@ GameObject:
   - component: {fileID: 460534861292583485}
   - component: {fileID: 5285707628412064760}
   - component: {fileID: 7881731148787778043}
+  - component: {fileID: 61568189964719525}
   m_Layer: 0
   m_Name: Roof membrane
   m_TagString: Untagged
@@ -1563,6 +1564,7 @@ GameObject:
   - component: {fileID: 4567037131719832106}
   - component: {fileID: 351350763235737663}
   - component: {fileID: 7957608319496227295}
+  - component: {fileID: 39756110283681374}
   m_Layer: 0
   m_Name: Roof membrane
   m_TagString: Untagged
@@ -9945,6 +9947,7 @@ GameObject:
   - component: {fileID: 7005738382038124612}
   - component: {fileID: 4607025509220129107}
   - component: {fileID: 1019602171333399213}
+  - component: {fileID: 59916865136177115}
   m_Layer: 0
   m_Name: Roof membrane
   m_TagString: Untagged
@@ -11307,6 +11310,7 @@ GameObject:
   - component: {fileID: 8429873828883411157}
   - component: {fileID: 7824288639299051610}
   - component: {fileID: 1587718136888384695}
+  - component: {fileID: 30558489380468089}
   m_Layer: 0
   m_Name: Roof membrane
   m_TagString: Untagged
@@ -13071,3 +13075,91 @@ MonoBehaviour:
   displayName: "Czechoslovakia Pavilion"
   description: "Some guests sat in balloon baskets in front of a movie screen to experience a simulated flight."
   viewingDistance: 90
+--- !u!64 &61568189964719525
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 778470683399780956}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: b9e7882a1ec588a41b68e4d23cfa7303, type: 2}
+--- !u!64 &39756110283681374
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1057857609334893472}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: b9e7882a1ec588a41b68e4d23cfa7303, type: 2}
+--- !u!64 &59916865136177115
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7179793718353103173}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: b9e7882a1ec588a41b68e4d23cfa7303, type: 2}
+--- !u!64 &30558489380468089
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7980283443215779623}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: b9e7882a1ec588a41b68e4d23cfa7303, type: 2}

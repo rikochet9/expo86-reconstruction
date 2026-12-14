@@ -22,7 +22,7 @@ public static class CalibrationPlayCheck
     }
     public static void Run()
     {
-        EditorSceneManager.OpenScene("Assets/Scenes/Calibration.unity");
+        EditorSceneManager.OpenScene(ExpoCalibration.ScenePath);
         SessionState.SetBool(Pending, true);
         EditorApplication.EnterPlaymode();
     }

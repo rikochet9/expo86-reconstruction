@@ -268,7 +268,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 429d0b0f70dfcf84ca021f0cf44de219, type: 2}
+  - {fileID: 2100000, guid: a5aa15ac92ab8dcc6097b7dd6f75f5c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4044,7 +4044,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 429d0b0f70dfcf84ca021f0cf44de219, type: 2}
+  - {fileID: 2100000, guid: a5aa15ac92ab8dcc6097b7dd6f75f5c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4156,7 +4156,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 429d0b0f70dfcf84ca021f0cf44de219, type: 2}
+  - {fileID: 2100000, guid: a5aa15ac92ab8dcc6097b7dd6f75f5c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -5100,7 +5100,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 429d0b0f70dfcf84ca021f0cf44de219, type: 2}
+  - {fileID: 2100000, guid: a5aa15ac92ab8dcc6097b7dd6f75f5c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -5357,6 +5357,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4444587755381296996}
+  - component: {fileID: 8934700000000001000}
   m_Layer: 0
   m_Name: "Children\u2019s play area - provisional"
   m_TagString: Untagged
@@ -5754,7 +5755,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 429d0b0f70dfcf84ca021f0cf44de219, type: 2}
+  - {fileID: 2100000, guid: a5aa15ac92ab8dcc6097b7dd6f75f5c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6900,7 +6901,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 429d0b0f70dfcf84ca021f0cf44de219, type: 2}
+  - {fileID: 2100000, guid: a5aa15ac92ab8dcc6097b7dd6f75f5c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7223,3 +7224,37 @@ MonoBehaviour:
   displayName: "Saudi Arabia Pavilion"
   description:
   viewingDistance: 90
+--- !u!114 &8934700000000001000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6847686848292252144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  primaryIdentity: {fileID: 0}
+  displayName: "Children's Play Attraction"
+  description:
+  viewingDistance: 75
+  lookAtColliders: []
+  lookAtMeshes:
+  - {fileID: 2518881682916660159}
+  - {fileID: 9109422101498806121}
+  - {fileID: 9160615662733709803}
+  - {fileID: 7500820306360174319}
+  - {fileID: 7115457521321854077}
+  - {fileID: 4222777741252863331}
+  - {fileID: 5115950209813923688}
+  - {fileID: 7081369175132567774}
+  - {fileID: 6915209983374445391}
+  - {fileID: 1441897047186892090}
+  - {fileID: 8616004120376625879}
+  - {fileID: 601127421232071013}
+  - {fileID: 3662694810111343879}
+  - {fileID: 5154019259524738715}
+  - {fileID: 6136777546079028770}
+  - {fileID: 6799284999865846581}

@@ -1154,6 +1154,15 @@ MonoBehaviour:
   displayName: "Space Tower"
   description: "The 80-metre tower offered two rides: a view of Vancouver or a parachute drop."
   viewingDistance: 160
+  lookAtMeshes:
+  - {fileID: 7849300134}
+  - {fileID: 7849300144}
+  - {fileID: 7849300154}
+  - {fileID: 7849300164}
+  - {fileID: 7849300174}
+  - {fileID: 7849300184}
+  - {fileID: 7849300194}
+  - {fileID: 7849300214}
 --- !u!1 &8979300000
 GameObject:
   m_ObjectHideFlags: 0

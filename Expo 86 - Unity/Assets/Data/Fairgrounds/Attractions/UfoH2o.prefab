@@ -2029,3 +2029,7 @@ MonoBehaviour:
   displayName: "UFO H2O"
   description: "Water jets fired in unpredictable patterns, so kids could try to dodge them or get soaked on purpose."
   viewingDistance: 90
+  lookAtTaper:
+    height: 6
+    baseRadius: 6.25
+    topRadius: 6.25

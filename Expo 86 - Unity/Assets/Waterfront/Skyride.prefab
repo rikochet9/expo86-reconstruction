@@ -998,7 +998,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2c51faf23c7031546a90816228d9060c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SkyrideLine
-  lineSpeed: 3.5
+  lineSpeed: 2.5
   stationSpeed: 1
   transition: 18
   cabins:
@@ -2320,6 +2320,7 @@ GameObject:
   - component: {fileID: 2732815573083101959}
   - component: {fileID: 364018491239298117}
   - component: {fileID: 6888792310686506700}
+  - component: {fileID: 3062942625672186661}
   m_Layer: 0
   m_Name: Green terminal - inferred
   m_TagString: Untagged
@@ -2975,6 +2976,7 @@ GameObject:
   - component: {fileID: 2054766788998915247}
   - component: {fileID: 6440134418846815609}
   - component: {fileID: 8529003714648289352}
+  - component: {fileID: 7812900101}
   m_Layer: 0
   m_Name: Yellow pier - inferred
   m_TagString: Untagged
@@ -4511,6 +4513,7 @@ GameObject:
   - component: {fileID: 4823923311968325915}
   - component: {fileID: 3770906145944946698}
   - component: {fileID: 5505528480098898341}
+  - component: {fileID: 7812900102}
   m_Layer: 0
   m_Name: Boarding ramp
   m_TagString: Untagged
@@ -5314,7 +5317,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2c51faf23c7031546a90816228d9060c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SkyrideLine
-  lineSpeed: 3.5
+  lineSpeed: 2.5
   stationSpeed: 1
   transition: 18
   cabins:
@@ -5622,6 +5625,7 @@ GameObject:
   - component: {fileID: 4753058935425393997}
   - component: {fileID: 1979719326979879581}
   - component: {fileID: 6059195945999908318}
+  - component: {fileID: 7812900103}
   m_Layer: 0
   m_Name: Boarding platform
   m_TagString: Untagged
@@ -10787,3 +10791,98 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 30921506908359860, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
   m_PrefabInstance: {fileID: 9176479090952210324}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &7812900101
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5326211209280324778}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::PavilionIdentity
+  primaryIdentity: {fileID: 0}
+  displayName: Air Canada Skyride
+  description:
+  viewingDistance: 90
+  lookAtColliders:
+  - {fileID: 908821031310599805}
+  - {fileID: 1332172925927719579}
+  - {fileID: 2817484630100861447}
+  - {fileID: 2153088364850201352}
+  - {fileID: 4514284464747278532}
+  - {fileID: 528634597921317308}
+  - {fileID: 2309891199161397339}
+  - {fileID: 2054766788998915247}
+  lookAtMeshes: []
+--- !u!114 &7812900102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8207609465481713001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::PavilionIdentity
+  primaryIdentity: {fileID: 7812900101}
+  displayName: 
+  description:
+  viewingDistance: 90
+  lookAtColliders:
+  - {fileID: 3770906145944946698}
+  lookAtMeshes: []
+--- !u!114 &7812900103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9218229096655222743}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::PavilionIdentity
+  primaryIdentity: {fileID: 7812900101}
+  displayName: 
+  description:
+  viewingDistance: 90
+  lookAtColliders:
+  - {fileID: 1979719326979879581}
+  lookAtMeshes: []
+--- !u!114 &3062942625672186661
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4413846382670176618}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PavilionIdentity
+  primaryIdentity: {fileID: 0}
+  displayName: Air Canada Skyride
+  description: 
+  viewingDistance: 90
+  lookAtColliders:
+  - {fileID: 4332405947976995609}
+  - {fileID: 5977031977510246108}
+  - {fileID: 3790238192417984924}
+  - {fileID: 3923537624180315210}
+  - {fileID: 669213401218521870}
+  - {fileID: 6770625156008058821}
+  - {fileID: 5085602452066669643}
+  - {fileID: 2732815573083101959}
+  lookAtMeshes:
+  - {fileID: 364018491239298117}
+  lookAtTaper:
+    height: 0
+    baseRadius: 0
+    topRadius: 0

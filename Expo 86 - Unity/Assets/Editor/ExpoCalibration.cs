@@ -9,7 +9,7 @@ using UnityEngine.Rendering;
 
 public static class ExpoCalibration
 {
-    const string ScenePath = "Assets/Scenes/Calibration.unity";
+    internal const string ScenePath = "Assets/Scenes/Tests/Calibration.unity";
     [Serializable] class Fixture
     {
         public int version;
@@ -74,7 +74,6 @@ public static class ExpoCalibration
         var root = GameObject.Find("Calibration features").transform;
         if (root.childCount != 3 || root.Find("block").position != new Vector3(10,1,10) ||
             root.Find("route").localScale.z != 10) throw new Exception("Calibration import failed");
-        EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene(ScenePath, true) };
         Debug.Log("Calibration import verified");
     }
 }

@@ -56,7 +56,11 @@ def collect_geometry(path, filters, highways, ancestors=(), instance=None):
 
     def chain(key):
         result = []
+        visited = set()
         while key:
+            if key in visited:
+                raise ValueError(f"Transform hierarchy cycle in {path} at fileID {key}")
+            visited.add(key)
             transform = docs[key]
             transform_id = key
             key = ref(transform, "m_Father")

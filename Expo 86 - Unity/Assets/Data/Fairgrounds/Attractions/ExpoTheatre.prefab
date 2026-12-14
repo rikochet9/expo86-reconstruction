@@ -238,7 +238,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 7469d62d60225724b9dba9607337774a, type: 2}
+  - {fileID: 2100000, guid: 195f4451c9e6fe541b159e2ddff8525c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -281,6 +281,7 @@ GameObject:
   - component: {fileID: 1044597893}
   - component: {fileID: 1044597895}
   - component: {fileID: 1044597894}
+  - component: {fileID: 3027099470400768}
   m_Layer: 0
   m_Name: Expo Theatre - pale roof facets
   m_TagString: Untagged
@@ -484,6 +485,7 @@ GameObject:
   - component: {fileID: 1747408120}
   - component: {fileID: 1747408122}
   - component: {fileID: 1747408121}
+  - component: {fileID: 38263742682744220}
   m_Layer: 0
   m_Name: Expo Theatre - cool roof facets
   m_TagString: Untagged
@@ -618,6 +620,13 @@ MonoBehaviour:
   displayName: "Expo Theatre"
   description: "This open-air theatre hosted performers as different as Ray Charles and ballet dancer Mikhail Baryshnikov."
   viewingDistance: 90
+  lookAtMeshes:
+  - {fileID: 827357434}
+  - {fileID: 1044597895}
+  - {fileID: 1747408122}
+  - {fileID: 5144916705338331509}
+  - {fileID: 8181456448222730124}
+  - {fileID: 7936297406858848743}
 --- !u!1 &2483434237672172087
 GameObject:
   m_ObjectHideFlags: 0
@@ -1787,3 +1796,47 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &3027099470400768
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1044597892}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5991040017209220163, guid: cae0283283f6485398eb8615e884b883, type: 2}
+--- !u!64 &38263742682744220
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1747408119}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 5023507429664135478, guid: cae0283283f6485398eb8615e884b883, type: 2}

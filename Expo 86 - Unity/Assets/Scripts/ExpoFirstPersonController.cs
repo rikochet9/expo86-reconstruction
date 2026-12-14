@@ -48,6 +48,7 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
     internal bool Riding => cabin != null || seatedAttraction != null;
 
     MovingFloor support;
+    internal MovingFloor GroundedMovingFloor => body && body.enabled && body.isGrounded ? support : null;
     Vector3 localSupportContact;
     Vector3 anchor, momentum;
     float supportYaw;

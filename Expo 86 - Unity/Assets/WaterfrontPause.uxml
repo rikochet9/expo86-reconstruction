@@ -5,6 +5,7 @@
         <ui:VisualElement name="card">
             <ui:VisualElement name="main">
                 <ui:Button name="resume" text="Resume" />
+                <ui:Button name="show-options" text="Options" />
                 <ui:Button name="show-controls" text="Controls" />
                 <ui:Button name="teleport" text="Teleport" />
             </ui:VisualElement>
@@ -40,6 +41,40 @@
                         <ui:Label class="input" text="Esc" />
                     </ui:VisualElement>
                 </ui:VisualElement>
+                <ui:VisualElement name="options" style="display: none">
+                    <ui:Label name="options-title" text="Options" />
+                    <ui:VisualElement name="transport-speed-row">
+                        <ui:Label name="transport-speed-label" text="Transportation Speed" />
+                        <ui:VisualElement name="transport-speed-stepper">
+                            <ui:Button name="transport-speed-down" text="‹" />
+                            <ui:Label name="transport-speed-value" text="3x (Default)" />
+                            <ui:Button name="transport-speed-up" text="›" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="transport-limits">
+                        <ui:Label name="transport-limits-title" text="Travel Speed Limits" />
+                        <ui:VisualElement class="binding">
+                            <ui:Label text="Monorail" />
+                            <ui:Label name="monorail-speed-limit" class="transport-limit-value" text="60 km/h" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="binding">
+                            <ui:Label text="SkyTrain" />
+                            <ui:Label name="skytrain-speed-limit" class="transport-limit-value" text="129.6 km/h" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="binding">
+                            <ui:Label text="HSST" />
+                            <ui:Label name="hsst-speed-limit" class="transport-limit-value" text="120 km/h" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="binding">
+                            <ui:Label text="Skyride" />
+                            <ui:Label name="skyride-speed-limit" class="transport-limit-value" text="27 km/h" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="binding">
+                            <ui:Label text="Expo Ferries" />
+                            <ui:Label name="ferry-speed-limit" class="transport-limit-value" text="64.8 km/h" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
                 <ui:VisualElement name="stops">
                     <ui:VisualElement name="site-map" picking-mode="Position">
                         <ui:VisualElement name="area-purple" class="zone-area zone-purple" picking-mode="Ignore" />
@@ -60,6 +95,7 @@
             <ui:Label name="pavilion-name" picking-mode="Ignore" />
             <ui:Label name="pavilion-description" picking-mode="Ignore" />
         </ui:VisualElement>
+        <ui:Label name="ride-speed-hint" text="Hold Z to speed up time" picking-mode="Ignore" />
         <ui:VisualElement name="speed-boost" picking-mode="Ignore">
             <ui:VisualElement class="arrow-clip"><ui:VisualElement class="arrow" /></ui:VisualElement>
             <ui:VisualElement class="arrow-clip"><ui:VisualElement class="arrow" /></ui:VisualElement>

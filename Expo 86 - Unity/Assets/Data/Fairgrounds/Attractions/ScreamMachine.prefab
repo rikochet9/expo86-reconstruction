@@ -109,7 +109,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 881860450000}
-  m_Mesh: {fileID: -6262240527953453724, guid: 08a5ebe96964f8944bbbf617a0c80d35, type: 2}
+  m_Mesh: {fileID: -6262240527953453724, guid: 12ba2490997257d5bfbd8a45f79c57aa, type: 2}
 --- !u!64 &881860450004
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -131,7 +131,7 @@ MeshCollider:
   serializedVersion: 5
   m_Convex: 0
   m_CookingOptions: 30
-  m_Mesh: {fileID: -6262240527953453724, guid: 08a5ebe96964f8944bbbf617a0c80d35, type: 2}
+  m_Mesh: {fileID: -6262240527953453724, guid: 12ba2490997257d5bfbd8a45f79c57aa, type: 2}
 --- !u!1 &881860510010
 GameObject:
   m_ObjectHideFlags: 0

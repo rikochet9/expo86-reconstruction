@@ -316,118 +316,6 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -1570070914328269882, guid: ae5e6099827f4682b2b48aa0b723b670, type: 2}
---- !u!1 &231725765
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 231725766}
-  - component: {fileID: 231725769}
-  - component: {fileID: 231725768}
-  - component: {fileID: 231725767}
-  m_Layer: 0
-  m_Name: Dockside - provisional south arm
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &231725766
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 231725765}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.8323945, z: -0, w: 0.55418366}
-  m_LocalPosition: {x: -389.25385, y: -0.48499998, z: 165.7878}
-  m_LocalScale: {x: 2.6, y: 0.45, z: 20.33239}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1292648376}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!33 &231725769
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 231725765}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!65 &231725768
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 231725765}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
---- !u!23 &231725767
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 231725765}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 35c54680351703e41a69a243d583e666, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 1
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &313919519
 GameObject:
   m_ObjectHideFlags: 0
@@ -699,6 +587,7 @@ MeshRenderer:
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 2100000, guid: 35c54680351703e41a69a243d583e666, type: 2}
+  - {fileID: 2100000, guid: ec76402027d7fe3488d5285e0337356c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -744,118 +633,6 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7266219391229901311, guid: ae5e6099827f4682b2b48aa0b723b670, type: 2}
---- !u!1 &493192121
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 493192122}
-  - component: {fileID: 493192125}
-  - component: {fileID: 493192124}
-  - component: {fileID: 493192123}
-  m_Layer: 0
-  m_Name: Dockside - provisional north arm
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &493192122
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 493192121}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.8088331, z: -0, w: 0.58803827}
-  m_LocalPosition: {x: -380.43805, y: -0.48499998, z: 188.46957}
-  m_LocalScale: {x: 2.8, y: 0.45, z: 25.670193}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1292648376}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!33 &493192125
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 493192121}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!65 &493192124
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 493192121}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
---- !u!23 &493192123
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 493192121}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 35c54680351703e41a69a243d583e666, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 1
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &668125149
 GameObject:
   m_ObjectHideFlags: 0
@@ -1345,6 +1122,7 @@ GameObject:
   - component: {fileID: 1102515260}
   - component: {fileID: 1102515259}
   - component: {fileID: 1102515258}
+  - component: {fileID: 9164000000000000002}
   m_Layer: 0
   m_Name: Discovery BC - entrance handrails
   m_TagString: Untagged
@@ -1791,7 +1569,7 @@ Transform:
   m_GameObject: {fileID: 1257847955}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.87, z: 0}
+  m_LocalPosition: {x: 0, y: -3.87, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1876,39 +1654,6 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4882921682190613936, guid: ae5e6099827f4682b2b48aa0b723b670, type: 2}
---- !u!1 &1292648375
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1292648376}
-  m_Layer: 0
-  m_Name: Dockside - inferred waterfront arms
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1292648376
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1292648375}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 493192122}
-  - {fileID: 231725766}
-  m_Father: {fileID: 925116891}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1367469561
 GameObject:
   m_ObjectHideFlags: 0
@@ -2617,6 +2362,7 @@ GameObject:
   - component: {fileID: 1793367164}
   - component: {fileID: 1793367163}
   - component: {fileID: 1793367162}
+  - component: {fileID: 9164000000000000001}
   m_Layer: 0
   m_Name: Discovery BC - inferred north entrance stairs
   m_TagString: Untagged
@@ -3062,7 +2808,7 @@ Transform:
   m_GameObject: {fileID: 1905723243}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.87, z: 0}
+  m_LocalPosition: {x: 0, y: -3.87, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3154,7 +2900,7 @@ Transform:
   m_GameObject: {fileID: 1921622126}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.87, z: 0}
+  m_LocalPosition: {x: 0, y: -3.87, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3830,7 +3576,7 @@ Transform:
   m_GameObject: {fileID: 80186073000100}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -422.34647, y: 0, z: 227.01044}
+  m_LocalPosition: {x: -423.8, y: 0, z: 235.2}
   m_LocalScale: {x: 0.95, y: 1.736714, z: 0.95}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3923,7 +3669,7 @@ Transform:
   m_GameObject: {fileID: 80186073000104}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.33380687, z: 0, w: 0.9426415}
-  m_LocalPosition: {x: -415.75653, y: 0, z: 225.97466}
+  m_LocalPosition: {x: -412.5, y: 0, z: 227.8}
   m_LocalScale: {x: 0.95, y: 1.780867, z: 0.95}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4202,7 +3948,7 @@ Transform:
   m_GameObject: {fileID: 80186073000116}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.9781476, z: 0, w: 0.20791166}
-  m_LocalPosition: {x: -418.4781, y: 0, z: 233.60904}
+  m_LocalPosition: {x: -418.478, y: 0, z: 234.45}
   m_LocalScale: {x: 0.95, y: 1.766149, z: 0.95}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4962,8 +4708,18 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   displayName: "Plaza of Nations"
-  description:
+  description: "This glass canopy sheltered Expo’s national days and ceremonies. Built as a temporary structure for Expo 86, it stood until 2007."
   viewingDistance: 90
+  lookAtColliders:
+  - {fileID: 337822278}
+  - {fileID: 465887124}
+  lookAtMeshes:
+  - {fileID: 313919522}
+  - {fileID: 2088791717}
+  - {fileID: 668125152}
+  - {fileID: 2131284250}
+  - {fileID: 989879535}
+  - {fileID: 2142996236}
 --- !u!114 &9057500000000000073
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5054,6 +4810,12 @@ MonoBehaviour:
   displayName: "Discovery BC"
   description: "Visitors entered through a transplanted temperate rainforest before exploring exhibits about British Columbia’s natural history."
   viewingDistance: 90
+  lookAtMeshes:
+  - {fileID: 118649425}
+  - {fileID: 1230711179}
+  - {fileID: 1752091269}
+  - {fileID: 1797802783}
+  - {fileID: 2117957504}
 --- !u!114 &9057900001921622126
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5068,4 +4830,108 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   displayName: "Floating Stage"
   description: "During Expo 86, this floating stage hosted the Loggers’ Sports Show. Today, it’s the Plaza of Nations ferry stop for Aquabus and False Creek Ferries."
+  viewingDistance: 90
+  lookAtMeshes:
+  - {fileID: 1905723246}
+--- !u!1001 &2344969373996375740
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 925116891}
+    m_Modifications:
+    - target: {fileID: 1292648376, guid: 839230ebee8c59ee91aaab8aea956f2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1292648376, guid: 839230ebee8c59ee91aaab8aea956f2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1292648376, guid: 839230ebee8c59ee91aaab8aea956f2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1292648376, guid: 839230ebee8c59ee91aaab8aea956f2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1292648376, guid: 839230ebee8c59ee91aaab8aea956f2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1292648376, guid: 839230ebee8c59ee91aaab8aea956f2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1292648376, guid: 839230ebee8c59ee91aaab8aea956f2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1292648376, guid: 839230ebee8c59ee91aaab8aea956f2a, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1292648376, guid: 839230ebee8c59ee91aaab8aea956f2a, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1292648376, guid: 839230ebee8c59ee91aaab8aea956f2a, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1292648376, guid: 839230ebee8c59ee91aaab8aea956f2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1292648376, guid: 839230ebee8c59ee91aaab8aea956f2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1292648376, guid: 839230ebee8c59ee91aaab8aea956f2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 839230ebee8c59ee91aaab8aea956f2a, type: 3}
+--- !u!4 &1292648376 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1292648376, guid: 839230ebee8c59ee91aaab8aea956f2a, type: 3}
+  m_PrefabInstance: {fileID: 2344969373996375740}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &9164000000000000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1793367160}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  primaryIdentity: {fileID: 9057500000000000130}
+  displayName: ""
+  description: 
+  viewingDistance: 90
+--- !u!114 &9164000000000000002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1102515256}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be10aa31aa1240959d309fc67dbc6d0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  primaryIdentity: {fileID: 9057500000000000130}
+  displayName: ""
+  description: 
   viewingDistance: 90

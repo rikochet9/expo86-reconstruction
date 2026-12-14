@@ -6,7 +6,27 @@ Each zone chat owns its zone prefab in `Assets/Data/Fairgrounds/` and the attrac
 
 Infrastructure owns the shared shoreline, terrain and connecting paths in `SharedInfrastructure.prefab`, and roads, bridges and station approaches in `TransportApproaches.prefab`. Transportation owns `CrossZoneTransit.prefab` and the service prefabs for vehicles, tracks and stations. Keep each service's authoring tool and prefab under the same ownership. Integration owns the playable Expo86 scene, player, and connections between owners, including the monorail controller's links to station platforms. Coordinate endpoints and references before changing a connection.
 
+### City districts
+
+Open the district prefab under `Assets/Data/Fairgrounds/` in Prefab Mode for city work. The three district instances are placed in `TransportApproaches.prefab`. Use these boundaries when adding buildings, paving, or colliders.
+
+| District prefab | District owns | Shared connection |
+| --- | --- | --- |
+| `MainTerminalDistrict.prefab` | Main and Terminal carriageways, sidewalks, crossing, station forecourt, Terminal industrial blocks, Thornton Park, railway headhouse, Station Street frontage and static CN yard | Quebec Street and the northern viaduct approaches stay with Infrastructure. Transportation owns the operating SkyTrain station and guideway. |
+| `StadiumNortheastFalseCreek.prefab` | BC Place bowl, roof, exterior and perimeter plaza, stadium-side Beatty frontage, Robson Street, Griffiths Way, stadium parking, Beatty landmarks and Terry Fox Memorial | Infrastructure owns the continuous Pacific Boulevard corridor and the Stadium Gate footbridges, stairs and admission connection. |
+| `YaletownDowntownSouth.prefab` | West Gate inland blocks and streets, Granville loop and Cambie approach parking, warehouse and Roundhouse frontage lots, and the Pacific Street frontage beneath the Granville approaches | Infrastructure owns bridge decks, ramps and landing ground. `GranvilleBridgeAuthor` rebuilds the bridge and the separate nested `GranvilleNorthFrontage.prefab` from shared survey coordinates. Coordinate before editing either generated asset. |
+
 Record new local evidence and progress in the corresponding file under `Research/Zones/`. Use the shared source register for site-wide evidence. Check the files a builder writes before running it concurrently with another chat.
+
+Give independently maintained landmarks their own source prefabs. Before extracting one, find its full assembly, including separate footprints, roofs, colliders, and attachments. Verify its scene placement and external bindings after extraction. Check which mesh files each editor will modify. Keep geometry specific to one assembly in that assembly's ownership, and coordinate edits to visibly reused meshes.
+
+### Look-at HUD coverage
+
+Treat the look-at HUD label as part of authoring any new major structure, pavilion, attraction, landmark, concession stand, or washroom. Save its documented or approved display name with the existing `PavilionIdentity` component in the owning prefab. A short description is optional and follows the player-facing wording approval rule. If the identity is uncertain, record the gap and what would resolve it before treating the addition as complete.
+
+Use normal capitalization for words in HUD labels, even when historical signage uses all caps. Preserve the conventional capitalization of acronyms, initialisms, and identifiers such as `UFO H2O` and `BCP 45`.
+
+When replacing or reorganizing a labeled structure, carry its identity forward and recheck its visible surfaces and backing colliders. Use the existing targeting options to limit the label to the intended object. Check from normal player approaches that looking at the object shows the right name and looking at adjacent scenery or away clears it. Include those checks in the change's verification. If Play Mode is unavailable, verify the authored references and report the remaining runtime check.
 
 ## Screenshot storage
 
@@ -27,6 +47,8 @@ Before editing, trace the affected feature and its connections to reliable refer
 Correct affected geometry within the authorized scope and verify the result against the evidence across the full connection. If the correction requires changes outside that scope, explain the conflict and ask before proceeding. Do not shift the discrepancy into a neighboring feature.
 
 Document the sources, what they establish and what remains inferred. If the evidence is inconclusive, keep the uncertainty explicit. Existing geometry alone is not historical evidence.
+
+When period evidence leaves a feature unresolved, use later or present-day evidence as a documented hypothesis where it fits the established historical layout. Record the date and source, what the comparison supports, and which details are inferred. Revisit the inference when period evidence becomes available.
 
 Limit each inference to the portion the sources leave unresolved. Before calling the correction complete, compare the saved model with the evidence at a common scale and orientation. Check both the disputed feature and its neighbors for any visible detail lost or displaced by the correction.
 

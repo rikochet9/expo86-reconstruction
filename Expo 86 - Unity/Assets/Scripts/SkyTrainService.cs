@@ -24,12 +24,14 @@ public sealed class SkyTrainService : MonoBehaviour
     public bool startsEast;
     public bool stadiumShuttle;
     [Min(0)] public float initialInterstationOffset;
-    [Min(1)] public float cruise = 17, dwell = 12;
+    [Min(1)] public float cruise = 12, dwell = 12;
     [Min(.1f)] public float acceleration = 1.15f;
     bool outbound;
     float position, speed, wait, opening, fade, turnaround;
     int target;
     DoorRetry doorRetry;
+    BoardingDeparture boarding;
+    ExpoFirstPersonController explorer;
     CharacterController rider;
     Track Line => outbound ? east : west;
     const float TrainSeparation = 32f;
@@ -50,8 +52,8 @@ public sealed class SkyTrainService : MonoBehaviour
 
     void Awake()
     {
-        var player = FindFirstObjectByType<ExpoFirstPersonController>();
-        if (player) rider = player.GetComponent<CharacterController>();
+        explorer = FindFirstObjectByType<ExpoFirstPersonController>();
+        if (explorer) rider = explorer.GetComponent<CharacterController>();
         passengerFloors = new MovingFloor[cars.Length];
         for (int i = 0; i < cars.Length; i++)
         {
@@ -118,13 +120,14 @@ public sealed class SkyTrainService : MonoBehaviour
         if (!rider || !rider.enabled) return false;
         var worldCenter = rider.transform.TransformPoint(rider.center);
         float x = OpensLeft ? -1.303f : 1.303f;
+        float halfGap = Mathf.Max(0f, .72f * progress - .03f);
         foreach (var car in cars)
         {
             var center = car.InverseTransformPoint(worldCenter);
-            if (DoorRetry.TouchesLeaves(rider, center - new Vector3(x, 1.025f, 3.25f),
-                    .0275f, 1.025f, .7f, .72f * progress) ||
-                DoorRetry.TouchesLeaves(rider, center - new Vector3(x, 1.025f, -3.25f),
-                    .0275f, 1.025f, .7f, .72f * progress))
+            if (DoorRetry.TouchesLeaves(rider, center - new Vector3(x, 1.1f, 3.25f),
+                    .12f, 1.12f, .76f, halfGap) ||
+                DoorRetry.TouchesLeaves(rider, center - new Vector3(x, 1.1f, -3.25f),
+                    .12f, 1.12f, .76f, halfGap))
                 return true;
         }
         return false;
@@ -181,6 +184,18 @@ public sealed class SkyTrainService : MonoBehaviour
         fade = Mathf.MoveTowards(fade, 0, dt);
         if (wait > 0 || opening > 0)
         {
+            if (wait > 0f && explorer && rider.enabled && rider.isGrounded)
+            {
+                int car = RiderCar();
+                bool inside = car >= 0 && passengerFloors[car] &&
+                    explorer.GroundedMovingFloor == passengerFloors[car];
+                if (boarding.Advance(car < 0, inside && opening == 1f && !DoorBlocked(0f), dt))
+                    wait = 0f;
+            }
+            else
+            {
+                boarding.Advance(false, false, dt);
+            }
             wait -= dt;
             opening = doorRetry.Advance(opening, wait > 0, dt, 1f, DoorBlocked);
             foreach (var door in doors)
@@ -196,8 +211,9 @@ public sealed class SkyTrainService : MonoBehaviour
         float limit = target == 2 ? 10 : Mathf.Min(cruise, Mathf.Sqrt(2*acceleration*remaining));
         float clearance = ForwardClearance();
         limit = Mathf.Min(limit, Mathf.Sqrt(2 * acceleration * clearance));
-        speed = Mathf.MoveTowards(speed, limit, acceleration*dt);
-        position = Mathf.MoveTowards(position, Goal, Mathf.Min(speed*dt, clearance));
+        float travelTime = dt * TransportationSettings.SpeedMultiplier;
+        speed = Mathf.MoveTowards(speed, limit, acceleration * travelTime);
+        position = Mathf.MoveTowards(position, Goal, Mathf.Min(speed * travelTime, clearance));
         Pose();
         if (target == 2 && remaining < 15 && RiderCar() >= 0)
             fade = Mathf.Clamp01((15 - Mathf.Abs(Goal-position))/12);
@@ -206,6 +222,7 @@ public sealed class SkyTrainService : MonoBehaviour
         {
             speed = 0;
             wait = dwell;
+            boarding = default;
             return;
         }
         bool aboard = RiderCar() >= 0;

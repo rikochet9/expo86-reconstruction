@@ -75,8 +75,8 @@ public static class SkyTrainCars
                     (side < 0 ? "Left" : "Right") + (sign < 0 ? "-" : "+")).transform;
                 leaf.localPosition = new Vector3(side * 1.303f, 0, door * 3.25f + sign * .35f);
                 var panel = leaf.gameObject.AddComponent<BoxCollider>();
-                panel.center = Vector3.up * 1.025f;
-                panel.size = new Vector3(.055f, 2.05f, .7f);
+                panel.center = Vector3.up * 1.1f;
+                panel.size = new Vector3(.24f, 2.24f, .76f);
                 Box("Door panel", white, 0, .45f, 0, .025f, .9f, .7f, false, leaf);
                 Box("Door glass", glass, 0, 1.43f, 0, .018f, 1.06f, .7f, false, leaf);
                 Box("Header", white, 0, 2.005f, 0, .025f, .09f, .7f, false, leaf);

@@ -1,53 +1,93 @@
 # Expo 86 — Digital Reconstruction
 
-This is an open-source recreation of the Expo 86 fairgrounds in Unity. I wanted to recapture the huge scale of the fair and some of my key memories from it such as exploring the Highway 86 installation and riding the monorail past the giant watch.
+This is an open-source recreation of the Expo 86 fairgrounds in Unity. I wanted to capture the huge scale of the fair and some of my key memories from it such as Highway 86 and the Swiss Pavilion's giant watch.
 
-![Expo Center and East Gate rings](Screenshots/Referenced/ExpoCentreAndEastGate.png)
+![Expo Center and East Gate rings](Screenshots/Referenced/ExpoCentreAndEastGateMatched.jpg)
 
-![Highway 86](Screenshots/Referenced/Highway86Procession.jpg)
+![Highway 86](Screenshots/Referenced/Highway86CarAndBoat.jpg)
 
 ![Monorail passing the giant watch](Screenshots/Referenced/SwissWatchPassingTrain.jpg)
 
+![Giant hockey stick and puck](Screenshots/Referenced/HockeyStickReverseGround.jpg)
+
 ## What's In Here?
 
-![The Expo 86 fairgrounds](Screenshots/Referenced/FairgroundsFull.jpg)
+![The Expo 86 fairgrounds](Screenshots/Referenced/FalseCreekFairgrounds.jpg)
 
-The entire fairgrounds and its six zones are currently modeled to various levels of detail from graybox to low-poly. Some more key structures I paid special attention to include Expo Center, UFO H2O and the Plaza of Nations.
+The entire fairgrounds and its six zones are currently modeled to various levels of detail from graybox to low-poly. I also modeled large areas around the fairgrounds to give its location context.
 
-![Expo Center billboards](Screenshots/Referenced/ExpoCentreBillboards.jpg)
+My main references for building placements were the July 1986 aerial photos from GeoBC’s [collection](https://a100.gov.bc.ca/pub/wimsi/) (roll BC86039, [frame 148](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_148_thumb.jpg) and [frame 149](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_149_thumb.jpg)) and the [Expo 86 Official Site Map](https://www.worldsfairphotos.com/expo86/booklets/official-site-map.pdf).
 
-![UFO H2O](Screenshots/Referenced/UfoH2O.png)
-
-![Plaza of Nations](Screenshots/Referenced/PlazaGlassFlagsTrain.jpg)
+![General Motors Pavilion on the waterfront](Screenshots/Referenced/GeneralMotorsPavilion.jpg)
 
 ![BC Place with False Creek and the Expo Center beyond the roof](Screenshots/Referenced/BCPlaceFromRobson.jpg)
 
-There are three functioning transportation systems: the Monorail with its 7 stops, the two SkyRide gondola circuits, and two stations of the Skytrain system.
+![Expo Center billboards](Screenshots/Referenced/ExpoCentreBillboards.jpg)
+
+![Yukon Pavilion entrance](Screenshots/Referenced/YukonPavilion.png)
+
+![Egypt Pavilion, the Great Hall of Ramses II](Screenshots/Referenced/GreatHallOfRamsesII.jpg)
+
+![UFO H2O seen from the splash court](Screenshots/Referenced/UfoH2OLowAngle.jpg)
+
+![Plaza of Nations](Screenshots/Referenced/PlazaOfNationsExpoWaterfront.jpg)
+
+![Inside Expo Theatre, looking across the seating tiers toward the stage](Screenshots/Referenced/ExpoTheatreInterior.jpg)
+
+![Looking past the Sun Tower toward Expo 86 and BC Place](Screenshots/Referenced/SunTowerToExpo.jpg)
+
+### Transportation
+
+There are four functioning transportation systems: the Monorail with its 7 stops, the two SkyRide gondola circuits, the ferry with its 3 stops, and two stations of the Skytrain system.
 
 ![Monorail passing the Roundhouse](Screenshots/Referenced/RoundhousePassingMonorail.jpg)
 
 ![SkyRide over the waterfront](Screenshots/Referenced/SkyRideExteriorWaterfront.png)
 
+![Expo ferry leaving China Plaza](Screenshots/Referenced/ExpoFerryDeparture.jpg)
+
 ![SkyTrain](Screenshots/Referenced/SkyTrainPlatform.jpg)
 
-Working rides/activities: Looping Starship, Scream Machine rollercoaster, the cube on slope machine at CN Pavilion.
+### Rides and activities
+
+Ride the Looping Starship, the Scream Machine roller coaster, and the Cariboo Log Chute. For a view over the fairgrounds, board one of Space Tower’s twelve parachute baskets. You can also take a short ride on the HSST demonstration train and try the cube on slope machine at the CN Pavilion.
 
 ![Looping Starship in motion](Screenshots/Referenced/LoopingStarshipInMotion.jpg)
 
 ![Scream Machine and its track](Screenshots/Referenced/ScreamMachineFullCircuitAction.jpg)
 
+![A log descending the Cariboo Log Chute](Screenshots/Referenced/CaribooDrop.jpg)
+
+![Space Tower with its parachute baskets at different heights](Screenshots/Referenced/SpaceTowerBaskets.jpg)
+
 ![Cube on slope at CN Pavilion](Screenshots/Referenced/CommMotionCubeRamp.jpg)
-
-## Contribute
-
-What do you remember from Expo 86? If you’d like to help recreate a pavilion, document a ride, or fill in a missing detail, start with the [contribution guide](CONTRIBUTING.md). The [source register](Research/SOURCES.md) records the evidence behind the reconstruction.
 
 ## Run the project
 
-Open **Expo 86 - Unity** in Unity Hub with Unity **6000.4.6f1**. Open `Assets/Scenes/Expo86.unity` and press **Play**. Click the Game view to look around. Use **WASD** or the arrow keys to move, **Shift** to run, **Space** for jetpack thrust, and **Esc** to release the mouse.
+Open **Expo 86 - Unity** in Unity Hub with Unity **6000.4.6f1**. Open `Assets/Scenes/Expo86.unity` and press **Play**.
+
+## Controls
+
+| Control | Action |
+| --- | --- |
+| Standard WASD controls | Look & movement |
+| Hold Space | Fly |
+| Hold Z | Fast-forward |
+
+## Contribute
+
+There are literally hundreds of obvious improvements to make, which is why I decided to make this open-source. I hope interested parties may contribute in whatever areas interest them.
+
+Some ideas:
+
+- Detailed 3D models - It'd be cool to see how realistic we could get things to look.
+- Sound - There is none.
+- NPCs moving about
+- Interiors
+- A toggle between Expo 86 layout and the present day.
 
 ## License
 
 Original code uses the [MIT License](LICENSE). Original assets and research use [CC BY-NC 4.0](LICENSE-CONTENT.md). Third-party sources have separate terms.
 
-This project intends no infringement of the rights of the many talented people whose work was a part of Expo 86. We thank them and hope this recreation brings renewed attention to their work.
+We are mindful that what we are modeling here is the work of the many talented people who brought Expo 86 to life. This project intends no infringement. Rather, we hope to bring more attention to their work.

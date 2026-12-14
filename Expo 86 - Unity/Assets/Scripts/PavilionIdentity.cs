@@ -9,6 +9,10 @@ public sealed class PavilionIdentity : MonoBehaviour
     [SerializeField] string displayName;
     [SerializeField, TextArea] string description;
     [SerializeField, Min(1f)] float viewingDistance = 90f;
+    [SerializeField, Tooltip("Optional list of colliders that can show this label.")]
+    Collider[] lookAtColliders;
+    [SerializeField, Tooltip("Optional surface regions in this object's local space that use a different identity.")]
+    SurfaceRegion[] lookAtRegions;
     [SerializeField, Tooltip("Optional visible meshes the HUD can select without physics colliders.")]
     MeshFilter[] lookAtMeshes;
     [SerializeField] TaperedTarget lookAtTaper;
@@ -20,6 +24,34 @@ public sealed class PavilionIdentity : MonoBehaviour
     public string Description => description;
     public float ViewingDistance => viewingDistance;
     public PavilionIdentity PrimaryIdentity => primaryIdentity ? primaryIdentity : this;
+
+    public bool AcceptsCollider(Collider hit) =>
+        lookAtColliders == null || lookAtColliders.Length == 0 ||
+        System.Array.IndexOf(lookAtColliders, hit) >= 0;
+
+    public PavilionIdentity ResolveSurface(RaycastHit hit)
+    {
+        if (lookAtRegions == null || lookAtRegions.Length == 0) return PrimaryIdentity;
+
+        Vector3 point = transform.InverseTransformPoint(hit.point);
+        Vector3 normal = transform.InverseTransformDirection(hit.normal);
+        foreach (var region in lookAtRegions)
+        {
+            if (region.collider == hit.collider && region.identity && region.identity.isActiveAndEnabled &&
+                region.bounds.Contains(point) && Vector3.Dot(normal, region.outwardNormal.normalized) > .5f)
+                return region.identity.PrimaryIdentity;
+        }
+        return PrimaryIdentity;
+    }
+
+    [System.Serializable]
+    struct SurfaceRegion
+    {
+        public Collider collider;
+        public Bounds bounds;
+        public Vector3 outwardNormal;
+        public PavilionIdentity identity;
+    }
 
     void OnEnable()
     {

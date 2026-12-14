@@ -434,3 +434,7 @@ MonoBehaviour:
   displayName: "1907 Carousel"
   description: "Built by the Philadelphia Toboggan Company in 1907, this carousel was restored for Expo 86."
   viewingDistance: 90
+  lookAtMeshes:
+  - {fileID: 510655698}
+  - {fileID: 2090709489}
+  - {fileID: 1388720571}

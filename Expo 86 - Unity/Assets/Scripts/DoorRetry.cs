@@ -38,3 +38,18 @@ internal struct DoorRetry
         return x * x + y * y + z * z <= reach * reach;
     }
 }
+
+// Each stop must see the passenger outside before a settled boarding can shorten it.
+internal struct BoardingDeparture
+{
+    private const float SettleSeconds = .35f;
+    private bool sawPassengerOutside;
+    private float settledSeconds;
+
+    internal bool Advance(bool outside, bool settledInside, float seconds)
+    {
+        sawPassengerOutside |= outside;
+        settledSeconds = settledInside && sawPassengerOutside ? settledSeconds + seconds : 0f;
+        return settledSeconds >= SettleSeconds;
+    }
+}

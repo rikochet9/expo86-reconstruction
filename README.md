@@ -1,5 +1,7 @@
 # Expo 86 — Digital Reconstruction
 
+**[Play Expo 86 in your browser](https://rikochet9.github.io/expo86-reconstruction/)**
+
 This is an open-source recreation of the Expo 86 fairgrounds in Unity. I wanted to capture the huge scale of the fair and some of my key memories from it such as Highway 86 and the Swiss Pavilion's giant watch.
 
 ![Expo Center and East Gate rings](Screenshots/Referenced/ExpoCentreAndEastGateMatched.jpg)

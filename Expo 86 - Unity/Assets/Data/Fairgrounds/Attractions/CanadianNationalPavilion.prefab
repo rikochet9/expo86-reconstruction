@@ -49,7 +49,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 125
   m_IsActive: 1
 --- !u!4 &1307517355
 Transform:
@@ -149,7 +149,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 127
   m_IsActive: 1
 --- !u!4 &1765516193
 Transform:
@@ -443,6 +443,7 @@ GameObject:
   - component: {fileID: 9154000044}
   m_Layer: 0
   m_Name: Blue and white rectangular structure
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154000041
@@ -504,6 +505,7 @@ GameObject:
   - component: {fileID: 9154000053}
   m_Layer: 0
   m_Name: Tower stripe
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154000051
@@ -554,6 +556,7 @@ GameObject:
   - component: {fileID: 9154000063}
   m_Layer: 0
   m_Name: Tower stripe
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154000061
@@ -604,6 +607,7 @@ GameObject:
   - component: {fileID: 9154000073}
   m_Layer: 0
   m_Name: Tower stripe
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154000071
@@ -654,6 +658,7 @@ GameObject:
   - component: {fileID: 9154000083}
   m_Layer: 0
   m_Name: Tower stripe
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154000081
@@ -704,6 +709,7 @@ GameObject:
   - component: {fileID: 9154000093}
   m_Layer: 0
   m_Name: Tower stripe
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154000091
@@ -754,6 +760,7 @@ GameObject:
   - component: {fileID: 9154000103}
   m_Layer: 0
   m_Name: Tower stripe
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154000101
@@ -804,6 +811,7 @@ GameObject:
   - component: {fileID: 9154000113}
   m_Layer: 0
   m_Name: Tower stripe
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154000111
@@ -854,6 +862,7 @@ GameObject:
   - component: {fileID: 9154000123}
   m_Layer: 0
   m_Name: Tower stripe
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154000121
@@ -904,6 +913,7 @@ GameObject:
   - component: {fileID: 9154000133}
   m_Layer: 0
   m_Name: Tower stripe
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154000131
@@ -1583,6 +1593,7 @@ GameObject:
   - component: {fileID: 9154000253}
   m_Layer: 0
   m_Name: Reflecting pool rim
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154000251
@@ -1633,6 +1644,7 @@ GameObject:
   - component: {fileID: 9154000263}
   m_Layer: 0
   m_Name: Reflecting pool water
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154000261
@@ -1683,6 +1695,7 @@ GameObject:
   - component: {fileID: 9154000273}
   m_Layer: 0
   m_Name: Theatre waterside walk
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154000271
@@ -1907,6 +1920,7 @@ GameObject:
   - component: {fileID: 9154001014}
   m_Layer: 0
   m_Name: Raised approach deck
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001011
@@ -1969,6 +1983,7 @@ GameObject:
   - component: {fileID: 9154001024}
   m_Layer: 0
   m_Name: End guard
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001021
@@ -2031,6 +2046,7 @@ GameObject:
   - component: {fileID: 9154001034}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001031
@@ -2093,6 +2109,7 @@ GameObject:
   - component: {fileID: 9154001044}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001041
@@ -2155,6 +2172,7 @@ GameObject:
   - component: {fileID: 9154001054}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001051
@@ -2217,6 +2235,7 @@ GameObject:
   - component: {fileID: 9154001064}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001061
@@ -2279,6 +2298,7 @@ GameObject:
   - component: {fileID: 9154001074}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001071
@@ -2341,6 +2361,7 @@ GameObject:
   - component: {fileID: 9154001084}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001081
@@ -2403,6 +2424,7 @@ GameObject:
   - component: {fileID: 9154001094}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001091
@@ -2465,6 +2487,7 @@ GameObject:
   - component: {fileID: 9154001104}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001101
@@ -2527,6 +2550,7 @@ GameObject:
   - component: {fileID: 9154001114}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001111
@@ -2589,6 +2613,7 @@ GameObject:
   - component: {fileID: 9154001124}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001121
@@ -2651,6 +2676,7 @@ GameObject:
   - component: {fileID: 9154001134}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001131
@@ -2713,6 +2739,7 @@ GameObject:
   - component: {fileID: 9154001144}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001141
@@ -2775,6 +2802,7 @@ GameObject:
   - component: {fileID: 9154001154}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001151
@@ -2837,6 +2865,7 @@ GameObject:
   - component: {fileID: 9154001164}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001161
@@ -2899,6 +2928,7 @@ GameObject:
   - component: {fileID: 9154001174}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001171
@@ -2961,6 +2991,7 @@ GameObject:
   - component: {fileID: 9154001184}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001181
@@ -3023,6 +3054,7 @@ GameObject:
   - component: {fileID: 9154001194}
   m_Layer: 0
   m_Name: Approach stair tread
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001191
@@ -3085,6 +3117,7 @@ GameObject:
   - component: {fileID: 9154001204}
   m_Layer: 0
   m_Name: Red upper rail
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001201
@@ -3146,6 +3179,7 @@ GameObject:
   - component: {fileID: 9154001213}
   m_Layer: 0
   m_Name: Red deck chord
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001211
@@ -3197,6 +3231,7 @@ GameObject:
   - component: {fileID: 9154001224}
   m_Layer: 0
   m_Name: Red lower rail
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001221
@@ -3259,6 +3294,7 @@ GameObject:
   - component: {fileID: 9154001234}
   m_Layer: 0
   m_Name: Red stair handrail
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001231
@@ -3321,6 +3357,7 @@ GameObject:
   - component: {fileID: 9154001244}
   m_Layer: 0
   m_Name: Red stair midrail
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001241
@@ -3383,6 +3420,7 @@ GameObject:
   - component: {fileID: 9154001254}
   m_Layer: 0
   m_Name: Stair rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001251
@@ -3445,6 +3483,7 @@ GameObject:
   - component: {fileID: 9154001264}
   m_Layer: 0
   m_Name: Stair rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001261
@@ -3507,6 +3546,7 @@ GameObject:
   - component: {fileID: 9154001274}
   m_Layer: 0
   m_Name: Stair rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001271
@@ -3569,6 +3609,7 @@ GameObject:
   - component: {fileID: 9154001284}
   m_Layer: 0
   m_Name: Stair rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001281
@@ -3631,6 +3672,7 @@ GameObject:
   - component: {fileID: 9154001294}
   m_Layer: 0
   m_Name: Stair rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001291
@@ -3693,6 +3735,7 @@ GameObject:
   - component: {fileID: 9154001304}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001301
@@ -3754,6 +3797,7 @@ GameObject:
   - component: {fileID: 9154001313}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001311
@@ -3804,6 +3848,7 @@ GameObject:
   - component: {fileID: 9154001323}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001321
@@ -3855,6 +3900,7 @@ GameObject:
   - component: {fileID: 9154001334}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001331
@@ -3916,6 +3962,7 @@ GameObject:
   - component: {fileID: 9154001343}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001341
@@ -3966,6 +4013,7 @@ GameObject:
   - component: {fileID: 9154001353}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001351
@@ -4017,6 +4065,7 @@ GameObject:
   - component: {fileID: 9154001364}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001361
@@ -4078,6 +4127,7 @@ GameObject:
   - component: {fileID: 9154001373}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001371
@@ -4128,6 +4178,7 @@ GameObject:
   - component: {fileID: 9154001383}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001381
@@ -4179,6 +4230,7 @@ GameObject:
   - component: {fileID: 9154001394}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001391
@@ -4240,6 +4292,7 @@ GameObject:
   - component: {fileID: 9154001403}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001401
@@ -4290,6 +4343,7 @@ GameObject:
   - component: {fileID: 9154001413}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001411
@@ -4341,6 +4395,7 @@ GameObject:
   - component: {fileID: 9154001424}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001421
@@ -4402,6 +4457,7 @@ GameObject:
   - component: {fileID: 9154001433}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001431
@@ -4452,6 +4508,7 @@ GameObject:
   - component: {fileID: 9154001443}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001441
@@ -4503,6 +4560,7 @@ GameObject:
   - component: {fileID: 9154001454}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001451
@@ -4564,6 +4622,7 @@ GameObject:
   - component: {fileID: 9154001463}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001461
@@ -4614,6 +4673,7 @@ GameObject:
   - component: {fileID: 9154001473}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001471
@@ -4665,6 +4725,7 @@ GameObject:
   - component: {fileID: 9154001484}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001481
@@ -4726,6 +4787,7 @@ GameObject:
   - component: {fileID: 9154001493}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001491
@@ -4776,6 +4838,7 @@ GameObject:
   - component: {fileID: 9154001503}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001501
@@ -4827,6 +4890,7 @@ GameObject:
   - component: {fileID: 9154001514}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001511
@@ -4888,6 +4952,7 @@ GameObject:
   - component: {fileID: 9154001523}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001521
@@ -4938,6 +5003,7 @@ GameObject:
   - component: {fileID: 9154001533}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001531
@@ -4989,6 +5055,7 @@ GameObject:
   - component: {fileID: 9154001544}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001541
@@ -5050,6 +5117,7 @@ GameObject:
   - component: {fileID: 9154001553}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001551
@@ -5100,6 +5168,7 @@ GameObject:
   - component: {fileID: 9154001563}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001561
@@ -5151,6 +5220,7 @@ GameObject:
   - component: {fileID: 9154001574}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001571
@@ -5212,6 +5282,7 @@ GameObject:
   - component: {fileID: 9154001583}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001581
@@ -5262,6 +5333,7 @@ GameObject:
   - component: {fileID: 9154001593}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001591
@@ -5313,6 +5385,7 @@ GameObject:
   - component: {fileID: 9154001604}
   m_Layer: 0
   m_Name: Red lattice end post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001601
@@ -5375,6 +5448,7 @@ GameObject:
   - component: {fileID: 9154001614}
   m_Layer: 0
   m_Name: Approach deck column
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001611
@@ -5437,6 +5511,7 @@ GameObject:
   - component: {fileID: 9154001624}
   m_Layer: 0
   m_Name: Approach deck column
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001621
@@ -5499,6 +5574,7 @@ GameObject:
   - component: {fileID: 9154001634}
   m_Layer: 0
   m_Name: Approach deck column
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001631
@@ -5561,6 +5637,7 @@ GameObject:
   - component: {fileID: 9154001644}
   m_Layer: 0
   m_Name: Approach deck column
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001641
@@ -5623,6 +5700,7 @@ GameObject:
   - component: {fileID: 9154001654}
   m_Layer: 0
   m_Name: Red upper rail
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001651
@@ -5684,6 +5762,7 @@ GameObject:
   - component: {fileID: 9154001663}
   m_Layer: 0
   m_Name: Red deck chord
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001661
@@ -5735,6 +5814,7 @@ GameObject:
   - component: {fileID: 9154001674}
   m_Layer: 0
   m_Name: Red lower rail
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001671
@@ -5797,6 +5877,7 @@ GameObject:
   - component: {fileID: 9154001684}
   m_Layer: 0
   m_Name: Red stair handrail
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001681
@@ -5859,6 +5940,7 @@ GameObject:
   - component: {fileID: 9154001694}
   m_Layer: 0
   m_Name: Red stair midrail
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001691
@@ -5921,6 +6003,7 @@ GameObject:
   - component: {fileID: 9154001704}
   m_Layer: 0
   m_Name: Stair rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001701
@@ -5983,6 +6066,7 @@ GameObject:
   - component: {fileID: 9154001714}
   m_Layer: 0
   m_Name: Stair rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001711
@@ -6045,6 +6129,7 @@ GameObject:
   - component: {fileID: 9154001724}
   m_Layer: 0
   m_Name: Stair rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001721
@@ -6107,6 +6192,7 @@ GameObject:
   - component: {fileID: 9154001734}
   m_Layer: 0
   m_Name: Stair rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001731
@@ -6169,6 +6255,7 @@ GameObject:
   - component: {fileID: 9154001744}
   m_Layer: 0
   m_Name: Stair rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001741
@@ -6231,6 +6318,7 @@ GameObject:
   - component: {fileID: 9154001754}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001751
@@ -6292,6 +6380,7 @@ GameObject:
   - component: {fileID: 9154001763}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001761
@@ -6342,6 +6431,7 @@ GameObject:
   - component: {fileID: 9154001773}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001771
@@ -6393,6 +6483,7 @@ GameObject:
   - component: {fileID: 9154001784}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001781
@@ -6454,6 +6545,7 @@ GameObject:
   - component: {fileID: 9154001793}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001791
@@ -6504,6 +6596,7 @@ GameObject:
   - component: {fileID: 9154001803}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001801
@@ -6555,6 +6648,7 @@ GameObject:
   - component: {fileID: 9154001814}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001811
@@ -6616,6 +6710,7 @@ GameObject:
   - component: {fileID: 9154001823}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001821
@@ -6666,6 +6761,7 @@ GameObject:
   - component: {fileID: 9154001833}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001831
@@ -6717,6 +6813,7 @@ GameObject:
   - component: {fileID: 9154001844}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001841
@@ -6778,6 +6875,7 @@ GameObject:
   - component: {fileID: 9154001853}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001851
@@ -6828,6 +6926,7 @@ GameObject:
   - component: {fileID: 9154001863}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001861
@@ -6879,6 +6978,7 @@ GameObject:
   - component: {fileID: 9154001874}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001871
@@ -6940,6 +7040,7 @@ GameObject:
   - component: {fileID: 9154001883}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001881
@@ -6990,6 +7091,7 @@ GameObject:
   - component: {fileID: 9154001893}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001891
@@ -7041,6 +7143,7 @@ GameObject:
   - component: {fileID: 9154001904}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001901
@@ -7102,6 +7205,7 @@ GameObject:
   - component: {fileID: 9154001913}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001911
@@ -7152,6 +7256,7 @@ GameObject:
   - component: {fileID: 9154001923}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001921
@@ -7203,6 +7308,7 @@ GameObject:
   - component: {fileID: 9154001934}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001931
@@ -7264,6 +7370,7 @@ GameObject:
   - component: {fileID: 9154001943}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001941
@@ -7314,6 +7421,7 @@ GameObject:
   - component: {fileID: 9154001953}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001951
@@ -7365,6 +7473,7 @@ GameObject:
   - component: {fileID: 9154001964}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001961
@@ -7426,6 +7535,7 @@ GameObject:
   - component: {fileID: 9154001973}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001971
@@ -7476,6 +7586,7 @@ GameObject:
   - component: {fileID: 9154001983}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001981
@@ -7527,6 +7638,7 @@ GameObject:
   - component: {fileID: 9154001994}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154001991
@@ -7588,6 +7700,7 @@ GameObject:
   - component: {fileID: 9154002003}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002001
@@ -7638,6 +7751,7 @@ GameObject:
   - component: {fileID: 9154002013}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002011
@@ -7689,6 +7803,7 @@ GameObject:
   - component: {fileID: 9154002024}
   m_Layer: 0
   m_Name: Red lattice post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002021
@@ -7750,6 +7865,7 @@ GameObject:
   - component: {fileID: 9154002033}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002031
@@ -7800,6 +7916,7 @@ GameObject:
   - component: {fileID: 9154002043}
   m_Layer: 0
   m_Name: Red lattice diagonal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002041
@@ -7851,6 +7968,7 @@ GameObject:
   - component: {fileID: 9154002054}
   m_Layer: 0
   m_Name: Red lattice end post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002051
@@ -7913,6 +8031,7 @@ GameObject:
   - component: {fileID: 9154002064}
   m_Layer: 0
   m_Name: Approach deck column
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002061
@@ -7975,6 +8094,7 @@ GameObject:
   - component: {fileID: 9154002074}
   m_Layer: 0
   m_Name: Approach deck column
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002071
@@ -8037,6 +8157,7 @@ GameObject:
   - component: {fileID: 9154002084}
   m_Layer: 0
   m_Name: Approach deck column
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002081
@@ -8099,6 +8220,7 @@ GameObject:
   - component: {fileID: 9154002094}
   m_Layer: 0
   m_Name: Approach deck column
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002091
@@ -8226,6 +8348,7 @@ GameObject:
   - component: {fileID: 9154002224}
   m_Layer: 0
   m_Name: Mounting foot
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002221
@@ -8287,6 +8410,7 @@ GameObject:
   - component: {fileID: 9154002233}
   m_Layer: 0
   m_Name: Slim support
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002231
@@ -8337,6 +8461,7 @@ GameObject:
   - component: {fileID: 9154002243}
   m_Layer: 0
   m_Name: Green sphere
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002241
@@ -8418,6 +8543,7 @@ GameObject:
   - component: {fileID: 9154002264}
   m_Layer: 0
   m_Name: Mounting foot
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002261
@@ -8479,6 +8605,7 @@ GameObject:
   - component: {fileID: 9154002273}
   m_Layer: 0
   m_Name: Slim support
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002271
@@ -8529,6 +8656,7 @@ GameObject:
   - component: {fileID: 9154002283}
   m_Layer: 0
   m_Name: Green sphere
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002281
@@ -8622,6 +8750,7 @@ GameObject:
   - component: {fileID: 9154002304}
   m_Layer: 0
   m_Name: Rig plinth
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002301
@@ -8683,6 +8812,7 @@ GameObject:
   - component: {fileID: 9154002313}
   m_Layer: 0
   m_Name: Blue fabric canopy
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002311
@@ -8733,6 +8863,7 @@ GameObject:
   - component: {fileID: 9154002323}
   m_Layer: 0
   m_Name: Offset support mast
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002321
@@ -8784,6 +8915,7 @@ GameObject:
   - component: {fileID: 9154002334}
   m_Layer: 0
   m_Name: Mast mounting foot
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002331
@@ -8845,6 +8977,7 @@ GameObject:
   - component: {fileID: 9154002343}
   m_Layer: 0
   m_Name: Mast cross arm
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002341
@@ -8895,6 +9028,7 @@ GameObject:
   - component: {fileID: 9154002353}
   m_Layer: 0
   m_Name: Hoist line
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002351
@@ -8945,6 +9079,7 @@ GameObject:
   - component: {fileID: 9154002363}
   m_Layer: 0
   m_Name: Parachute shroud line
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002361
@@ -8995,6 +9130,7 @@ GameObject:
   - component: {fileID: 9154002373}
   m_Layer: 0
   m_Name: Parachute shroud line
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002371
@@ -9045,6 +9181,7 @@ GameObject:
   - component: {fileID: 9154002383}
   m_Layer: 0
   m_Name: Parachute shroud line
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002381
@@ -9095,6 +9232,7 @@ GameObject:
   - component: {fileID: 9154002393}
   m_Layer: 0
   m_Name: Parachute shroud line
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002391
@@ -9145,6 +9283,7 @@ GameObject:
   - component: {fileID: 9154002403}
   m_Layer: 0
   m_Name: Parachute shroud line
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002401
@@ -9195,6 +9334,7 @@ GameObject:
   - component: {fileID: 9154002413}
   m_Layer: 0
   m_Name: Parachute shroud line
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002411
@@ -9245,6 +9385,7 @@ GameObject:
   - component: {fileID: 9154002423}
   m_Layer: 0
   m_Name: Parachute shroud line
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002421
@@ -9295,6 +9436,7 @@ GameObject:
   - component: {fileID: 9154002433}
   m_Layer: 0
   m_Name: Parachute shroud line
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002431
@@ -9345,6 +9487,7 @@ GameObject:
   - component: {fileID: 9154002443}
   m_Layer: 0
   m_Name: Line gathering ring
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002441
@@ -9432,6 +9575,7 @@ GameObject:
   - component: {fileID: 9154002514}
   m_Layer: 0
   m_Name: Red circular rim
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002511
@@ -9494,6 +9638,7 @@ GameObject:
   - component: {fileID: 9154002523}
   m_Layer: 0
   m_Name: Inset dark circular platform
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002521
@@ -9544,6 +9689,7 @@ GameObject:
   - component: {fileID: 9154002533}
   m_Layer: 0
   m_Name: Central mounting plate
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002531
@@ -9594,6 +9740,7 @@ GameObject:
   - component: {fileID: 9154002543}
   m_Layer: 0
   m_Name: Rim mounting block
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002541
@@ -9644,6 +9791,7 @@ GameObject:
   - component: {fileID: 9154002553}
   m_Layer: 0
   m_Name: Rim mounting block
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002551
@@ -9694,6 +9842,7 @@ GameObject:
   - component: {fileID: 9154002563}
   m_Layer: 0
   m_Name: Rim mounting block
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002561
@@ -9744,6 +9893,7 @@ GameObject:
   - component: {fileID: 9154002573}
   m_Layer: 0
   m_Name: Rim mounting block
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002571
@@ -9794,6 +9944,7 @@ GameObject:
   - component: {fileID: 9154002583}
   m_Layer: 0
   m_Name: Rim mounting block
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002581
@@ -9844,6 +9995,7 @@ GameObject:
   - component: {fileID: 9154002593}
   m_Layer: 0
   m_Name: Rim mounting block
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002591
@@ -9927,6 +10079,7 @@ GameObject:
   - component: {fileID: 9154002614}
   m_Layer: 0
   m_Name: Dark support base
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002611
@@ -9989,6 +10142,7 @@ GameObject:
   - component: {fileID: 9154002624}
   m_Layer: 0
   m_Name: Panel upright
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002621
@@ -10051,6 +10205,7 @@ GameObject:
   - component: {fileID: 9154002634}
   m_Layer: 0
   m_Name: Panel upright
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002631
@@ -10113,6 +10268,7 @@ GameObject:
   - component: {fileID: 9154002644}
   m_Layer: 0
   m_Name: Panel backing
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002641
@@ -10174,6 +10330,7 @@ GameObject:
   - component: {fileID: 9154002653}
   m_Layer: 0
   m_Name: Pale panel face
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002651
@@ -10301,6 +10458,7 @@ GameObject:
   - component: {fileID: 9154002724}
   m_Layer: 0
   m_Name: Station mounting base
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002721
@@ -10362,6 +10520,7 @@ GameObject:
   - component: {fileID: 9154002733}
   m_Layer: 0
   m_Name: Bicycle frame tube
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002731
@@ -10412,6 +10571,7 @@ GameObject:
   - component: {fileID: 9154002743}
   m_Layer: 0
   m_Name: Bicycle frame tube
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002741
@@ -10462,6 +10622,7 @@ GameObject:
   - component: {fileID: 9154002753}
   m_Layer: 0
   m_Name: Bicycle frame tube
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002751
@@ -10512,6 +10673,7 @@ GameObject:
   - component: {fileID: 9154002763}
   m_Layer: 0
   m_Name: Bicycle frame tube
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002761
@@ -10562,6 +10724,7 @@ GameObject:
   - component: {fileID: 9154002773}
   m_Layer: 0
   m_Name: Bicycle frame tube
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002771
@@ -10612,6 +10775,7 @@ GameObject:
   - component: {fileID: 9154002783}
   m_Layer: 0
   m_Name: Seat post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002781
@@ -10662,6 +10826,7 @@ GameObject:
   - component: {fileID: 9154002793}
   m_Layer: 0
   m_Name: Saddle
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002791
@@ -10712,6 +10877,7 @@ GameObject:
   - component: {fileID: 9154002803}
   m_Layer: 0
   m_Name: Handlebar stem
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002801
@@ -10762,6 +10928,7 @@ GameObject:
   - component: {fileID: 9154002813}
   m_Layer: 0
   m_Name: Handlebar
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002811
@@ -10812,6 +10979,7 @@ GameObject:
   - component: {fileID: 9154002823}
   m_Layer: 0
   m_Name: Handle grip
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002821
@@ -10862,6 +11030,7 @@ GameObject:
   - component: {fileID: 9154002833}
   m_Layer: 0
   m_Name: Pedal crank
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002831
@@ -10912,6 +11081,7 @@ GameObject:
   - component: {fileID: 9154002843}
   m_Layer: 0
   m_Name: Pedal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002841
@@ -10962,6 +11132,7 @@ GameObject:
   - component: {fileID: 9154002853}
   m_Layer: 0
   m_Name: Handle grip
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002851
@@ -11012,6 +11183,7 @@ GameObject:
   - component: {fileID: 9154002863}
   m_Layer: 0
   m_Name: Pedal crank
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002861
@@ -11062,6 +11234,7 @@ GameObject:
   - component: {fileID: 9154002873}
   m_Layer: 0
   m_Name: Pedal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002871
@@ -11112,6 +11285,7 @@ GameObject:
   - component: {fileID: 9154002883}
   m_Layer: 0
   m_Name: Flywheel cover
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002881
@@ -11162,6 +11336,7 @@ GameObject:
   - component: {fileID: 9154002893}
   m_Layer: 0
   m_Name: Flywheel hub
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002891
@@ -11212,6 +11387,7 @@ GameObject:
   - component: {fileID: 9154002903}
   m_Layer: 0
   m_Name: Crank housing
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002901
@@ -11309,6 +11485,7 @@ GameObject:
   - component: {fileID: 9154002924}
   m_Layer: 0
   m_Name: Station mounting base
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002921
@@ -11370,6 +11547,7 @@ GameObject:
   - component: {fileID: 9154002933}
   m_Layer: 0
   m_Name: Bicycle frame tube
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002931
@@ -11420,6 +11598,7 @@ GameObject:
   - component: {fileID: 9154002943}
   m_Layer: 0
   m_Name: Bicycle frame tube
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002941
@@ -11470,6 +11649,7 @@ GameObject:
   - component: {fileID: 9154002953}
   m_Layer: 0
   m_Name: Bicycle frame tube
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002951
@@ -11520,6 +11700,7 @@ GameObject:
   - component: {fileID: 9154002963}
   m_Layer: 0
   m_Name: Bicycle frame tube
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002961
@@ -11570,6 +11751,7 @@ GameObject:
   - component: {fileID: 9154002973}
   m_Layer: 0
   m_Name: Bicycle frame tube
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002971
@@ -11620,6 +11802,7 @@ GameObject:
   - component: {fileID: 9154002983}
   m_Layer: 0
   m_Name: Seat post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002981
@@ -11670,6 +11853,7 @@ GameObject:
   - component: {fileID: 9154002993}
   m_Layer: 0
   m_Name: Saddle
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154002991
@@ -11720,6 +11904,7 @@ GameObject:
   - component: {fileID: 9154003003}
   m_Layer: 0
   m_Name: Handlebar stem
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003001
@@ -11770,6 +11955,7 @@ GameObject:
   - component: {fileID: 9154003013}
   m_Layer: 0
   m_Name: Handlebar
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003011
@@ -11820,6 +12006,7 @@ GameObject:
   - component: {fileID: 9154003023}
   m_Layer: 0
   m_Name: Handle grip
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003021
@@ -11870,6 +12057,7 @@ GameObject:
   - component: {fileID: 9154003033}
   m_Layer: 0
   m_Name: Pedal crank
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003031
@@ -11920,6 +12108,7 @@ GameObject:
   - component: {fileID: 9154003043}
   m_Layer: 0
   m_Name: Pedal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003041
@@ -11970,6 +12159,7 @@ GameObject:
   - component: {fileID: 9154003053}
   m_Layer: 0
   m_Name: Handle grip
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003051
@@ -12020,6 +12210,7 @@ GameObject:
   - component: {fileID: 9154003063}
   m_Layer: 0
   m_Name: Pedal crank
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003061
@@ -12070,6 +12261,7 @@ GameObject:
   - component: {fileID: 9154003073}
   m_Layer: 0
   m_Name: Pedal
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003071
@@ -12120,6 +12312,7 @@ GameObject:
   - component: {fileID: 9154003083}
   m_Layer: 0
   m_Name: Flywheel cover
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003081
@@ -12170,6 +12363,7 @@ GameObject:
   - component: {fileID: 9154003093}
   m_Layer: 0
   m_Name: Flywheel hub
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003091
@@ -12220,6 +12414,7 @@ GameObject:
   - component: {fileID: 9154003103}
   m_Layer: 0
   m_Name: Crank housing
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003101
@@ -12306,6 +12501,7 @@ GameObject:
   - component: {fileID: 9154003124}
   m_Layer: 0
   m_Name: Lift frame footing
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003121
@@ -12367,6 +12563,7 @@ GameObject:
   - component: {fileID: 9154003133}
   m_Layer: 0
   m_Name: Lift frame upright
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003131
@@ -12418,6 +12615,7 @@ GameObject:
   - component: {fileID: 9154003144}
   m_Layer: 0
   m_Name: Lift frame footing
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003141
@@ -12479,6 +12677,7 @@ GameObject:
   - component: {fileID: 9154003153}
   m_Layer: 0
   m_Name: Lift frame upright
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003151
@@ -12529,6 +12728,7 @@ GameObject:
   - component: {fileID: 9154003163}
   m_Layer: 0
   m_Name: Lift frame crossbar
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003161
@@ -12579,6 +12779,7 @@ GameObject:
   - component: {fileID: 9154003173}
   m_Layer: 0
   m_Name: Suspended hoop
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003171
@@ -12629,6 +12830,7 @@ GameObject:
   - component: {fileID: 9154003183}
   m_Layer: 0
   m_Name: Suspension line
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003181
@@ -12679,6 +12881,7 @@ GameObject:
   - component: {fileID: 9154003193}
   m_Layer: 0
   m_Name: Suspension line
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003191
@@ -12816,6 +13019,7 @@ GameObject:
   - component: {fileID: 9154003214}
   m_Layer: 0
   m_Name: Display plinth
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003211
@@ -12878,6 +13082,7 @@ GameObject:
   - component: {fileID: 9154003224}
   m_Layer: 0
   m_Name: Orange frame support
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003221
@@ -12940,6 +13145,7 @@ GameObject:
   - component: {fileID: 9154003234}
   m_Layer: 0
   m_Name: Orange frame support
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003231
@@ -13002,6 +13208,7 @@ GameObject:
   - component: {fileID: 9154003244}
   m_Layer: 0
   m_Name: Orange frame support
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003241
@@ -13064,6 +13271,7 @@ GameObject:
   - component: {fileID: 9154003254}
   m_Layer: 0
   m_Name: Orange frame support
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003251
@@ -13125,6 +13333,7 @@ GameObject:
   - component: {fileID: 9154003263}
   m_Layer: 0
   m_Name: Transverse orange beam
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003261
@@ -13175,6 +13384,7 @@ GameObject:
   - component: {fileID: 9154003273}
   m_Layer: 0
   m_Name: Inclined orange brace
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003271
@@ -13225,6 +13435,7 @@ GameObject:
   - component: {fileID: 9154003283}
   m_Layer: 0
   m_Name: Inclined orange brace
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003281
@@ -13275,6 +13486,7 @@ GameObject:
   - component: {fileID: 9154003293}
   m_Layer: 0
   m_Name: Transverse orange beam
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003291
@@ -13325,6 +13537,7 @@ GameObject:
   - component: {fileID: 9154003303}
   m_Layer: 0
   m_Name: Inclined orange brace
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003301
@@ -13375,6 +13588,7 @@ GameObject:
   - component: {fileID: 9154003313}
   m_Layer: 0
   m_Name: Inclined orange brace
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003311
@@ -13425,6 +13639,7 @@ GameObject:
   - component: {fileID: 9154003323}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003321
@@ -13475,6 +13690,7 @@ GameObject:
   - component: {fileID: 9154003333}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003331
@@ -13525,6 +13741,7 @@ GameObject:
   - component: {fileID: 9154003343}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003341
@@ -13575,6 +13792,7 @@ GameObject:
   - component: {fileID: 9154003353}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003351
@@ -13625,6 +13843,7 @@ GameObject:
   - component: {fileID: 9154003363}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003361
@@ -13675,6 +13894,7 @@ GameObject:
   - component: {fileID: 9154003373}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003371
@@ -13725,6 +13945,7 @@ GameObject:
   - component: {fileID: 9154003383}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003381
@@ -13775,6 +13996,7 @@ GameObject:
   - component: {fileID: 9154003393}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003391
@@ -13825,6 +14047,7 @@ GameObject:
   - component: {fileID: 9154003403}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003401
@@ -13875,6 +14098,7 @@ GameObject:
   - component: {fileID: 9154003413}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003411
@@ -13925,6 +14149,7 @@ GameObject:
   - component: {fileID: 9154003423}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003421
@@ -13975,6 +14200,7 @@ GameObject:
   - component: {fileID: 9154003433}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003431
@@ -14025,6 +14251,7 @@ GameObject:
   - component: {fileID: 9154003443}
   m_Layer: 0
   m_Name: Pale arch accent
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003441
@@ -14075,6 +14302,7 @@ GameObject:
   - component: {fileID: 9154003453}
   m_Layer: 0
   m_Name: Pale arch accent
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003451
@@ -14125,6 +14353,7 @@ GameObject:
   - component: {fileID: 9154003463}
   m_Layer: 0
   m_Name: Pale arch accent
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003461
@@ -14175,6 +14404,7 @@ GameObject:
   - component: {fileID: 9154003473}
   m_Layer: 0
   m_Name: Pale arch accent
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003471
@@ -14225,6 +14455,7 @@ GameObject:
   - component: {fileID: 9154003483}
   m_Layer: 0
   m_Name: Pale arch accent
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003481
@@ -14275,6 +14506,7 @@ GameObject:
   - component: {fileID: 9154003493}
   m_Layer: 0
   m_Name: Pale arch accent
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003491
@@ -14325,6 +14557,7 @@ GameObject:
   - component: {fileID: 9154003503}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003501
@@ -14375,6 +14608,7 @@ GameObject:
   - component: {fileID: 9154003513}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003511
@@ -14425,6 +14659,7 @@ GameObject:
   - component: {fileID: 9154003523}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003521
@@ -14475,6 +14710,7 @@ GameObject:
   - component: {fileID: 9154003533}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003531
@@ -14525,6 +14761,7 @@ GameObject:
   - component: {fileID: 9154003543}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003541
@@ -14575,6 +14812,7 @@ GameObject:
   - component: {fileID: 9154003553}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003551
@@ -14625,6 +14863,7 @@ GameObject:
   - component: {fileID: 9154003563}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003561
@@ -14675,6 +14914,7 @@ GameObject:
   - component: {fileID: 9154003573}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003571
@@ -14725,6 +14965,7 @@ GameObject:
   - component: {fileID: 9154003583}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003581
@@ -14775,6 +15016,7 @@ GameObject:
   - component: {fileID: 9154003593}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003591
@@ -14825,6 +15067,7 @@ GameObject:
   - component: {fileID: 9154003603}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003601
@@ -14875,6 +15118,7 @@ GameObject:
   - component: {fileID: 9154003613}
   m_Layer: 0
   m_Name: Orange arch segment
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003611
@@ -14925,6 +15169,7 @@ GameObject:
   - component: {fileID: 9154003623}
   m_Layer: 0
   m_Name: Pale arch accent
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003621
@@ -14975,6 +15220,7 @@ GameObject:
   - component: {fileID: 9154003633}
   m_Layer: 0
   m_Name: Pale arch accent
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003631
@@ -15025,6 +15271,7 @@ GameObject:
   - component: {fileID: 9154003643}
   m_Layer: 0
   m_Name: Pale arch accent
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003641
@@ -15075,6 +15322,7 @@ GameObject:
   - component: {fileID: 9154003653}
   m_Layer: 0
   m_Name: Pale arch accent
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003651
@@ -15125,6 +15373,7 @@ GameObject:
   - component: {fileID: 9154003663}
   m_Layer: 0
   m_Name: Pale arch accent
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003661
@@ -15175,6 +15424,7 @@ GameObject:
   - component: {fileID: 9154003673}
   m_Layer: 0
   m_Name: Pale arch accent
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003671
@@ -15225,6 +15475,7 @@ GameObject:
   - component: {fileID: 9154003683}
   m_Layer: 0
   m_Name: Arch cross tie
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003681
@@ -15275,6 +15526,7 @@ GameObject:
   - component: {fileID: 9154003693}
   m_Layer: 0
   m_Name: Arch cross tie
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003691
@@ -15325,6 +15577,7 @@ GameObject:
   - component: {fileID: 9154003703}
   m_Layer: 0
   m_Name: Arch cross tie
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003701
@@ -15375,6 +15628,7 @@ GameObject:
   - component: {fileID: 9154003713}
   m_Layer: 0
   m_Name: Arch cross tie
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003711
@@ -15425,6 +15679,7 @@ GameObject:
   - component: {fileID: 9154003723}
   m_Layer: 0
   m_Name: Arch cross tie
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003721
@@ -15475,6 +15730,7 @@ GameObject:
   - component: {fileID: 9154003733}
   m_Layer: 0
   m_Name: Arch cross tie
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003731
@@ -15556,6 +15812,7 @@ GameObject:
   - component: {fileID: 9154003753}
   m_Layer: 0
   m_Name: Hanger
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003751
@@ -15606,6 +15863,7 @@ GameObject:
   - component: {fileID: 9154003763}
   m_Layer: 0
   m_Name: Teal central form
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003761
@@ -15656,6 +15914,7 @@ GameObject:
   - component: {fileID: 9154003773}
   m_Layer: 0
   m_Name: Dark end collar
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003771
@@ -15706,6 +15965,7 @@ GameObject:
   - component: {fileID: 9154003783}
   m_Layer: 0
   m_Name: Dark end collar
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003781
@@ -15756,6 +16016,7 @@ GameObject:
   - component: {fileID: 9154003793}
   m_Layer: 0
   m_Name: Pale inset cap
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003791
@@ -15837,6 +16098,7 @@ GameObject:
   - component: {fileID: 9154003813}
   m_Layer: 0
   m_Name: Hanger
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003811
@@ -15887,6 +16149,7 @@ GameObject:
   - component: {fileID: 9154003823}
   m_Layer: 0
   m_Name: Teal central form
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003821
@@ -15937,6 +16200,7 @@ GameObject:
   - component: {fileID: 9154003833}
   m_Layer: 0
   m_Name: Dark end collar
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003831
@@ -15987,6 +16251,7 @@ GameObject:
   - component: {fileID: 9154003843}
   m_Layer: 0
   m_Name: Dark end collar
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003841
@@ -16037,6 +16302,7 @@ GameObject:
   - component: {fileID: 9154003853}
   m_Layer: 0
   m_Name: Pale inset cap
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003851
@@ -16118,6 +16384,7 @@ GameObject:
   - component: {fileID: 9154003873}
   m_Layer: 0
   m_Name: Hanger
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003871
@@ -16168,6 +16435,7 @@ GameObject:
   - component: {fileID: 9154003883}
   m_Layer: 0
   m_Name: Teal central form
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003881
@@ -16218,6 +16486,7 @@ GameObject:
   - component: {fileID: 9154003893}
   m_Layer: 0
   m_Name: Dark end collar
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003891
@@ -16268,6 +16537,7 @@ GameObject:
   - component: {fileID: 9154003903}
   m_Layer: 0
   m_Name: Dark end collar
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003901
@@ -16318,6 +16588,7 @@ GameObject:
   - component: {fileID: 9154003913}
   m_Layer: 0
   m_Name: Pale inset cap
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154003911
@@ -16412,6 +16683,7 @@ GameObject:
   - component: {fileID: 9154004014}
   m_Layer: 0
   m_Name: Recess shadow wall
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004011
@@ -16474,6 +16746,7 @@ GameObject:
   - component: {fileID: 9154004024}
   m_Layer: 0
   m_Name: Recess floor
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004021
@@ -16535,6 +16808,7 @@ GameObject:
   - component: {fileID: 9154004033}
   m_Layer: 0
   m_Name: Recess soffit
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004031
@@ -16586,6 +16860,7 @@ GameObject:
   - component: {fileID: 9154004044}
   m_Layer: 0
   m_Name: West opening return
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004041
@@ -16648,6 +16923,7 @@ GameObject:
   - component: {fileID: 9154004054}
   m_Layer: 0
   m_Name: East opening return
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004051
@@ -16710,6 +16986,7 @@ GameObject:
   - component: {fileID: 9154004064}
   m_Layer: 0
   m_Name: Balcony upper rail
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004061
@@ -16771,6 +17048,7 @@ GameObject:
   - component: {fileID: 9154004073}
   m_Layer: 0
   m_Name: Balcony lower rail
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004071
@@ -16821,6 +17099,7 @@ GameObject:
   - component: {fileID: 9154004083}
   m_Layer: 0
   m_Name: Balcony rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004081
@@ -16871,6 +17150,7 @@ GameObject:
   - component: {fileID: 9154004093}
   m_Layer: 0
   m_Name: Balcony rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004091
@@ -16921,6 +17201,7 @@ GameObject:
   - component: {fileID: 9154004103}
   m_Layer: 0
   m_Name: Balcony rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004101
@@ -16971,6 +17252,7 @@ GameObject:
   - component: {fileID: 9154004113}
   m_Layer: 0
   m_Name: Balcony rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004111
@@ -17021,6 +17303,7 @@ GameObject:
   - component: {fileID: 9154004123}
   m_Layer: 0
   m_Name: Balcony rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004121
@@ -17071,6 +17354,7 @@ GameObject:
   - component: {fileID: 9154004133}
   m_Layer: 0
   m_Name: Balcony rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004131
@@ -17121,6 +17405,7 @@ GameObject:
   - component: {fileID: 9154004143}
   m_Layer: 0
   m_Name: Balcony rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004141
@@ -17171,6 +17456,7 @@ GameObject:
   - component: {fileID: 9154004153}
   m_Layer: 0
   m_Name: Balcony rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004151
@@ -17221,6 +17507,7 @@ GameObject:
   - component: {fileID: 9154004163}
   m_Layer: 0
   m_Name: Balcony rail post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004161
@@ -17302,6 +17589,7 @@ GameObject:
   - component: {fileID: 9154004214}
   m_Layer: 0
   m_Name: Yellow sloped casing
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004211
@@ -17365,6 +17653,7 @@ GameObject:
   - component: {fileID: 9154004224}
   m_Layer: 0
   m_Name: Dark base plinth
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004221
@@ -17426,6 +17715,7 @@ GameObject:
   - component: {fileID: 9154004233}
   m_Layer: 0
   m_Name: Dark rectangular inset
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004231
@@ -17521,6 +17811,7 @@ GameObject:
   - component: {fileID: 9154004313}
   m_Layer: 0
   m_Name: Illuminated CN theatre mark
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004311
@@ -17571,6 +17862,7 @@ GameObject:
   - component: {fileID: 9154004323}
   m_Layer: 0
   m_Name: Red poolside trim
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004321
@@ -17621,6 +17913,7 @@ GameObject:
   - component: {fileID: 9154004333}
   m_Layer: 0
   m_Name: Poolside trim support
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004331
@@ -17671,6 +17964,7 @@ GameObject:
   - component: {fileID: 9154004343}
   m_Layer: 0
   m_Name: Poolside trim support
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004341
@@ -17721,6 +18015,7 @@ GameObject:
   - component: {fileID: 9154004353}
   m_Layer: 0
   m_Name: Poolside trim support
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004351
@@ -17771,6 +18066,7 @@ GameObject:
   - component: {fileID: 9154004363}
   m_Layer: 0
   m_Name: Poolside trim support
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004361
@@ -17821,6 +18117,7 @@ GameObject:
   - component: {fileID: 9154004373}
   m_Layer: 0
   m_Name: Poolside trim support
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004371
@@ -17871,6 +18168,7 @@ GameObject:
   - component: {fileID: 9154004383}
   m_Layer: 0
   m_Name: Poolside trim support
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004381
@@ -17921,6 +18219,7 @@ GameObject:
   - component: {fileID: 9154004393}
   m_Layer: 0
   m_Name: Pale waterfront post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004391
@@ -17971,6 +18270,7 @@ GameObject:
   - component: {fileID: 9154004403}
   m_Layer: 0
   m_Name: Waterfront post cap
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004401
@@ -18021,6 +18321,7 @@ GameObject:
   - component: {fileID: 9154004413}
   m_Layer: 0
   m_Name: Pale waterfront post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004411
@@ -18071,6 +18372,7 @@ GameObject:
   - component: {fileID: 9154004423}
   m_Layer: 0
   m_Name: Waterfront post cap
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004421
@@ -18121,6 +18423,7 @@ GameObject:
   - component: {fileID: 9154004433}
   m_Layer: 0
   m_Name: Pale waterfront post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004431
@@ -18171,6 +18474,7 @@ GameObject:
   - component: {fileID: 9154004443}
   m_Layer: 0
   m_Name: Waterfront post cap
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004441
@@ -18221,6 +18525,7 @@ GameObject:
   - component: {fileID: 9154004453}
   m_Layer: 0
   m_Name: Pale waterfront post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004451
@@ -18271,6 +18576,7 @@ GameObject:
   - component: {fileID: 9154004463}
   m_Layer: 0
   m_Name: Waterfront post cap
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004461
@@ -18321,6 +18627,7 @@ GameObject:
   - component: {fileID: 9154004473}
   m_Layer: 0
   m_Name: Pale waterfront post
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004471
@@ -18371,6 +18678,7 @@ GameObject:
   - component: {fileID: 9154004483}
   m_Layer: 0
   m_Name: Waterfront post cap
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &9154004481

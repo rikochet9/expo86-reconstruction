@@ -51,7 +51,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 127
   m_IsActive: 1
 --- !u!4 &98576555
 Transform:
@@ -164,7 +164,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 127
   m_IsActive: 1
 --- !u!4 &1698034956
 Transform:
@@ -334,6 +334,7 @@ GameObject:
   - component: {fileID: 881860521033}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521031
@@ -409,6 +410,7 @@ GameObject:
   - component: {fileID: 881860521038}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521036
@@ -484,6 +486,7 @@ GameObject:
   - component: {fileID: 881860521043}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521041
@@ -559,6 +562,7 @@ GameObject:
   - component: {fileID: 881860521048}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521046
@@ -634,6 +638,7 @@ GameObject:
   - component: {fileID: 881860521053}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521051
@@ -709,6 +714,7 @@ GameObject:
   - component: {fileID: 881860521058}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521056
@@ -784,6 +790,7 @@ GameObject:
   - component: {fileID: 881860521063}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521061
@@ -859,6 +866,7 @@ GameObject:
   - component: {fileID: 881860521068}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521066
@@ -934,6 +942,7 @@ GameObject:
   - component: {fileID: 881860521073}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521071
@@ -1009,6 +1018,7 @@ GameObject:
   - component: {fileID: 881860521078}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521076
@@ -1084,6 +1094,7 @@ GameObject:
   - component: {fileID: 881860521083}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521081
@@ -1159,6 +1170,7 @@ GameObject:
   - component: {fileID: 881860521088}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521086
@@ -1234,6 +1246,7 @@ GameObject:
   - component: {fileID: 881860521093}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521091
@@ -1309,6 +1322,7 @@ GameObject:
   - component: {fileID: 881860521098}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521096
@@ -1384,6 +1398,7 @@ GameObject:
   - component: {fileID: 881860521103}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521101
@@ -1459,6 +1474,7 @@ GameObject:
   - component: {fileID: 881860521108}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521106
@@ -1534,6 +1550,7 @@ GameObject:
   - component: {fileID: 881860521113}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521111
@@ -1609,6 +1626,7 @@ GameObject:
   - component: {fileID: 881860521118}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521116
@@ -1684,6 +1702,7 @@ GameObject:
   - component: {fileID: 881860521123}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521121
@@ -1759,6 +1778,7 @@ GameObject:
   - component: {fileID: 881860521128}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521126
@@ -1834,6 +1854,7 @@ GameObject:
   - component: {fileID: 881860521133}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521131
@@ -1909,6 +1930,7 @@ GameObject:
   - component: {fileID: 881860521138}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521136
@@ -1984,6 +2006,7 @@ GameObject:
   - component: {fileID: 881860521143}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521141
@@ -2059,6 +2082,7 @@ GameObject:
   - component: {fileID: 881860521148}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521146
@@ -2134,6 +2158,7 @@ GameObject:
   - component: {fileID: 881860521153}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521151
@@ -2209,6 +2234,7 @@ GameObject:
   - component: {fileID: 881860521158}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521156
@@ -2284,6 +2310,7 @@ GameObject:
   - component: {fileID: 881860521163}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521161
@@ -2359,6 +2386,7 @@ GameObject:
   - component: {fileID: 881860521168}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521166
@@ -2434,6 +2462,7 @@ GameObject:
   - component: {fileID: 881860521173}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521171
@@ -2509,6 +2538,7 @@ GameObject:
   - component: {fileID: 881860521178}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521176
@@ -2584,6 +2614,7 @@ GameObject:
   - component: {fileID: 881860521183}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521181
@@ -2659,6 +2690,7 @@ GameObject:
   - component: {fileID: 881860521188}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521186
@@ -2734,6 +2766,7 @@ GameObject:
   - component: {fileID: 881860521193}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521191
@@ -2809,6 +2842,7 @@ GameObject:
   - component: {fileID: 881860521198}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521196
@@ -2884,6 +2918,7 @@ GameObject:
   - component: {fileID: 881860521203}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521201
@@ -2959,6 +2994,7 @@ GameObject:
   - component: {fileID: 881860521208}
   m_Layer: 0
   m_Name: Open gable sign frame
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521206
@@ -3034,6 +3070,7 @@ GameObject:
   - component: {fileID: 881860521213}
   m_Layer: 0
   m_Name: Open gable sign frame
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521211
@@ -3109,6 +3146,7 @@ GameObject:
   - component: {fileID: 881860521218}
   m_Layer: 0
   m_Name: Sign face
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521216
@@ -3184,6 +3222,7 @@ GameObject:
   - component: {fileID: 881860521223}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521221
@@ -3259,6 +3298,7 @@ GameObject:
   - component: {fileID: 881860521228}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521226
@@ -3334,6 +3374,7 @@ GameObject:
   - component: {fileID: 881860521233}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521231
@@ -3409,6 +3450,7 @@ GameObject:
   - component: {fileID: 881860521238}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521236
@@ -3484,6 +3526,7 @@ GameObject:
   - component: {fileID: 881860521243}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521241
@@ -3559,6 +3602,7 @@ GameObject:
   - component: {fileID: 881860521248}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521246
@@ -3634,6 +3678,7 @@ GameObject:
   - component: {fileID: 881860521253}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521251
@@ -3709,6 +3754,7 @@ GameObject:
   - component: {fileID: 881860521258}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521256
@@ -3784,6 +3830,7 @@ GameObject:
   - component: {fileID: 881860521263}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521261
@@ -3859,6 +3906,7 @@ GameObject:
   - component: {fileID: 881860521268}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521266
@@ -3934,6 +3982,7 @@ GameObject:
   - component: {fileID: 881860521273}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521271
@@ -4009,6 +4058,7 @@ GameObject:
   - component: {fileID: 881860521278}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521276
@@ -4084,6 +4134,7 @@ GameObject:
   - component: {fileID: 881860521283}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521281
@@ -4159,6 +4210,7 @@ GameObject:
   - component: {fileID: 881860521288}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521286
@@ -4234,6 +4286,7 @@ GameObject:
   - component: {fileID: 881860521293}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521291
@@ -4309,6 +4362,7 @@ GameObject:
   - component: {fileID: 881860521298}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521296
@@ -4384,6 +4438,7 @@ GameObject:
   - component: {fileID: 881860521303}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521301
@@ -4459,6 +4514,7 @@ GameObject:
   - component: {fileID: 881860521308}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521306
@@ -4534,6 +4590,7 @@ GameObject:
   - component: {fileID: 881860521313}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521311
@@ -4609,6 +4666,7 @@ GameObject:
   - component: {fileID: 881860521318}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521316
@@ -4684,6 +4742,7 @@ GameObject:
   - component: {fileID: 881860521323}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521321
@@ -4759,6 +4818,7 @@ GameObject:
   - component: {fileID: 881860521328}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521326
@@ -4834,6 +4894,7 @@ GameObject:
   - component: {fileID: 881860521333}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521331
@@ -4909,6 +4970,7 @@ GameObject:
   - component: {fileID: 881860521338}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521336
@@ -4984,6 +5046,7 @@ GameObject:
   - component: {fileID: 881860521343}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521341
@@ -5059,6 +5122,7 @@ GameObject:
   - component: {fileID: 881860521348}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521346
@@ -5134,6 +5198,7 @@ GameObject:
   - component: {fileID: 881860521353}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521351
@@ -5209,6 +5274,7 @@ GameObject:
   - component: {fileID: 881860521358}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521356
@@ -5284,6 +5350,7 @@ GameObject:
   - component: {fileID: 881860521363}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521361
@@ -5359,6 +5426,7 @@ GameObject:
   - component: {fileID: 881860521368}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521366
@@ -5434,6 +5502,7 @@ GameObject:
   - component: {fileID: 881860521373}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521371
@@ -5509,6 +5578,7 @@ GameObject:
   - component: {fileID: 881860521378}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521376
@@ -5584,6 +5654,7 @@ GameObject:
   - component: {fileID: 881860521383}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521381
@@ -5659,6 +5730,7 @@ GameObject:
   - component: {fileID: 881860521388}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521386
@@ -5734,6 +5806,7 @@ GameObject:
   - component: {fileID: 881860521393}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521391
@@ -5809,6 +5882,7 @@ GameObject:
   - component: {fileID: 881860521398}
   m_Layer: 0
   m_Name: Open gable sign frame
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521396
@@ -5884,6 +5958,7 @@ GameObject:
   - component: {fileID: 881860521403}
   m_Layer: 0
   m_Name: Open gable sign frame
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521401
@@ -5959,6 +6034,7 @@ GameObject:
   - component: {fileID: 881860521408}
   m_Layer: 0
   m_Name: Sign face
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521406
@@ -6034,6 +6110,7 @@ GameObject:
   - component: {fileID: 881860521413}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521411
@@ -6109,6 +6186,7 @@ GameObject:
   - component: {fileID: 881860521418}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521416
@@ -6184,6 +6262,7 @@ GameObject:
   - component: {fileID: 881860521423}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521421
@@ -6259,6 +6338,7 @@ GameObject:
   - component: {fileID: 881860521428}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521426
@@ -6334,6 +6414,7 @@ GameObject:
   - component: {fileID: 881860521433}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521431
@@ -6409,6 +6490,7 @@ GameObject:
   - component: {fileID: 881860521438}
   m_Layer: 0
   m_Name: Horizontal sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521436
@@ -6484,6 +6566,7 @@ GameObject:
   - component: {fileID: 881860521443}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521441
@@ -6559,6 +6642,7 @@ GameObject:
   - component: {fileID: 881860521448}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521446
@@ -6634,6 +6718,7 @@ GameObject:
   - component: {fileID: 881860521453}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521451
@@ -6709,6 +6794,7 @@ GameObject:
   - component: {fileID: 881860521458}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521456
@@ -6784,6 +6870,7 @@ GameObject:
   - component: {fileID: 881860521463}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521461
@@ -6859,6 +6946,7 @@ GameObject:
   - component: {fileID: 881860521468}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521466
@@ -6934,6 +7022,7 @@ GameObject:
   - component: {fileID: 881860521473}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521471
@@ -7009,6 +7098,7 @@ GameObject:
   - component: {fileID: 881860521478}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521476
@@ -7084,6 +7174,7 @@ GameObject:
   - component: {fileID: 881860521483}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521481
@@ -7159,6 +7250,7 @@ GameObject:
   - component: {fileID: 881860521488}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521486
@@ -7234,6 +7326,7 @@ GameObject:
   - component: {fileID: 881860521493}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521491
@@ -7309,6 +7402,7 @@ GameObject:
   - component: {fileID: 881860521498}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521496
@@ -7384,6 +7478,7 @@ GameObject:
   - component: {fileID: 881860521503}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521501
@@ -7459,6 +7554,7 @@ GameObject:
   - component: {fileID: 881860521508}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521506
@@ -7534,6 +7630,7 @@ GameObject:
   - component: {fileID: 881860521513}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521511
@@ -7609,6 +7706,7 @@ GameObject:
   - component: {fileID: 881860521518}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521516
@@ -7684,6 +7782,7 @@ GameObject:
   - component: {fileID: 881860521523}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521521
@@ -7759,6 +7858,7 @@ GameObject:
   - component: {fileID: 881860521528}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521526
@@ -7834,6 +7934,7 @@ GameObject:
   - component: {fileID: 881860521533}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521531
@@ -7909,6 +8010,7 @@ GameObject:
   - component: {fileID: 881860521538}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521536
@@ -7984,6 +8086,7 @@ GameObject:
   - component: {fileID: 881860521543}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521541
@@ -8059,6 +8162,7 @@ GameObject:
   - component: {fileID: 881860521548}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521546
@@ -8134,6 +8238,7 @@ GameObject:
   - component: {fileID: 881860521553}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521551
@@ -8209,6 +8314,7 @@ GameObject:
   - component: {fileID: 881860521558}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521556
@@ -8284,6 +8390,7 @@ GameObject:
   - component: {fileID: 881860521563}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521561
@@ -8359,6 +8466,7 @@ GameObject:
   - component: {fileID: 881860521568}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521566
@@ -8434,6 +8542,7 @@ GameObject:
   - component: {fileID: 881860521573}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521571
@@ -8509,6 +8618,7 @@ GameObject:
   - component: {fileID: 881860521578}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521576
@@ -8584,6 +8694,7 @@ GameObject:
   - component: {fileID: 881860521583}
   m_Layer: 0
   m_Name: Vertical sign lattice
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521581
@@ -8659,6 +8770,7 @@ GameObject:
   - component: {fileID: 881860521588}
   m_Layer: 0
   m_Name: Open gable sign frame
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521586
@@ -8734,6 +8846,7 @@ GameObject:
   - component: {fileID: 881860521593}
   m_Layer: 0
   m_Name: Open gable sign frame
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521591
@@ -8809,6 +8922,7 @@ GameObject:
   - component: {fileID: 881860521598}
   m_Layer: 0
   m_Name: Sign face
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521596
@@ -8884,6 +8998,7 @@ GameObject:
   - component: {fileID: 881860521803}
   m_Layer: 0
   m_Name: Australian flag panel
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521801
@@ -8959,6 +9074,7 @@ GameObject:
   - component: {fileID: 881860521813}
   m_Layer: 0
   m_Name: Australian flag panel
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521811
@@ -9034,6 +9150,7 @@ GameObject:
   - component: {fileID: 881860521823}
   m_Layer: 0
   m_Name: Australian flag panel
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860521821
@@ -9110,6 +9227,7 @@ GameObject:
   - component: {fileID: 881860522014}
   m_Layer: 0
   m_Name: Sign frame column
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860522011
@@ -9195,6 +9313,7 @@ GameObject:
   - component: {fileID: 881860522024}
   m_Layer: 0
   m_Name: Sign frame column
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860522021
@@ -9340,6 +9459,7 @@ GameObject:
   - component: {fileID: 881860522114}
   m_Layer: 0
   m_Name: Sign frame column
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860522111
@@ -9425,6 +9545,7 @@ GameObject:
   - component: {fileID: 881860522124}
   m_Layer: 0
   m_Name: Sign frame column
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860522121
@@ -9570,6 +9691,7 @@ GameObject:
   - component: {fileID: 881860522214}
   m_Layer: 0
   m_Name: Sign frame column
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860522211
@@ -9655,6 +9777,7 @@ GameObject:
   - component: {fileID: 881860522224}
   m_Layer: 0
   m_Name: Sign frame column
+  m_StaticEditorFlags: 127
   m_TagString: Untagged
   m_IsActive: 1
 --- !u!4 &881860522221

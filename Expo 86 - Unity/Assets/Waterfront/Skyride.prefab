@@ -6203,23 +6203,7 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7078558956781446702}
     m_Modifications:
-    - target: {fileID: 1376808144297828800, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 1683022009547070959, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2263037121510962342, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2850914811628325344, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 3287130483662022450, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
+    - target: {fileID: 2236186135026037236, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -6227,15 +6211,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: SkyrideBoardingCabin
       objectReference: {fileID: 0}
-    - target: {fileID: 4205293161011900811, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 5995814868917269936, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 6462866991577935830, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -6279,19 +6255,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7945338222715461842, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 8013263717534600278, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8119137588204801759, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8798222631316608357, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -6921,23 +6885,7 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6654992343025090021}
     m_Modifications:
-    - target: {fileID: 1376808144297828800, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 1683022009547070959, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2263037121510962342, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2850914811628325344, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 3287130483662022450, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
+    - target: {fileID: 2236186135026037236, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -6945,15 +6893,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: SkyrideBoardingCabin
       objectReference: {fileID: 0}
-    - target: {fileID: 4205293161011900811, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 5995814868917269936, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 6462866991577935830, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -6997,19 +6937,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7945338222715461842, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 8013263717534600278, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8119137588204801759, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8798222631316608357, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -7706,23 +7634,7 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8634367919454388706}
     m_Modifications:
-    - target: {fileID: 1376808144297828800, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 1683022009547070959, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2263037121510962342, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2850914811628325344, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 3287130483662022450, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
+    - target: {fileID: 2236186135026037236, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -7730,15 +7642,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: SkyrideBoardingCabin
       objectReference: {fileID: 0}
-    - target: {fileID: 4205293161011900811, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 5995814868917269936, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 6462866991577935830, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -7782,19 +7686,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7945338222715461842, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 8013263717534600278, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8119137588204801759, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8798222631316608357, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -7955,23 +7847,7 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6342749618053022424}
     m_Modifications:
-    - target: {fileID: 1376808144297828800, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 1683022009547070959, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2263037121510962342, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2850914811628325344, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 3287130483662022450, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
+    - target: {fileID: 2236186135026037236, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -7979,15 +7855,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: SkyrideBoardingCabin
       objectReference: {fileID: 0}
-    - target: {fileID: 4205293161011900811, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 5995814868917269936, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 6462866991577935830, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -8031,19 +7899,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7945338222715461842, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 8013263717534600278, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8119137588204801759, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8798222631316608357, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -8941,23 +8797,7 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 9017343541988423348}
     m_Modifications:
-    - target: {fileID: 1376808144297828800, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 1683022009547070959, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2263037121510962342, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2850914811628325344, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 3287130483662022450, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
+    - target: {fileID: 2236186135026037236, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -8965,15 +8805,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: SkyrideBoardingCabin
       objectReference: {fileID: 0}
-    - target: {fileID: 4205293161011900811, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 5995814868917269936, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 6462866991577935830, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -9017,19 +8849,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7945338222715461842, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 8013263717534600278, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8119137588204801759, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8798222631316608357, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -9056,23 +8876,7 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7367607056339281586}
     m_Modifications:
-    - target: {fileID: 1376808144297828800, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 1683022009547070959, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2263037121510962342, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2850914811628325344, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 3287130483662022450, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
+    - target: {fileID: 2236186135026037236, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -9080,15 +8884,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: SkyrideBoardingCabin
       objectReference: {fileID: 0}
-    - target: {fileID: 4205293161011900811, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 5995814868917269936, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 6462866991577935830, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -9132,19 +8928,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7945338222715461842, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 8013263717534600278, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8119137588204801759, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8798222631316608357, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -9171,23 +8955,7 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2183817376433762625}
     m_Modifications:
-    - target: {fileID: 1376808144297828800, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 1683022009547070959, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2263037121510962342, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2850914811628325344, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 3287130483662022450, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
+    - target: {fileID: 2236186135026037236, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -9195,15 +8963,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: SkyrideBoardingCabin
       objectReference: {fileID: 0}
-    - target: {fileID: 4205293161011900811, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 5995814868917269936, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 6462866991577935830, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -9247,19 +9007,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7945338222715461842, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 8013263717534600278, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8119137588204801759, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8798222631316608357, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -9487,23 +9235,7 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1851716619376567118}
     m_Modifications:
-    - target: {fileID: 1376808144297828800, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 1683022009547070959, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2263037121510962342, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2850914811628325344, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 3287130483662022450, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
+    - target: {fileID: 2236186135026037236, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -9511,15 +9243,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: SkyrideBoardingCabin
       objectReference: {fileID: 0}
-    - target: {fileID: 4205293161011900811, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 5995814868917269936, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 6462866991577935830, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -9563,19 +9287,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7945338222715461842, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 8013263717534600278, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8119137588204801759, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8798222631316608357, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -9870,23 +9582,7 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1461407702020397431}
     m_Modifications:
-    - target: {fileID: 1376808144297828800, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 1683022009547070959, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2263037121510962342, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2850914811628325344, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 3287130483662022450, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
+    - target: {fileID: 2236186135026037236, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -9894,15 +9590,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: SkyrideBoardingCabin
       objectReference: {fileID: 0}
-    - target: {fileID: 4205293161011900811, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 5995814868917269936, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 6462866991577935830, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -9946,19 +9634,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7945338222715461842, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 8013263717534600278, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8119137588204801759, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8798222631316608357, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -9985,23 +9661,7 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1458931701079552088}
     m_Modifications:
-    - target: {fileID: 1376808144297828800, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 1683022009547070959, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2263037121510962342, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2850914811628325344, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 3287130483662022450, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
+    - target: {fileID: 2236186135026037236, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -10009,15 +9669,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: SkyrideBoardingCabin
       objectReference: {fileID: 0}
-    - target: {fileID: 4205293161011900811, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 5995814868917269936, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 6462866991577935830, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -10061,19 +9713,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7945338222715461842, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 8013263717534600278, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8119137588204801759, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8798222631316608357, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -10234,23 +9874,7 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1029253656949357721}
     m_Modifications:
-    - target: {fileID: 1376808144297828800, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 1683022009547070959, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2263037121510962342, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2850914811628325344, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 3287130483662022450, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
+    - target: {fileID: 2236186135026037236, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -10258,15 +9882,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: SkyrideBoardingCabin
       objectReference: {fileID: 0}
-    - target: {fileID: 4205293161011900811, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 5995814868917269936, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 6462866991577935830, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -10310,19 +9926,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7945338222715461842, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 8013263717534600278, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8119137588204801759, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8798222631316608357, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -10483,23 +10087,7 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3399988638724563597}
     m_Modifications:
-    - target: {fileID: 1376808144297828800, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 1683022009547070959, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2263037121510962342, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 2850914811628325344, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 3287130483662022450, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
+    - target: {fileID: 2236186135026037236, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -10507,15 +10095,7 @@ PrefabInstance:
       propertyPath: m_Name
       value: SkyrideBoardingCabin
       objectReference: {fileID: 0}
-    - target: {fileID: 4205293161011900811, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 5995814868917269936, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 6462866991577935830, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
@@ -10559,19 +10139,7 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7945338222715461842, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
     - target: {fileID: 8013263717534600278, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8119137588204801759, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}
-    - target: {fileID: 8798222631316608357, guid: aaef67b1c85ff624dbcdd0e373480289, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 02117f13847db7a4f904db47e92516fd, type: 2}

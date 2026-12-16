@@ -51,3 +51,9 @@ The Beatty approach now uses one graded carriageway and one set of lane markings
 ### Shared Beatty centerline
 
 Use the [shared Beatty corridor alignment](../SOURCES.md#beatty-street-corridor-alignment) for Pender, Dunsmuir, and every continuing block through the historic connection at Pacific Boulevard.
+
+### Surface parking opposite Stadium Station
+
+The July 1986 aerial shows a striped surface lot at the northwest corner of Beatty and Dunsmuir, on the north side of Dunsmuir across from the Larwill Park Terminal block. An archival street photograph documents surface parking on the same frontage in 1974. The model traces roughly 2,935 m² of asphalt with 91 reconstructed stall positions and 18 parked sedans. Exact stall counts, occupancy, driveway widths and the pavement grade are inferred. The playable lot joins both streets and leaves the northwest subway stair open. [GeoBC July 1986 frame 149](https://openmaps.gov.bc.ca/thumbs/1986/bc86039/bc86039_149_thumb.jpg) · [Archival photograph CVA 778-65](https://changingvancouver.wordpress.com/2017/12/26/dunsmuir-street-100-block-north-side/) · [Larwill Park Terminal history](https://changingvancouver.wordpress.com/2016/06/20/150-dunsmuir-street/)
+
+Unity Edit and Play Mode verified pavement support, both driveway ties, stall paint, and all 18 parked cars. The Beatty entrance, under-street pedestrian route and station rail audit passed alongside the lot.

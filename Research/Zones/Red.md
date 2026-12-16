@@ -4,6 +4,8 @@ Earlier evidence is in the [historical register](../SOURCES.md). Record new Red 
 
 ### Highway 86 vehicle placement
 
+The fixed vehicle displays have an editor-authored LOD pilot. The **Rebuild Highway 86 Vehicle LODs** command under **Tools > Expo 86** updates the 16 m clusters in the Highway 86 prefab and their generated mesh asset. In Ultra with the player's 60° field of view, the switch occurs roughly 80 m from a cluster, depending on its screen height. The distant meshes reuse the same materials, simplify dense faceted parts, and drop small details. Across 142 vehicles, the 27 distant renderers use 35,686 triangles, down from 570,927 in the detailed meshes.
+
 At False Creek the side photograph shows the roadway entering the water below the aircraft and sedan. The modeled end starts 0.32 m below the scene waterline and rises to the existing shore approach 10 m inland. The curve between those points is estimated. The side view establishes the water entry and vehicle grouping but gives no surveyed slope or tide level. [SITE photographs](https://sitenewyork.com/portfolio-1/project-one-7tnzy-llznb-83lxp-6xw4p-726sh-k86c6-hpckn-gd6a2-s6azh) · [Architectural Record, July 1986](https://www.usmodernist.org/AR/AR-1986-07.pdf#page=134)
 
 At the upturned viaduct end, the side photograph shows chipped slab edges and a lifted plate beside the sedan. The underside view reveals interrupted clusters of exposed reinforcement. The road mesh follows the previous profile through station 216 m, then ends along an irregular lip between 216.52 and 217.30 m. The concrete mesh supplies collision. A separate visual mesh represents 38 longitudinal bars and ten transverse ties. Five worn paint fragments follow the visible edge stripe and two interior lane dividers near the sedan. Their endpoints and widths are estimated. Counts, individual bends, plate thicknesses and fracture depths are modeling estimates. [SITE project photographs](https://sitenewyork.com/portfolio-1/project-one-7tnzy-llznb-83lxp-6xw4p-726sh-k86c6-hpckn-gd6a2-s6azh) · [Independent view from the slope](https://commons.wikimedia.org/wiki/File:Hwy86-8.jpeg)
@@ -160,6 +162,8 @@ For the look-at HUD, the two Red-owned F31 footprint identities use the director
 - [Bob Bea, Pacific Station](https://bobbea.com/expo-86/ps.html)
 - [Heritage Vancouver, 2019](https://heritagevancouver.org/top10-watch-list/2019-top10-watch-list/8-legacy-of-expo-86/)
 Added outward end faces to the axle, collars and counterweight arm tubes, and underside faces to the counterweight boxes. Both axle ends passed directional ray checks. Unity also passed the full rotation clearance sweep and boarding deck walks.
+
+The moving pivot now carries six box colliders fitted to the shuttle and one for each counterweight. Play Mode raycasts hit all eight in the parked pose and confirmed shuttle collision while inverted. Two ride cycles passed the passenger view and grounded exit checks.
 
 
 ### Visitor map building layout audit

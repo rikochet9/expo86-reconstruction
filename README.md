@@ -81,6 +81,7 @@ Open **Expo 86 - Unity** in Unity Hub with Unity **6000.4.6f1**. Open `Assets/Sc
 | Standard WASD controls | Look & movement |
 | Hold Space | Fly |
 | Hold Z | Fast-forward |
+| Esc / ~ | Pause / Resume |
 
 ## Contribute
 

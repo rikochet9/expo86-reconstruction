@@ -262,8 +262,10 @@ public sealed class WaterfrontPause : MonoBehaviour
 
     void Update()
     {
-        SetBoost(!open && Application.isFocused && Keyboard.current?.zKey.isPressed == true);
-        if (shade == null || Keyboard.current == null || !Keyboard.current.escapeKey.wasPressedThisFrame) return;
+        var keyboard = Keyboard.current;
+        SetBoost(!open && Application.isFocused && keyboard?.zKey.isPressed == true);
+        if (shade == null || keyboard == null) return;
+        if (!keyboard.escapeKey.wasPressedThisFrame && !keyboard.backquoteKey.wasPressedThisFrame) return;
         if (choosing) ShowPage(main);
         else if (open) Resume();
         else

@@ -38,7 +38,7 @@
                     </ui:VisualElement>
                     <ui:VisualElement class="binding">
                         <ui:Label text="Pause / Resume" />
-                        <ui:Label class="input" text="Esc" />
+                        <ui:Label class="input" text="Esc / ~" />
                     </ui:VisualElement>
                 </ui:VisualElement>
                 <ui:VisualElement name="options" style="display: none">

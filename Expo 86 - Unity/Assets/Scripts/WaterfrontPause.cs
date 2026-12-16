@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Rendering.Universal;
 using UnityEngine.UIElements;
 using Cursor = UnityEngine.Cursor;
 
@@ -47,6 +48,7 @@ public sealed class WaterfrontPause : MonoBehaviour
     float pavilionLookStarted;
     const float PavilionLookDelay = 0.25f;
     const float RideSpeedHintDelay = 3f;
+    const string ShadowsPreference = "Expo86.RealtimeShadows";
     float rideStarted = -1f;
     const float PavilionRayDistance = 160f;
     float previousScale;
@@ -114,6 +116,7 @@ public sealed class WaterfrontPause : MonoBehaviour
 
     void BindOptions()
     {
+        BindShadows(options.Q<Button>("shadows-toggle"));
         var down = options.Q<Button>("transport-speed-down");
         var up = options.Q<Button>("transport-speed-up");
         var value = options.Q<Label>("transport-speed-value");
@@ -145,6 +148,27 @@ public sealed class WaterfrontPause : MonoBehaviour
         down.clicked += () => { TransportationSettings.ChangeSpeed(false); Refresh(); };
         up.clicked += () => { TransportationSettings.ChangeSpeed(true); Refresh(); };
         main.Q<Button>("show-options").clicked += () => { Refresh(); ShowPage(options); };
+    }
+
+    void BindShadows(Button button)
+    {
+        if (button == null) return;
+        if (!pavilionView)
+        {
+            button.SetEnabled(false);
+            return;
+        }
+
+        var cameraData = pavilionView.GetUniversalAdditionalCameraData();
+        cameraData.renderShadows = PlayerPrefs.GetInt(ShadowsPreference, cameraData.renderShadows ? 1 : 0) != 0;
+        button.text = cameraData.renderShadows ? "On" : "Off";
+        button.clicked += () =>
+        {
+            cameraData.renderShadows = !cameraData.renderShadows;
+            button.text = cameraData.renderShadows ? "On" : "Off";
+            PlayerPrefs.SetInt(ShadowsPreference, cameraData.renderShadows ? 1 : 0);
+            PlayerPrefs.Save();
+        };
     }
 
     static bool SetSpeedLimit<T>(Label value, int multiplier, Func<T, float> getSpeed) where T : MonoBehaviour

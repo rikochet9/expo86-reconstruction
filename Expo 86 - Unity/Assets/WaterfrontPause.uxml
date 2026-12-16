@@ -43,6 +43,10 @@
                 </ui:VisualElement>
                 <ui:VisualElement name="options" style="display: none">
                     <ui:Label name="options-title" text="Options" />
+                    <ui:VisualElement name="shadows-row" class="binding">
+                        <ui:Label text="Shadows" />
+                        <ui:Button name="shadows-toggle" text="On" />
+                    </ui:VisualElement>
                     <ui:VisualElement name="transport-speed-row">
                         <ui:Label name="transport-speed-label" text="Transportation Speed" />
                         <ui:VisualElement name="transport-speed-stepper">

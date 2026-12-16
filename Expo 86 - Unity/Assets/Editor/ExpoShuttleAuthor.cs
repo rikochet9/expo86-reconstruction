@@ -49,12 +49,14 @@ public static class ExpoShuttleAuthor
         if (vertices.Length != 54296) throw new System.InvalidOperationException("Review changed SkyTrain rail geometry.");
 
         // The shuttle reaction plate starts at vertex 52608. Each segment has four quads.
-        // Samples 55 onward cover the aerial-registered boarding area while retaining the prior sample count.
-        var track = new SkyTrainService.Track { points = new Vector3[40], metres = new float[40] };
+        // Start under the portal before the boarding area, clear of the turnout.
+        // The service reverses 7 m from the first sample, allowing for the car overhang.
+        const int firstSample = 10, lastSample = 94, count = lastSample - firstSample + 1;
+        var track = new SkyTrainService.Track { points = new Vector3[count], metres = new float[count] };
         float nearest = float.PositiveInfinity;
         for (int i = 0; i < track.points.Length; i++)
         {
-            int j = 52612 + (55 + i) * 16;
+            int j = 52612 + (firstSample + i) * 16;
             var point = rails.transform.TransformPoint((vertices[j] + vertices[j + 1]) * .5f);
             point.y = top;
             track.points[i] = point;

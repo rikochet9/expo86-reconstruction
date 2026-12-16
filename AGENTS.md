@@ -20,6 +20,14 @@ Record new local evidence and progress in the corresponding file under `Research
 
 Give independently maintained landmarks their own source prefabs. Before extracting one, find its full assembly, including separate footprints, roofs, colliders, and attachments. Verify its scene placement and external bindings after extraction. Check which mesh files each editor will modify. Keep geometry specific to one assembly in that assembly's ownership, and coordinate edits to visibly reused meshes.
 
+### Modeling for runtime rendering
+
+Keep source parts editable. In the shared prefab, combine rigid parts that move together, share compatible materials, and are usually visible together. Keep independently moving parts, such as doors and articulated joints, on their own transforms. Keep transparent geometry separate where it needs independent sorting. Preserve colliders and gameplay references when combining render geometry.
+
+Split large static structures into sections that can be culled independently, such as façade bays, terraces, or roof sections. Choose the section boundaries from normal player approaches. Reuse meshes and materials where the appearance calls for it.
+
+Before placing many copies of an asset, review the prefab's renderer count, material slots, and triangle count at the intended viewing distances. For distant LODs, simplify the silhouette and reduce renderers and material slots where practical. For performance changes, compare actual draw counts and frame times along a representative route, and verify the affected gameplay in Play Mode.
+
 ### Look-at HUD coverage
 
 Treat the look-at HUD label as part of authoring any new major structure, pavilion, attraction, landmark, concession stand, or washroom. Save its documented or approved display name with the existing `PavilionIdentity` component in the owning prefab. A short description is optional and follows the player-facing wording approval rule. If the identity is uncertain, record the gap and what would resolve it before treating the addition as complete.

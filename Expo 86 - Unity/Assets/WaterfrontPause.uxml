@@ -50,9 +50,13 @@
                     <ui:VisualElement name="transport-speed-row">
                         <ui:Label name="transport-speed-label" text="Transportation Speed" />
                         <ui:VisualElement name="transport-speed-stepper">
-                            <ui:Button name="transport-speed-down" text="‹" />
+                            <ui:Button name="transport-speed-down">
+                                <ui:VisualElement class="speed-chevron speed-chevron-left" picking-mode="Ignore" />
+                            </ui:Button>
                             <ui:Label name="transport-speed-value" text="3x (Default)" />
-                            <ui:Button name="transport-speed-up" text="›" />
+                            <ui:Button name="transport-speed-up">
+                                <ui:VisualElement class="speed-chevron speed-chevron-right" picking-mode="Ignore" />
+                            </ui:Button>
                         </ui:VisualElement>
                     </ui:VisualElement>
                     <ui:VisualElement name="transport-limits">

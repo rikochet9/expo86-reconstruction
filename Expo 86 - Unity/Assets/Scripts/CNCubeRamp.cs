@@ -4,6 +4,7 @@ using UnityEngine.InputSystem;
 public sealed class CNCubeRamp : MonoBehaviour
 {
     [SerializeField] Transform cube;
+    internal Transform MovingShadowRoot => cube;
     [SerializeField] Transform[] grips;
     [SerializeField] Vector3 upper;
     [SerializeField] Vector3 lower;

@@ -5,6 +5,7 @@ using UnityEngine;
 public sealed class ScreamMachineDemo : MonoBehaviour
 {
     [SerializeField] Transform[] cars;
+    internal Transform[] MovingShadowRoots => cars;
     [SerializeField] Vector3[] track;
     [SerializeField] float[] distances;
     [SerializeField] float[] travelTimes;

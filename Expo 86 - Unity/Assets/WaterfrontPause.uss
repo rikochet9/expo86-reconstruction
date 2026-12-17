@@ -138,7 +138,7 @@ Button {
 }
 #options #shadows-row Label { font-size: 16px; }
 #shadows-toggle {
-    width: 88px;
+    width: 116px;
     height: 40px;
     margin: 0;
     font-size: 16px;
@@ -164,7 +164,27 @@ Button {
     width: 44px;
     margin: 0;
     padding: 0;
-    font-size: 24px;
+    align-items: center;
+    justify-content: center;
+}
+.speed-chevron {
+    width: 10px;
+    height: 10px;
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-color: white;
+}
+.speed-chevron-left {
+    rotate: -135deg;
+    translate: 2px 0;
+}
+.speed-chevron-right {
+    rotate: 45deg;
+    translate: -2px 0;
+}
+#transport-speed-stepper Button:hover .speed-chevron,
+#transport-speed-stepper Button:focus .speed-chevron {
+    border-color: rgb(9, 28, 39);
 }
 #transport-speed-stepper #transport-speed-value {
     width: 108px;

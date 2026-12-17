@@ -48,7 +48,8 @@ public sealed class WaterfrontPause : MonoBehaviour
     float pavilionLookStarted;
     const float PavilionLookDelay = 0.25f;
     const float RideSpeedHintDelay = 3f;
-    const string ShadowsPreference = "Expo86.RealtimeShadows";
+    const string ShadowModePreference = "Expo86.ShadowMode";
+    const string LegacyShadowsPreference = "Expo86.RealtimeShadows";
     float rideStarted = -1f;
     const float PavilionRayDistance = 160f;
     float previousScale;
@@ -153,20 +154,31 @@ public sealed class WaterfrontPause : MonoBehaviour
     void BindShadows(Button button)
     {
         if (button == null) return;
-        if (!pavilionView)
+        var shadows = FindAnyObjectByType<ExpoBakedSunShadows>();
+        if (!pavilionView || pavilionView != Camera.main || !shadows || !shadows.SupportsShadowToggle)
         {
-            button.SetEnabled(false);
+            button.parent.style.display = DisplayStyle.None;
             return;
         }
 
         var cameraData = pavilionView.GetUniversalAdditionalCameraData();
-        cameraData.renderShadows = PlayerPrefs.GetInt(ShadowsPreference, cameraData.renderShadows ? 1 : 0) != 0;
-        button.text = cameraData.renderShadows ? "On" : "Off";
+        // Preserve the saved Full (0) and Static Only (1) choices as On and Off.
+        const int On = 0, Off = 1;
+        bool wasOff = PlayerPrefs.GetInt(LegacyShadowsPreference, 1) == 0;
+        bool disabled = PlayerPrefs.GetInt(ShadowModePreference, wasOff ? Off : On) == Off;
+
+        void ApplyMode()
+        {
+            cameraData.renderShadows = !disabled;
+            button.text = disabled ? "Off" : "On";
+        }
+
+        ApplyMode();
         button.clicked += () =>
         {
-            cameraData.renderShadows = !cameraData.renderShadows;
-            button.text = cameraData.renderShadows ? "On" : "Off";
-            PlayerPrefs.SetInt(ShadowsPreference, cameraData.renderShadows ? 1 : 0);
+            disabled = !disabled;
+            ApplyMode();
+            PlayerPrefs.SetInt(ShadowModePreference, disabled ? Off : On);
             PlayerPrefs.Save();
         };
     }

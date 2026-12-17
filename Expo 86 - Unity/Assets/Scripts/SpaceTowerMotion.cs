@@ -15,6 +15,19 @@ public sealed class SpaceTowerMotion : MonoBehaviour
 
     [SerializeField] DropLine[] lines;
 
+    internal System.Collections.Generic.IEnumerable<Transform> MovingShadowRoots
+    {
+        get
+        {
+            if (lines == null) yield break;
+            foreach (var line in lines)
+            {
+                yield return line.basket;
+                yield return line.hoistRope;
+            }
+        }
+    }
+
     internal const float DockSeconds = 12f;
     internal const float LiftSeconds = 21f;
     internal const float HoldSeconds = 3f;

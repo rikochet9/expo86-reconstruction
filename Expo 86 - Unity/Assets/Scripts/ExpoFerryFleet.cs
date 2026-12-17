@@ -5,6 +5,7 @@ using UnityEngine;
 public sealed class ExpoFerryFleet : MonoBehaviour
 {
     [SerializeField] private Transform[] ferries;
+    internal Transform[] MovingShadowRoots => ferries;
     [SerializeField, Min(.1f)] private float cruiseSpeed = 6f;
     [SerializeField, Min(0f)] private float stopSeconds = 12f;
 

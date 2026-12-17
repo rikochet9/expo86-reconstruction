@@ -6,6 +6,7 @@ using UnityEngine;
 public sealed class StarshipMotion : MonoBehaviour
 {
     [SerializeField] Transform gondolaPivot;
+    internal Transform MovingShadowRoot => gondolaPivot;
 
     [SerializeField] Transform passengerSeat;
     [SerializeField] Transform passengerLanding;

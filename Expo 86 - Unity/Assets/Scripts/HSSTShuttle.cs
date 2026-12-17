@@ -5,6 +5,7 @@ using UnityEngine;
 public sealed class HSSTShuttle : MonoBehaviour
 {
     [SerializeField] Transform car;
+    internal Transform MovingShadowRoot => car;
     [SerializeField] Transform leftDoor;
     [SerializeField] Transform rightDoor;
     [SerializeField] BoxCollider closedDoor;

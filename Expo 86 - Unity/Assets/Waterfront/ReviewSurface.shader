@@ -47,6 +47,7 @@ HLSLPROGRAM
 #pragma shader_feature_local _ FOUNTAIN
 #include_with_pragmas "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Fog.hlsl"
 #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Shadows.hlsl"
+#include "Assets/Rendering/ExpoBakedSunSampling.hlsl"
 
 struct SurfaceVertex {
     float4 pos : SV_POSITION;
@@ -120,7 +121,7 @@ float4 surfaceColor(SurfaceVertex i) {
     #else
         float4 shadowCoord = TransformWorldToShadowCoord(i.world);
     #endif
-        float attenuation = MainLightRealtimeShadow(shadowCoord);
+        float attenuation = ExpoApplyOfflineSun(MainLightRealtimeShadow(shadowCoord), i.world);
         float shadow = lerp(.52, 1, attenuation);
         shadow = lerp(shadow, 1, GetMainLightShadowFade(i.world));
         landFinish *= lerp(1, shadow, _ReceiveSurfaceShadows);

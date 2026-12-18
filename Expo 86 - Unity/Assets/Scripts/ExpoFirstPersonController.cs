@@ -28,6 +28,11 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
     CharacterController body;
     Camera view;
     readonly RaycastHit[] eyeHits = new RaycastHit[8];
+    readonly Collider[] nearObstacles = new Collider[2];
+    const float NearLimit = 5f;
+    const float NearExpansionSpeed = 5f;
+    const float ClearanceBuffer = 2f;
+    float normalNear;
     Transform eyes;
     float pitch;
     float verticalSpeed;
@@ -68,6 +73,7 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
         body = GetComponent<CharacterController>();
         view = GetComponentInChildren<Camera>();
         eyes = view.transform;
+        normalNear = view.nearClipPlane;
         standingHeight = body.height;
         standingCenter = body.center;
         standingEyePosition = eyes.localPosition;
@@ -76,14 +82,25 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
     void LateUpdate()
     {
         FollowSeatedAttraction();
-        // Keep the whole near plane inside the glass, even when looking diagonally.
+        if (Riding)
+        {
+            if (view.nearClipPlane != normalNear) view.nearClipPlane = normalNear;
+            return;
+        }
+
+        // Expanding the lens must never push the eye away from its usual position.
+        float halfHeight = Mathf.Tan(view.fieldOfView * Mathf.Deg2Rad * 0.5f);
+        float cornerScale = new Vector3(halfHeight * view.aspect, halfHeight, 1f).magnitude;
+        if (standingEyePosition.z > 0f) PositionEyes(normalNear * cornerScale);
+        UpdateNearClip(cornerScale);
+    }
+
+    // Keep the whole near plane inside the glass, even when looking diagonally.
+    void PositionEyes(float radius)
+    {
         Vector3 local = eyes.localPosition;
         local.z = 0f;
-        float reach = Riding ? 0f : standingEyePosition.z;
-        if (reach <= 0f) return;
-        float near = view.nearClipPlane;
-        float halfHeight = near * Mathf.Tan(view.fieldOfView * Mathf.Deg2Rad * 0.5f);
-        float radius = new Vector3(halfHeight * view.aspect, halfHeight, near).magnitude;
+        float reach = standingEyePosition.z;
         int count = Physics.SphereCastNonAlloc(transform.TransformPoint(local), radius,
             transform.forward, eyeHits, reach, Physics.AllLayers, QueryTriggerInteraction.Ignore);
         for (int i = 0; i < count; i++)
@@ -93,6 +110,38 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
         }
         local.z = reach;
         eyes.localPosition = local;
+    }
+
+    void UpdateNearClip(float cornerScale)
+    {
+        // A nearby floor usually rules out expansion with a single query.
+        if (view.nearClipPlane == normalNear && Blocked(normalNear)) return;
+
+        // A sphere enclosing the near corners stays safe through turns in any direction.
+        float next = Mathf.MoveTowards(view.nearClipPlane, NearLimit,
+            NearExpansionSpeed * Time.deltaTime);
+        if (Blocked(next))
+        {
+            // Limit expansion immediately, including when descending toward a roof.
+            float low = normalNear, high = next;
+            for (int i = 0; i < 7 && high - low > .01f; i++)
+            {
+                float mid = (low + high) * .5f;
+                if (Blocked(mid)) high = mid;
+                else low = mid;
+            }
+            next = low;
+        }
+        if (view.nearClipPlane != next) view.nearClipPlane = next;
+
+        bool Blocked(float near)
+        {
+            // Only the player's own capsule is exempt, so two hits always block.
+            int hits = Physics.OverlapSphereNonAlloc(eyes.position,
+                near * cornerScale + ClearanceBuffer, nearObstacles,
+                Physics.AllLayers, QueryTriggerInteraction.Ignore);
+            return hits > 1 || (hits == 1 && nearObstacles[0] != body);
+        }
     }
 
     int interactionPromptFrame = -1;

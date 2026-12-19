@@ -72,7 +72,9 @@ Ride the Looping Starship, the Scream Machine roller coaster, and the Cariboo Lo
 
 ## Run the project
 
-Open **Expo 86 - Unity** in Unity Hub with Unity **6000.4.6f1**. Open `Assets/Scenes/Expo86.unity` and press **Play**.
+**[Play Expo 86 in your browser](https://rikochet9.github.io/expo86-reconstruction/)**
+
+To run locally, open **Expo 86 - Unity** in Unity Hub with Unity **6000.4.6f1**. In the Unity Editor, open `Assets/Scenes/Expo86.unity` and press **Play**.
 
 ## Controls
 

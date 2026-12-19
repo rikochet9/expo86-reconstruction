@@ -15,6 +15,29 @@ Link to archival material unless its terms explicitly allow redistribution.
 For third-party files, document permission for sharing, adaptation and
 noncommercial reuse, including required credits. Keep restricted files outside Git.
 
+## Refresh Expo86 visibility
+
+After adding, moving, removing or reshaping static geometry, changing static
+flags or changing occlusion settings, coordinate one bake after the merged
+changes. Save the prefabs and scene, exit Prefab Mode, and open only Expo86
+in Edit Mode. Run **Tools → Expo 86 → Bake Occlusion**. Unity can be busy
+for several minutes. This replaces the visibility data and saves the scene
+if it needs a new link. For changed static sun casters or sun direction,
+run **Tools → Expo 86 → Bake Static Sun Shadows** first.
+
+Run **Tools → Expo 86 → Check Occlusion** after reopening the scene. The
+same check warns before Play Mode and builds. It compares Unity's saved
+scene dependency hash, so unrelated asset or platform changes can also
+trigger it. Review what changed. A warning never starts a bake or disables
+culling. Unity's built-in Bake button does not update this project's record.
+
+Walk the changed area in both directions in Play Mode. If scenery disappears,
+compare the same view with Occlusion Culling temporarily unchecked on
+Explorer's Eyes camera during play. Stop Play Mode to discard that change.
+Check in the geometry, any changes to `Assets/Scenes/Expo86.unity`,
+`Assets/Scenes/Expo86/OcclusionCullingData.asset` and
+`ProjectSettings/ExpoOcclusion.txt` together.
+
 ## Screenshots
 
 Save routine captures in `Screenshots/Local/` (ignored by Git). Move images

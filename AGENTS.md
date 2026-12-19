@@ -1,5 +1,9 @@
 # Expo 86 reconstruction
 
+## Maintain baked scene data
+
+When your changes affect baked data, refresh it yourself before reporting completion. Check static geometry, placement, hierarchy, renderer membership, static flags and bake settings for occlusion changes. Check eligible shadow casters and sun direction for static sun changes. Coordinate with Integration across concurrent edits and batch one refresh against the final saved inputs. Run the affected authoring commands in CONTRIBUTING.md, sun first when both apply. Preserve unrelated edits and review generated diffs. Reopen the scene, verify references and test the affected approaches in Play Mode. Include updated outputs with their inputs at check-in. A warning or instructions for the user do not complete this work. If blocked, report the specific stale outputs and blocker.
+
 ## Parallel authoring
 
 Each zone chat owns its zone prefab in `Assets/Data/Fairgrounds/` and the attractions and local paths assigned to that zone. Open the owning prefab in Prefab Mode. For an existing nested attraction, edit its source prefab directly. Edit the zone parent when adding or positioning an attraction. Keep reusable pavilion assets at their existing paths.

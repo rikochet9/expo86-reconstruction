@@ -118,6 +118,17 @@ public sealed class WaterfrontPause : MonoBehaviour
     void BindOptions()
     {
         BindShadows(options.Q<Button>("shadows-toggle"));
+        var sensitivity = options.Q<SliderInt>("sensitivity");
+        var percent = options.Q<Label>("sensitivity-value");
+        sensitivity.SetValueWithoutNotify(player.MouseSensitivityPercent / 5);
+        percent.text = $"{player.MouseSensitivityPercent}%";
+        sensitivity.RegisterValueChangedCallback(evt =>
+        {
+            player.SetMouseSensitivity(evt.newValue * 5);
+            percent.text = $"{player.MouseSensitivityPercent}%";
+        });
+        var toggle = options.Q<Button>("transport-limits-title");
+        bool expanded = false;
         var down = options.Q<Button>("transport-speed-down");
         var up = options.Q<Button>("transport-speed-up");
         var value = options.Q<Label>("transport-speed-value");
@@ -143,12 +154,15 @@ public sealed class WaterfrontPause : MonoBehaviour
             hasLimits |= SetSpeedLimit<HSSTShuttle>(hsst, multiplier, _ => HSSTShuttle.TopSpeed);
             hasLimits |= SetSpeedLimit<SkyrideLine>(skyride, multiplier, line => line.lineSpeed);
             hasLimits |= SetSpeedLimit<ExpoFerryFleet>(ferry, multiplier, fleet => fleet.CruiseSpeed);
-            limits.style.display = hasLimits ? DisplayStyle.Flex : DisplayStyle.None;
+            toggle.style.display = hasLimits ? DisplayStyle.Flex : DisplayStyle.None;
+            toggle.EnableInClassList("expanded", expanded);
+            limits.style.display = hasLimits && expanded ? DisplayStyle.Flex : DisplayStyle.None;
         }
 
         down.clicked += () => { TransportationSettings.ChangeSpeed(false); Refresh(); };
         up.clicked += () => { TransportationSettings.ChangeSpeed(true); Refresh(); };
-        main.Q<Button>("show-options").clicked += () => { Refresh(); ShowPage(options); };
+        toggle.clicked += () => { expanded = !expanded; Refresh(); };
+        main.Q<Button>("show-options").clicked += () => { expanded = false; Refresh(); ShowPage(options); };
     }
 
     void BindShadows(Button button)
@@ -337,6 +351,8 @@ public sealed class WaterfrontPause : MonoBehaviour
         if (visible && interactionPrompt.text != prompt) interactionPrompt.text = prompt;
     }
 
+    readonly VehicleSightline sightline = new();
+
     void UpdatePavilionCard()
     {
         if (pavilionCard == null || pavilionName == null || pavilionDescription == null) return;
@@ -346,8 +362,7 @@ public sealed class WaterfrontPause : MonoBehaviour
         {
             var ray = new Ray(pavilionView.transform.position, pavilionView.transform.forward);
             float distance = PavilionRayDistance;
-            if (Physics.Raycast(ray, out var hit, distance, Physics.DefaultRaycastLayers,
-                    QueryTriggerInteraction.Ignore))
+            if (sightline.Cast(ray, player ? player.OccupiedVehicle : null, ref distance, out var hit))
             {
                 distance = hit.distance;
                 var identity = hit.collider.GetComponentInParent<PavilionIdentity>();

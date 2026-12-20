@@ -56,6 +56,7 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
     internal MovingFloor GroundedMovingFloor => body && body.enabled && body.isGrounded ? support : null;
     Vector3 localSupportContact;
     Vector3 anchor, momentum;
+    internal Transform OccupiedVehicle => cabin ? cabin : GroundedMovingFloor ? support.VehicleRoot : null;
     float supportYaw;
 
     void OnControllerColliderHit(ControllerColliderHit hit)
@@ -68,8 +69,20 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
         localSupportContact = floor.transform.InverseTransformPoint(hit.point);
     }
 
+    const string SensitivityKey = "Expo86.MouseSensitivityPercent";
+    internal int MouseSensitivityPercent { get; private set; } = 100;
+
+    internal void SetMouseSensitivity(int percent)
+    {
+        MouseSensitivityPercent = percent;
+        PlayerPrefs.SetInt(SensitivityKey, percent);
+    }
+
     void Awake()
     {
+        int saved = PlayerPrefs.GetInt(SensitivityKey, MouseSensitivityPercent);
+        if (saved >= 25 && saved <= 300 && saved % 5 == 0)
+            MouseSensitivityPercent = Mathf.Clamp(saved, 50, 150);
         body = GetComponent<CharacterController>();
         view = GetComponentInChildren<Camera>();
         eyes = view.transform;
@@ -180,7 +193,7 @@ public sealed class ExpoFirstPersonController : MonoBehaviour
         if (mouse != null && mouse.leftButton.wasPressedThisFrame) Cursor.lockState = CursorLockMode.Locked;
         if (keyboard != null && keyboard.escapeKey.wasPressedThisFrame) Cursor.lockState = CursorLockMode.None;
         if (mouse != null && Cursor.lockState == CursorLockMode.Locked)
-            ApplyLook(mouse.delta.ReadValue() * 0.2f);
+            ApplyLook(mouse.delta.ReadValue() * (0.15f * (MouseSensitivityPercent / 100f)));
 
         if (HandleSeatedAttraction(interact)) return;
         if (HandleSkyride(interact)) return;

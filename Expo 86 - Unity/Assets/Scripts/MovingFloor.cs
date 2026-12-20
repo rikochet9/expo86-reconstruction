@@ -12,10 +12,14 @@ public sealed class MovingFloor : MonoBehaviour
             exterior = vehicle.gameObject.AddComponent<MovingFloor>();
         if (interior && interior != exterior)
         {
+            interior.vehicle = vehicle;
             exterior.passengerFloor = interior;
             exterior.passengerDeck = interior.GetComponent<BoxCollider>();
         }
     }
+
+    Transform vehicle;
+    internal Transform VehicleRoot => vehicle ? vehicle : transform;
 
     MovingFloor passengerFloor;
     BoxCollider passengerDeck;

@@ -157,17 +157,17 @@ public sealed class PavilionIdentity : MonoBehaviour
         }
     }
 
-    sealed class VisualMesh
+    internal sealed class VisualMesh
     {
         readonly MeshRenderer renderer;
         readonly Vector3[] vertices;
         readonly int[] triangles;
 
-        public VisualMesh(MeshRenderer renderer, Mesh mesh)
+        public VisualMesh(MeshRenderer renderer, Mesh mesh, int submesh = -1)
         {
             this.renderer = renderer;
             vertices = mesh.vertices;
-            triangles = mesh.triangles;
+            triangles = submesh < 0 ? mesh.triangles : mesh.GetTriangles(submesh);
         }
 
         public bool TryIntersect(Ray ray, ref float distance)

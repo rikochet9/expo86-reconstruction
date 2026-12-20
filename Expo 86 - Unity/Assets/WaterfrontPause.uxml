@@ -47,6 +47,11 @@
                         <ui:Label text="Shadows" />
                         <ui:Button name="shadows-toggle" text="On" />
                     </ui:VisualElement>
+                    <ui:VisualElement name="sensitivity-row" class="binding">
+                        <ui:Label text="Mouse Sensitivity" />
+                        <ui:SliderInt name="sensitivity" low-value="10" high-value="30" value="20" page-size="1" />
+                        <ui:Label name="sensitivity-value" text="100%" />
+                    </ui:VisualElement>
                     <ui:VisualElement name="transport-speed-row">
                         <ui:Label name="transport-speed-label" text="Transportation Speed" />
                         <ui:VisualElement name="transport-speed-stepper">
@@ -59,8 +64,11 @@
                             </ui:Button>
                         </ui:VisualElement>
                     </ui:VisualElement>
-                    <ui:VisualElement name="transport-limits">
-                        <ui:Label name="transport-limits-title" text="Travel Speed Limits" />
+                    <ui:Button name="transport-limits-title" text="Travel Speed Limits">
+                        <ui:VisualElement class="speed-chevron speed-chevron-right" picking-mode="Ignore" />
+                    </ui:Button>
+                    <ui:VisualElement name="transport-limits" style="display: none">
+
                         <ui:VisualElement class="binding">
                             <ui:Label text="Monorail" />
                             <ui:Label name="monorail-speed-limit" class="transport-limit-value" text="60 km/h" />
@@ -74,7 +82,7 @@
                             <ui:Label name="hsst-speed-limit" class="transport-limit-value" text="120 km/h" />
                         </ui:VisualElement>
                         <ui:VisualElement class="binding">
-                            <ui:Label text="Skyride" />
+                            <ui:Label text="Skyride Gondolas" />
                             <ui:Label name="skyride-speed-limit" class="transport-limit-value" text="27 km/h" />
                         </ui:VisualElement>
                         <ui:VisualElement class="binding">

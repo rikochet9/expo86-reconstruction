@@ -182,6 +182,8 @@ Button {
     rotate: 45deg;
     translate: -2px 0;
 }
+#transport-limits-title:hover .speed-chevron,
+#transport-limits-title:focus .speed-chevron,
 #transport-speed-stepper Button:hover .speed-chevron,
 #transport-speed-stepper Button:focus .speed-chevron {
     border-color: rgb(9, 28, 39);
@@ -192,9 +194,52 @@ Button {
     font-size: 16px;
     -unity-text-align: middle-center;
 }
-#transport-limits { margin-top: 16px; }
+#options #sensitivity-row { height: 44px; }
+#options #sensitivity-row Label { font-size: 16px; }
+#sensitivity {
+    flex-grow: 1;
+    height: 32px;
+    margin: 0 12px;
+    flex-direction: row;
+}
+#sensitivity .unity-base-slider__input,
+#sensitivity .unity-base-slider__drag-container {
+    flex-grow: 1;
+    justify-content: center;
+}
+#sensitivity .unity-base-slider__tracker {
+    height: 4px;
+    background-color: rgb(128, 159, 175);
+}
+#sensitivity .unity-base-slider__dragger {
+    position: absolute;
+    top: 7px;
+    width: 18px;
+    height: 18px;
+    border-radius: 9px;
+    background-color: rgb(104, 226, 219);
+}
+#sensitivity:focus .unity-base-slider__dragger,
+#sensitivity:hover .unity-base-slider__dragger { background-color: white; }
+#options #sensitivity-value {
+    width: 48px;
+    color: rgb(104, 226, 219);
+    -unity-text-align: middle-right;
+}
+#transport-limits-title .speed-chevron {
+    position: absolute;
+    left: 13px;
+    top: 50%;
+    margin-top: -5px;
+}
+#transport-limits-title.expanded .speed-chevron {
+    rotate: 135deg;
+    translate: 0 -2px;
+}
 #options #transport-limits-title {
-    margin: 0 3px 4px;
+    height: 38px;
+    padding-left: 34px;
+    -unity-text-align: middle-left;
     font-size: 16px;
     -unity-font-style: bold;
 }

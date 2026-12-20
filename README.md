@@ -30,9 +30,11 @@ My main references for building placements were the July 1986 aerial photos from
 
 ![BC Place with False Creek and the Expo Center beyond the roof](Screenshots/Referenced/BCPlaceFromRobson.jpg)
 
-![Expo Center billboards](Screenshots/Referenced/ExpoCentreBillboards.jpg)
+| Expo Centre, 1986 | Unity reconstruction |
+| --- | --- |
+| <img src="Screenshots/Referenced/MelleExpoCentre1986.jpg" alt="Expo Centre waterfront billboards in 1986" width="460"> | <img src="Screenshots/Referenced/ExpoCentreBillboards.jpg" alt="Expo Centre billboards in Unity" width="460"> |
 
-![Yukon Pavilion entrance](Screenshots/Referenced/YukonPavilion.png)
+*Historical photo by Gregory Melle. [Original photo](https://www.flickr.com/photos/canadagood/3069595766/) · [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/)*
 
 ![Egypt Pavilion, the Great Hall of Ramses II](Screenshots/Referenced/GreatHallOfRamsesII.jpg)
 
@@ -41,6 +43,12 @@ My main references for building placements were the July 1986 aerial photos from
 ![Plaza of Nations](Screenshots/Referenced/PlazaOfNationsExpoWaterfront.jpg)
 
 ![Inside Expo Theatre, looking across the seating tiers toward the stage](Screenshots/Referenced/ExpoTheatreInterior.jpg)
+
+| Marine Plaza from the SkyRide, 1986 | Unity reconstruction |
+| --- | --- |
+| <img src="Screenshots/Referenced/MelleDreamShipSkyride.jpg" alt="The Dream Ship seen from the SkyRide, with Cambie Bridge and Expo Center beyond" width="460"> | <img src="Screenshots/Referenced/DreamShipSkyRideUnity.jpg" alt="The same view across Marine Plaza in Unity" width="460"> |
+
+*Historical photo by Gregory Melle. [Original photo](https://www.flickr.com/photos/canadagood/3068537757/) · [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/)*
 
 ![Looking past the Sun Tower toward Expo 86 and BC Place](Screenshots/Referenced/SunTowerToExpo.jpg)
 
